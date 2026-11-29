@@ -23,4 +23,4 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 
-Sitemap: https://jashidulislamhridoy-cyber.github.io/granted-capital-funding/sitemap.xml
+Sitemap: https://gfundingcredit.com/sitemap.xml

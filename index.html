@@ -11,11 +11,11 @@
   <meta property="og:description" content="$50M+ Capital Placed Nationwide. Secure $50K–$150K+ at 0% APR for 12–18 months for your US LLC." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Granted Capital Funding" />
-  <meta property="og:url" content="https://jashidulislamhridoy-cyber.github.io/granted-capital-funding/" />
-  <meta property="og:image" content="https://jashidulislamhridoy-cyber.github.io/granted-capital-funding/brand-logo.png" />
+  <meta property="og:url" content="https://gfundingcredit.com/" />
+  <meta property="og:image" content="https://gfundingcredit.com/brand-logo.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-  <link rel="canonical" href="https://jashidulislamhridoy-cyber.github.io/granted-capital-funding/" />
+  <link rel="canonical" href="https://gfundingcredit.com/" />
   <link rel="icon" type="image/png" href="brand-logo.png" />
   <link rel="apple-touch-icon" href="brand-logo.png" />
   <script src="https://cdn.tailwindcss.com"></script>
@@ -1352,7 +1352,7 @@
   "hero_subtitle_html": "Scale your company, acquire luxury assets, or fuel cash flow with <strong class=\"text-white\">12–18 months of 0% interest capital<\/strong>. Zero collateral, zero tax returns, and zero upfront equity required.",
   "founder_bio_html": "Aaron Lee is the Founder &amp; Chief Capital Strategist of <strong class=\"text-white\">Granted Capital Funding<\/strong> (<em class=\"text-gold-light\">By Aaron Lee Enterprises<\/em>). He specializes in helping US entrepreneurs and active LLC owners secure <strong class=\"text-white\">$50,000 – $150,000+ in 0% APR corporate funding<\/strong> without collateral or tax returns, alongside <strong class=\"text-white\">Credit Restoration<\/strong> and <strong class=\"text-white\">Credit to Keys<\/strong> mortgage readiness.",
   "footer_disclosure_html": "<strong class=\"text-zinc-400\">CROA &amp; Regulatory Disclosure:<\/strong> Granted Capital Funding (by Aaron Lee Enterprises, formerly Guaranteed Capital &amp; Credit) operates as a credit services organization subject to the Credit Repair Organizations Act (CROA). You have the right to dispute inaccurate information in your credit report directly with consumer reporting agencies at no charge. Granted Capital Funding is not a direct bank or financial lender; all 0% APR corporate funding ($50,000–$150,000+ for 12–18 months) is subject to third-party bank underwriting, personal credit profile (680+ FICO), and active US LLC standing. <strong class=\"text-zinc-400\">Affiliate Disclosure:<\/strong> Granted Capital Funding may earn a commission when you sign up for MyScoreIQ through our links, at no additional cost to you.",
-  "canonical_domain": "",
+  "canonical_domain": "https://gfundingcredit.com",
   "og_image_url": "",
   "seo_title": "Granted Capital Funding | $50K–$150K+ at 0% APR | By Aaron Lee Enterprises",
   "seo_description": "Unlock $50,000 – $150,000+ in 0% APR Business Funding for 12–18 months with no collateral or tax returns. Founded by Aaron Lee (Aaron Lee Enterprises).",
@@ -1848,7 +1848,7 @@
     function setHtml(id, html) { const el = document.getElementById(id); if (el && html) el.innerHTML = html; }
 
     // ---------------- SEO / AEO: canonical, social tags, JSON-LD ----------------
-    const GH_ORIGIN = 'https://jashidulislamhridoy-cyber.github.io/granted-capital-funding/';
+    const SITE_ORIGIN = 'https://gfundingcredit.com/';
     function plainText(html) {
       const d = document.createElement('div');
       d.innerHTML = html || '';
@@ -1862,8 +1862,8 @@
     }
     function applySeo() {
       const s = settings;
-      // Canonical base: your custom .com once set in admin, otherwise the GitHub Pages URL
-      const base = (s.canonical_domain || '').trim().replace(/\/+$/, '') || GH_ORIGIN.replace(/\/+$/, '');
+      // Canonical base: the custom domain (set in admin), otherwise the site URL
+      const base = (s.canonical_domain || '').trim().replace(/\/+$/, '') || SITE_ORIGIN.replace(/\/+$/, '');
       const canonical = base + '/';
       const title = (s.seo_title || '').trim();
       const desc = (s.seo_description || '').trim();
