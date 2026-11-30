@@ -602,7 +602,8 @@
     // ---------------- LISTS: proof / reviews / faqs ----------------
     const LISTS = {
       proof_gallery: { el: 'proofList', blank: { title: 'New Result', amount: '$100,000 @ 0% APR', category: 'Exotic Cars', client: 'Client LLC • Funded in 10 Days', image_url: '' } },
-      client_reviews: { el: 'reviewList', blank: { name: 'New Client', business: 'Business LLC', amount: '$100,000 @ 0% APR', stars: 5, text: 'Write the testimonial here.' } },
+      client_reviews: { el: 'reviewList', blank: { name: 'New Client', tag: 'Business Funding', review_date: '', verified_badge: false, source: 'Facebook Verified', avatar_url: '', stars: 5, text: 'Write the testimonial here.' } },
+      
       faqs: { el: 'faqList', blank: { question: 'New question?', answer_html: 'Answer goes here.' } }
     };
     const DATA = { proof_gallery: [], client_reviews: [], faqs: [] };
@@ -628,11 +629,18 @@
           <div><label class="lbl">Subtitle</label><input data-f="client" class="inp" value="${esc(r.client)}" /></div>
           <div class="grid grid-cols-2 gap-2 items-end">${orderInput(r)}${activeToggle(r)}</div>${actions(t, r.id)}</div>`).join('');
       if (t === 'client_reviews') html = rows.map(r => `<div class="card p-4 space-y-3 bg-obsidian" data-row="${r.id}">
+          <div class="flex items-center gap-3">
+            ${r.avatar_url ? `<img src="${esc(r.avatar_url)}" class="w-14 h-14 rounded-full object-cover border-2 border-gold/60 bg-black shrink-0" alt="" />` : `<div class="w-14 h-14 rounded-full bg-zinc-800 border border-white/10 shrink-0"></div>`}
+            <div class="min-w-0 flex-1"><label class="lbl">Client photo (square, JPG/PNG)</label><input type="file" accept="image/*" class="text-xs" onchange="uploadReviewAvatar(event,${r.id})" /></div>
+          </div>
           <div class="grid grid-cols-2 gap-2"><div><label class="lbl">Client name</label><input data-f="name" class="inp" value="${esc(r.name)}" /></div>
-          <div><label class="lbl">Business</label><input data-f="business" class="inp" value="${esc(r.business)}" /></div></div>
-          <div class="grid grid-cols-2 gap-2"><div><label class="lbl">Funded badge</label><input data-f="amount" class="inp" value="${esc(r.amount)}" /></div>
+          <div><label class="lbl">Tag</label><select data-f="tag" class="inp">${['', 'Business Funding', 'Credit Restoration', 'Credit to Keys'].map(c => `<option ${c === (r.tag || '') ? 'selected' : ''} value="${esc(c)}">${c || '— none —'}</option>`).join('')}</select></div></div>
+          <div class="grid grid-cols-2 gap-2"><div><label class="lbl">Review date (e.g. 30 September)</label><input data-f="review_date" class="inp" value="${esc(r.review_date || '')}" /></div>
           <div><label class="lbl">Stars</label><select data-f="stars" class="inp">${[5, 4, 3, 2, 1].map(n => `<option value="${n}" ${n === r.stars ? 'selected' : ''}>${'★'.repeat(n)}</option>`).join('')}</select></div></div>
-          <div><label class="lbl">Testimonial</label><textarea data-f="text" rows="3" class="inp">${esc(r.text)}</textarea></div>
+          <div class="grid grid-cols-2 gap-2"><div><label class="lbl">Source badge</label><input data-f="source" class="inp" value="${esc(r.source || '')}" placeholder="Facebook Verified" /></div>
+          <div><label class="lbl">Avatar URL / path</label><input data-f="avatar_url" class="inp" value="${esc(r.avatar_url || '')}" placeholder="assets/reviews/…" /></div></div>
+          <label class="flex items-center gap-2 text-xs text-zinc-300"><input type="checkbox" data-f="verified_badge" ${r.verified_badge ? 'checked' : ''} /> Show blue verified check next to name</label>
+          <div><label class="lbl">Testimonial</label><textarea data-f="text" rows="4" class="inp">${esc(r.text)}</textarea></div>
           <div class="grid grid-cols-2 gap-2 items-end">${orderInput(r)}${activeToggle(r)}</div>${actions(t, r.id)}</div>`).join('');
       if (t === 'faqs') html = rows.map(r => `<div class="card p-4 space-y-3 bg-obsidian" data-row="${r.id}">
           <div><label class="lbl">Question</label><input data-f="question" class="inp" value="${esc(r.question)}" /></div>
@@ -669,6 +677,16 @@
         const { error } = await sb.from('proof_gallery').update({ image_url: url }).eq('id', id);
         if (error) throw error;
         toast('Photo updated'); loadLists();
+      } catch (e) { toast(e.message, false); }
+    }
+
+    async function uploadReviewAvatar(ev, id) {
+      const file = ev.target.files[0]; if (!file) return;
+      try {
+        const url = await putFile(file, 'reviews');
+        const { error } = await sb.from('client_reviews').update({ avatar_url: url }).eq('id', id);
+        if (error) throw error;
+        toast('Client photo updated'); loadLists();
       } catch (e) { toast(e.message, false); }
     }
 

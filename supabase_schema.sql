@@ -65,6 +65,13 @@ create table if not exists public.client_reviews (
   created_at timestamptz not null default now()
 );
 
+-- Review upgrade (idempotent): client photo, tag pill, date, source badge, verified check
+alter table public.client_reviews add column if not exists avatar_url     text    not null default '';
+alter table public.client_reviews add column if not exists tag            text    not null default '';
+alter table public.client_reviews add column if not exists review_date    text    not null default '';
+alter table public.client_reviews add column if not exists verified_badge boolean not null default false;
+alter table public.client_reviews add column if not exists source         text    not null default '';
+
 create table if not exists public.faqs (
   id          bigint generated always as identity primary key,
   sort_order  int  not null default 0,
@@ -257,16 +264,20 @@ select * from (values
 ) as v(sort_order, title, amount, category, client, image_url)
 where not exists (select 1 from public.proof_gallery);
 
-insert into public.client_reviews (sort_order, name, business, amount, stars, text)
-select * from (values
-  (1, 'Marcus T.', 'Freight Operator', 'Equipment Funded', 5, 'Two collections removed in five weeks, and got logistics equipment funding right after.'),
-  (2, 'Elena & David R.', 'Homeowners • Credit to Keys', '700+ Score', 5, 'Credit to Keys program raised my score above 700. We just closed on our family home!'),
-  (3, 'Jason K.', 'E-Commerce Founder', '$65,000 @ 0% APR', 5, 'The audit was incredible. Secured a $65k unsecured line of credit within weeks.'),
-  (4, 'Derrick Vance', 'Vance Luxury Fleet LLC', '$145,000 @ 0% APR', 5, 'Aaron Lee structured our multi-bank stack in 12 days flat. We secured $145K at 0% APR for 18 months with zero tax returns and added two exotic vehicles to our fleet.'),
-  (5, 'Sophia Martinez', 'Aura Aesthetics LLC', '$110,000 @ 0% APR', 5, 'Banks turned us down for months because our LLC was under a year old. Granted Capital Funding got us $110K at 0% interest without touching our personal DTI.'),
-  (6, 'Brandon Brooks', 'Brooks Property Group LLC', '$150,000 @ 0% APR', 5, 'Transparent, fast, and institutional-grade execution. Having $150K at 0% APR allowed us to renovate two properties simultaneously without paying 14% hard money rates.')
-) as v(sort_order, name, business, amount, stars, text)
-where not exists (select 1 from public.client_reviews);
+-- Remove the original demo reviews (matched by name only, so admin-added reviews are never touched)
+delete from public.client_reviews
+where name in ('Marcus T.','Elena & David R.','Jason K.','Derrick Vance','Sophia Martinez','Brandon Brooks')
+  and source = '';
+
+insert into public.client_reviews (sort_order, name, business, tag, amount, stars, review_date, verified_badge, source, avatar_url, text)
+select v.sort_order, v.name, '', v.tag, '', 5, v.review_date, v.verified_badge, 'Facebook Verified', v.avatar_url, v.text from (values
+  (1, 'Shaye Erika', 'Credit Restoration', '30 September', true, 'assets/reviews/review-shaye.png', 'Highly recommend! We are only 30 days into a 90-day plan, and my credit guy has already done wonders. He has already gotten two negative items completely removed, and my credit score has increased significantly! He is already saving me money, and I cannot wait to see the rest of the results over the next two months. Do not hesitate to work with him!'),
+  (2, 'Anez Al Maidah', 'Business Funding', '6 August', false, 'assets/reviews/review-anez.png', 'My wife and I want to really thank Aaron Lee! Thank you very much for helping us to get our business loan! By consulting us on how to move on this the process it was so easy and quick! We were surprised also on how quick the fund hit...with in the hour! I highly recommend!'),
+  (3, 'Michele Arredondo', 'Credit to Keys', '29 July', false, 'assets/reviews/review-michele.png', 'Aaron was there for my family and I every step of the way. He helped me build my credit from the bottom up, which would eventually lead to me being able to buy my house. From start to finish he answered any questions I had and when everything was set and done he still insured the after process was easy for me. Truly the best help I could''ve asked for and recommend for anyone who may be struggling with the home owning process.'),
+  (4, 'Acey Turner', 'Business Funding', '20 July', false, 'assets/reviews/review-acey.png', 'my guy Arron got me a business loan right when I needed it most ...5 star customer service and keeps in contact every step of the way ...must have!!!'),
+  (5, 'Jackelyn G Kelly', 'Credit Restoration', '24 June', true, 'assets/reviews/review-jackelyn.png', 'I had an outstanding experience with this credit service company. From the very beginning, the team was professional, knowledgeable, and genuinely committed to helping me improve my credit profile. They took the time to explain the process, answered all of my questions, and provided regular updates throughout the entire journey. Within a relatively short period of time, I saw significant improvements in my credit report and score. Their attention to detail, excellent customer service, and dedication to achieving results exceeded my expectations. If you’re looking for a trustworthy company that truly cares about helping clients reach their financial goals, I highly recommend their services. They made a stressful process simple and gave me the confidence to move forward with my future financial plans.')
+) as v(sort_order, name, tag, review_date, verified_badge, avatar_url, text)
+where not exists (select 1 from public.client_reviews where source = 'Facebook Verified');
 
 insert into public.faqs (sort_order, question, answer_html)
 select * from (values

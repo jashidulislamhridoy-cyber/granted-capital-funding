@@ -54,6 +54,7 @@
   </script>
 
   <style>
+    .review-clamp { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
     body {
       background-color: #09090B;
       color: #FFFFFF;
@@ -1488,54 +1489,11 @@
   }
 ];
     const DEFAULT_REVIEWS = [
-  {
-    "sort_order": 1,
-    "name": "Marcus T.",
-    "business": "Freight Operator",
-    "amount": "Equipment Funded",
-    "stars": 5,
-    "text": "Two collections removed in five weeks, and got logistics equipment funding right after."
-  },
-  {
-    "sort_order": 2,
-    "name": "Elena & David R.",
-    "business": "Homeowners • Credit to Keys",
-    "amount": "700+ Score",
-    "stars": 5,
-    "text": "Credit to Keys program raised my score above 700. We just closed on our family home!"
-  },
-  {
-    "sort_order": 3,
-    "name": "Jason K.",
-    "business": "E-Commerce Founder",
-    "amount": "$65,000 @ 0% APR",
-    "stars": 5,
-    "text": "The audit was incredible. Secured a $65k unsecured line of credit within weeks."
-  },
-  {
-    "sort_order": 4,
-    "name": "Derrick Vance",
-    "business": "Vance Luxury Fleet LLC",
-    "amount": "$145,000 @ 0% APR",
-    "stars": 5,
-    "text": "Aaron Lee structured our multi-bank stack in 12 days flat. We secured $145K at 0% APR for 18 months with zero tax returns and added two exotic vehicles to our fleet."
-  },
-  {
-    "sort_order": 5,
-    "name": "Sophia Martinez",
-    "business": "Aura Aesthetics LLC",
-    "amount": "$110,000 @ 0% APR",
-    "stars": 5,
-    "text": "Banks turned us down for months because our LLC was under a year old. Granted Capital Funding got us $110K at 0% interest without touching our personal DTI."
-  },
-  {
-    "sort_order": 6,
-    "name": "Brandon Brooks",
-    "business": "Brooks Property Group LLC",
-    "amount": "$150,000 @ 0% APR",
-    "stars": 5,
-    "text": "Transparent, fast, and institutional-grade execution. Having $150K at 0% APR allowed us to renovate two properties simultaneously without paying 14% hard money rates."
-  }
+      {"sort_order": 1, "name": "Shaye Erika", "business": "", "tag": "Credit Restoration", "amount": "", "stars": 5, "review_date": "30 September", "verified_badge": true, "source": "Facebook Verified", "avatar_url": "assets/reviews/review-shaye.png", "active": true, "text": "Highly recommend! We are only 30 days into a 90-day plan, and my credit guy has already done wonders. He has already gotten two negative items completely removed, and my credit score has increased significantly! He is already saving me money, and I cannot wait to see the rest of the results over the next two months. Do not hesitate to work with him!"},
+      {"sort_order": 2, "name": "Anez Al Maidah", "business": "", "tag": "Business Funding", "amount": "", "stars": 5, "review_date": "6 August", "verified_badge": false, "source": "Facebook Verified", "avatar_url": "assets/reviews/review-anez.png", "active": true, "text": "My wife and I want to really thank Aaron Lee! Thank you very much for helping us to get our business loan! By consulting us on how to move on this the process it was so easy and quick! We were surprised also on how quick the fund hit...with in the hour! I highly recommend!"},
+      {"sort_order": 3, "name": "Michele Arredondo", "business": "", "tag": "Credit to Keys", "amount": "", "stars": 5, "review_date": "29 July", "verified_badge": false, "source": "Facebook Verified", "avatar_url": "assets/reviews/review-michele.png", "active": true, "text": "Aaron was there for my family and I every step of the way. He helped me build my credit from the bottom up, which would eventually lead to me being able to buy my house. From start to finish he answered any questions I had and when everything was set and done he still insured the after process was easy for me. Truly the best help I could've asked for and recommend for anyone who may be struggling with the home owning process."},
+      {"sort_order": 4, "name": "Acey Turner", "business": "", "tag": "Business Funding", "amount": "", "stars": 5, "review_date": "20 July", "verified_badge": false, "source": "Facebook Verified", "avatar_url": "assets/reviews/review-acey.png", "active": true, "text": "my guy Arron got me a business loan right when I needed it most ...5 star customer service and keeps in contact every step of the way ...must have!!!"},
+      {"sort_order": 5, "name": "Jackelyn G Kelly", "business": "", "tag": "Credit Restoration", "amount": "", "stars": 5, "review_date": "24 June", "verified_badge": true, "source": "Facebook Verified", "avatar_url": "assets/reviews/review-jackelyn.png", "active": true, "text": "I had an outstanding experience with this credit service company. From the very beginning, the team was professional, knowledgeable, and genuinely committed to helping me improve my credit profile. They took the time to explain the process, answered all of my questions, and provided regular updates throughout the entire journey. Within a relatively short period of time, I saw significant improvements in my credit report and score. Their attention to detail, excellent customer service, and dedication to achieving results exceeded my expectations. If you’re looking for a trustworthy company that truly cares about helping clients reach their financial goals, I highly recommend their services. They made a stressful process simple and gave me the confidence to move forward with my future financial plans."}
 ];
     const DEFAULT_FAQS = [
   {
@@ -1890,7 +1848,8 @@
         '@type': 'Review',
         author: { '@type': 'Person', name: r.name || 'Client' },
         reviewRating: { '@type': 'Rating', ratingValue: Math.max(1, Math.min(5, Number(r.stars) || 5)), bestRating: 5, worstRating: 1 },
-        reviewBody: plainText(r.text)
+        reviewBody: plainText(r.text),
+        ...(r.source ? { publisher: { '@type': 'Organization', name: 'Facebook' } } : {})
       }));
       const avg = reviews.length ? reviews.reduce((a, r) => a + r.reviewRating.ratingValue, 0) / reviews.length : 0;
       const phoneDigits = (settings.contact_phone || '').replace(/\D/g, '');
@@ -2114,26 +2073,49 @@
     function renderReviews() {
       const grid = document.getElementById('reviewsGrid');
       if (!grid) return;
+      const blueCheck = '<span title="Verified Facebook profile" class="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full bg-sky-500 text-white text-[9px] leading-none">✓</span>';
       grid.innerHTML = clientReviews.map(rev => {
         const n = Math.max(1, Math.min(5, Number(rev.stars) || 5));
+        const text = String(rev.text || '');
+        const long = text.length > 190;
+        const tag = rev.tag || rev.amount || '';
+        const avatar = safeUrl(rev.avatar_url, '');
+        const source = rev.source === 'Facebook Verified' ? 'Verified on Facebook' : (rev.source || '');
+        const initial = escapeHtml((rev.name || '?').trim().charAt(0).toUpperCase());
         return `
-          <div class="p-7 rounded-3xl bg-obsidian border border-white/10 hover:border-gold/40 flex flex-col justify-between transition-all shadow-lg">
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-4">
-                <div class="text-gold text-base tracking-wider">${'★'.repeat(n)}${'☆'.repeat(5 - n)}</div>
-                <span class="px-3 py-1 rounded-full bg-gold/15 text-gold-light font-mono text-xs font-bold">${escapeHtml(rev.amount)}</span>
-              </div>
-              <p class="text-zinc-300 text-sm leading-relaxed italic">"${escapeHtml(rev.text)}"</p>
+          <article class="p-7 rounded-3xl bg-obsidian border border-white/10 hover:border-gold/40 flex flex-col transition-all shadow-lg">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="text-gold text-base tracking-wider" aria-label="${n} out of 5 stars">${'★'.repeat(n)}${'☆'.repeat(5 - n)}</div>
+              ${tag ? `<span class="px-3 py-1 rounded-full bg-gold/15 text-gold-light font-mono text-[11px] font-bold whitespace-nowrap">${escapeHtml(tag)}</span>` : ''}
             </div>
-            <div class="mt-6 pt-4 border-t border-white/10">
-              <div class="font-bold text-white text-sm flex items-center gap-1.5">
-                <span>${escapeHtml(rev.name)}</span>
-                <span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 font-mono">✓ VERIFIED</span>
-              </div>
-              <div class="text-xs text-zinc-400 mt-0.5">${escapeHtml(rev.business)}</div>
+            <div class="flex-1">
+              <p class="text-zinc-300 text-sm leading-relaxed italic ${long ? 'review-clamp' : ''}">"${escapeHtml(text)}"</p>
+              ${long ? '<button type="button" onclick="toggleReview(this)" aria-expanded="false" class="mt-3 text-xs font-semibold text-gold hover:text-gold-light transition-colors">Read full review</button>' : ''}
             </div>
-          </div>`;
+            <div class="mt-6 pt-4 border-t border-white/10 flex items-center gap-3">
+              ${avatar
+                ? `<img src="${escapeHtml(avatar)}" alt="${escapeHtml(rev.name)}" width="48" height="48" loading="lazy" class="w-12 h-12 rounded-full object-cover border-2 border-gold/70 bg-obsidian shrink-0" />`
+                : `<div class="w-12 h-12 rounded-full bg-gold/15 border-2 border-gold/70 flex items-center justify-center text-gold font-bold shrink-0" aria-hidden="true">${initial}</div>`}
+              <div class="min-w-0">
+                <div class="font-bold text-white text-sm flex items-center gap-1.5 flex-wrap">
+                  <span>${escapeHtml(rev.name)}</span>${rev.verified_badge ? blueCheck : ''}
+                </div>
+                <div class="text-[11px] text-zinc-400 mt-0.5 flex items-center gap-1.5 flex-wrap">
+                  ${source ? `<span class="text-sky-400 font-semibold">${escapeHtml(source)}</span>` : ''}
+                  ${source && rev.review_date ? '<span aria-hidden="true">•</span>' : ''}
+                  ${rev.review_date ? `<span>${escapeHtml(rev.review_date)}</span>` : ''}
+                </div>
+              </div>
+            </div>
+          </article>`;
       }).join('');
+    }
+
+    function toggleReview(btn) {
+      const p = btn.previousElementSibling;
+      const open = p.classList.toggle('review-clamp') === false;
+      btn.textContent = open ? 'Show less' : 'Read full review';
+      btn.setAttribute('aria-expanded', String(open));
     }
 
     function renderFaqs() {
