@@ -203,7 +203,7 @@
             About
           </button>
           <button data-tab="proof" onclick="switchTab('proof')" class="nav-tab px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
-            Proof &amp; Cars
+            Programs &amp; Proof
           </button>
           <button data-tab="reviews" onclick="switchTab('reviews')" class="nav-tab px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
             Reviews
@@ -235,7 +235,7 @@
     <div id="mobileMenu" class="hidden lg:hidden bg-slateDark border-b border-white/10 px-4 pt-2 pb-5 space-y-1.5">
       <button data-tab="home" onclick="switchTab('home'); toggleMobileMenu(false)" class="nav-tab-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Home</button>
       <button data-tab="about" onclick="switchTab('about'); toggleMobileMenu(false)" class="nav-tab-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">About</button>
-      <button data-tab="proof" onclick="switchTab('proof'); toggleMobileMenu(false)" class="nav-tab-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Proof &amp; Cars</button>
+      <button data-tab="proof" onclick="switchTab('proof'); toggleMobileMenu(false)" class="nav-tab-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Programs &amp; Proof</button>
       <button data-tab="reviews" onclick="switchTab('reviews'); toggleMobileMenu(false)" class="nav-tab-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Reviews</button>
       <button data-tab="awards" onclick="switchTab('awards'); toggleMobileMenu(false)" class="nav-tab-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Awards</button>
       <button data-tab="process" onclick="switchTab('process'); toggleMobileMenu(false)" class="nav-tab-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Process &amp; FAQ</button>
@@ -615,19 +615,19 @@
     </section>
 
     <!-- =======================================================
-         SECTION 1: PROOF & CARS (12-Card Editable Gallery)
+         SECTION 1: FUNDING & CREDIT PROGRAMS (6-Card Editable Gallery)
     ======================================================= -->
     <section id="section-proof" class="py-20 bg-obsidian border-b border-white/10">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Section Header -->
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div>
-            <span class="text-xs font-mono uppercase tracking-[0.2em] text-gold">VERIFIED FUNDING RESULTS</span>
+            <span class="text-xs font-mono uppercase tracking-[0.2em] text-gold">FUNDING &amp; CREDIT PROGRAMS</span>
             <h2 class="font-playfair text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2">
-              Client Fleet &amp; <span class="text-gold-gradient">Bank Approvals</span>
+              Typical Funding &amp; <span class="text-gold-gradient">Credit Scenarios</span>
             </h2>
             <p class="text-zinc-400 mt-3 max-w-2xl text-sm sm:text-base">
-              Real 0% APR corporate credit lines, luxury exotic acquisitions, and direct bank funding approvals secured for our US LLC clients.
+              Representative 0% APR business funding programs and credit restoration milestones tailored for US LLC owners and homebuyers.
             </p>
           </div>
 
@@ -636,23 +636,24 @@
         <!-- Category Filter Pills -->
         <div class="flex flex-wrap items-center gap-2.5 mb-8" id="proofFilterBar">
           <button onclick="filterProof('All')" data-filter="All" class="proof-filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-gold-gradient text-obsidian transition-all">
-            All Results (12)
+            All Programs (6)
           </button>
-          <button onclick="filterProof('Exotic Cars')" data-filter="Exotic Cars" class="proof-filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slateCard text-zinc-300 border border-white/10 hover:border-gold/50 transition-all">
-            Exotic Cars
+          <button onclick="filterProof('Business Funding')" data-filter="Business Funding" class="proof-filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slateCard text-zinc-300 border border-white/10 hover:border-gold/50 transition-all">
+            Business Funding
           </button>
-          <button onclick="filterProof('Real Estate & Homes')" data-filter="Real Estate & Homes" class="proof-filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slateCard text-zinc-300 border border-white/10 hover:border-gold/50 transition-all">
-            Real Estate &amp; Homes
+          <button onclick="filterProof('Credit Restoration')" data-filter="Credit Restoration" class="proof-filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slateCard text-zinc-300 border border-white/10 hover:border-gold/50 transition-all">
+            Credit Restoration
           </button>
-          <button onclick="filterProof('Bank Approvals')" data-filter="Bank Approvals" class="proof-filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slateCard text-zinc-300 border border-white/10 hover:border-gold/50 transition-all">
-            Bank Approvals
+          <button onclick="filterProof('Bank Stacking')" data-filter="Bank Stacking" class="proof-filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slateCard text-zinc-300 border border-white/10 hover:border-gold/50 transition-all">
+            Bank Stacking
           </button>
         </div>
 
-        <!-- 12-Card Proof Gallery Grid -->
+        <!-- Program Cards Grid -->
         <div id="proofGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
           <!-- Rendered dynamically via JS -->
         </div>
+        <p class="mt-10 text-center text-xs text-zinc-500 max-w-3xl mx-auto leading-relaxed">Representative funding and credit scenarios shown for illustration. Individual approvals, limits, and timelines vary based on credit profile and bank underwriting.</p>
       </div>
     </section>
 
@@ -1253,7 +1254,7 @@
           <ul class="space-y-2 text-sm text-zinc-400">
             <li><button onclick="switchTab('home')" class="hover:text-gold transition-colors">Home Overview</button></li>
             <li><button onclick="switchTab('about')" class="hover:text-gold transition-colors">About Aaron Lee</button></li>
-            <li><button onclick="switchTab('proof')" class="hover:text-gold transition-colors">Proof &amp; Cars Gallery</button></li>
+            <li><button onclick="switchTab('proof')" class="hover:text-gold transition-colors">Programs &amp; Proof</button></li>
             <li><button onclick="switchTab('reviews')" class="hover:text-gold transition-colors">Verified Client Reviews</button></li>
             <li><button onclick="switchTab('awards')" class="hover:text-gold transition-colors">0% APR vs Loans</button></li>
             <li><button onclick="switchTab('process')" class="hover:text-gold transition-colors">Process &amp; FAQ</button></li>
@@ -1379,115 +1380,13 @@
   "custom_head_scripts": ""
 };
     const DEFAULT_PROOF_ITEMS = [
-  {
-    "sort_order": 1,
-    "title": "Bugatti Chiron Pur Sport",
-    "amount": "$150,000 @ 0% APR",
-    "category": "Exotic Cars",
-    "client": "Miami Exotic Rentals LLC • Funded in 11 Days",
-    "image_url": "proof-01.png",
-    "image": "proof-01.png"
-  },
-  {
-    "sort_order": 2,
-    "title": "Chase Ink Business Premier",
-    "amount": "$85,000 Approved",
-    "category": "Bank Approvals",
-    "client": "Apex E-Commerce Group LLC • 0% Intro APR",
-    "image_url": "proof-05.png",
-    "image": "proof-05.png"
-  },
-  {
-    "sort_order": 3,
-    "title": "Modern Poolside Luxury Villa",
-    "amount": "724 FICO • Closed",
-    "category": "Real Estate & Homes",
-    "client": "Credit to Keys Program • Mortgage Ready",
-    "image_url": "proof-03.png",
-    "image": "proof-03.png"
-  },
-  {
-    "sort_order": 4,
-    "title": "Mercedes-AMG G63 Wagon",
-    "amount": "$150,000 @ 0% APR",
-    "category": "Exotic Cars",
-    "client": "Vanguard Executive Fleet LLC • 18 Mos 0%",
-    "image_url": "proof-04.png",
-    "image": "proof-04.png"
-  },
-  {
-    "sort_order": 5,
-    "title": "Amex Business Gold & Platinum Stack",
-    "amount": "$115,000 Combined",
-    "category": "Bank Approvals",
-    "client": "Titan Logistics Holdings LLC • Zero Tax Returns",
-    "image_url": "proof-08.png",
-    "image": "proof-08.png"
-  },
-  {
-    "sort_order": 6,
-    "title": "Porsche Panamera Turbo S",
-    "amount": "$130,000 @ 0% APR",
-    "category": "Exotic Cars",
-    "client": "Scottsdale Luxury Holdings LLC • 12 Days",
-    "image_url": "proof-06.png",
-    "image": "proof-06.png"
-  },
-  {
-    "sort_order": 7,
-    "title": "Contemporary White Estate",
-    "amount": "$120,000 Rehab Line",
-    "category": "Real Estate & Homes",
-    "client": "BRRRR Capital Partners LLC • 0% APR Stacking",
-    "image_url": "proof-07.png",
-    "image": "proof-07.png"
-  },
-  {
-    "sort_order": 8,
-    "title": "U.S. Bank Triple Cash Corporate Line",
-    "amount": "$95,000 Approved • Zero Tax Returns",
-    "category": "Bank Approvals",
-    "client": "Summit MedSpa Ventures LLC • 15 Mos 0% APR",
-    "image_url": "proof-11.png",
-    "image": "proof-11.png"
-  },
-  {
-    "sort_order": 9,
-    "title": "Rolls-Royce Wraith Black Badge",
-    "amount": "$150,000+ Stack",
-    "category": "Exotic Cars",
-    "client": "Crown Chauffeur Concierge LLC • Houston, TX",
-    "image_url": "proof-09.png",
-    "image": "proof-09.png"
-  },
-  {
-    "sort_order": 10,
-    "title": "Palm-Lined Executive Residence",
-    "amount": "718 FICO • Approved",
-    "category": "Real Estate & Homes",
-    "client": "Credit to Keys Underwriting • Closed in 30 Days",
-    "image_url": "proof-10.png",
-    "image": "proof-10.png"
-  },
-  {
-    "sort_order": 11,
-    "title": "Truist & PNC Multi-Bank Stack",
-    "amount": "$110,000 @ 0% APR",
-    "category": "Bank Approvals",
-    "client": "NextGen Solar Solutions LLC • Unsecured",
-    "image_url": "proof-02.png",
-    "image": "proof-02.png"
-  },
-  {
-    "sort_order": 12,
-    "title": "Ferrari F8 Tributo Acquisition",
-    "amount": "$140,000 @ 0% APR",
-    "category": "Exotic Cars",
-    "client": "Prestige Auto Group LLC • Zero Collateral",
-    "image_url": "proof-12.png",
-    "image": "proof-12.png"
-  }
-];
+  {"sort_order": 1, "title": "E-Commerce & Amazon FBA Inventory", "amount": "$50K – $85K @ 0% APR", "category": "Business Funding", "client": "12–18 Mos 0% Intro APR • No Tax Returns", "image_url": "", "image": ""},
+  {"sort_order": 2, "title": "Trucking & Logistics Fleet Expansion", "amount": "$65K – $110K @ 0% APR", "category": "Business Funding", "client": "Multiple 0% Business Credit Lines Stacked", "image_url": "", "image": ""},
+  {"sort_order": 3, "title": "Real Estate Rehab & Contracting Capital", "amount": "$75K – $125K Credit Line", "category": "Bank Stacking", "client": "Fast Unsecured Working Capital • 10–14 Days", "image_url": "", "image": ""},
+  {"sort_order": 4, "title": "Credit-to-Keys Homebuyer Readiness", "amount": "540 → 715+ FICO Target", "category": "Credit Restoration", "client": "Negative Item Dispute & Utilization Optimization", "image_url": "", "image": ""},
+  {"sort_order": 5, "title": "Chase Ink & Amex Business Card Stack", "amount": "$60K – $100K Combined", "category": "Bank Stacking", "client": "Tier-1 Corporate Credit • Reports Only to EIN", "image_url": "", "image": ""},
+  {"sort_order": 6, "title": "Personal Credit Profile Rebuild", "amount": "30–90 Day Action Plan", "category": "Credit Restoration", "client": "Collections, Late Payments & Inquiry Cleanup", "image_url": "", "image": ""}
+  ];
     const DEFAULT_REVIEWS = [
       {"sort_order": 1, "name": "Shaye Erika", "business": "", "tag": "Credit Restoration", "amount": "", "stars": 5, "review_date": "30 September", "verified_badge": true, "source": "Facebook Verified", "avatar_url": "assets/reviews/review-shaye.png", "active": true, "text": "Highly recommend! We are only 30 days into a 90-day plan, and my credit guy has already done wonders. He has already gotten two negative items completely removed, and my credit score has increased significantly! He is already saving me money, and I cannot wait to see the rest of the results over the next two months. Do not hesitate to work with him!"},
       {"sort_order": 2, "name": "Anez Al Maidah", "business": "", "tag": "Business Funding", "amount": "", "stars": 5, "review_date": "6 August", "verified_badge": false, "source": "Facebook Verified", "avatar_url": "assets/reviews/review-anez.png", "active": true, "text": "My wife and I want to really thank Aaron Lee! Thank you very much for helping us to get our business loan! By consulting us on how to move on this the process it was so easy and quick! We were surprised also on how quick the fund hit...with in the hour! I highly recommend!"},
@@ -2031,7 +1930,7 @@
     }
 
     // =====================================================================
-    // 6. PROOF & CARS GALLERY
+    // 6. PROGRAMS & PROOF GALLERY
     // =====================================================================
     function renderProofGallery() {
       const grid = document.getElementById('proofGrid');
@@ -2041,11 +1940,17 @@
         <article class="rounded-3xl bg-slateCard border border-white/10 hover:border-gold/45 overflow-hidden flex flex-col justify-between transition-all group shadow-lg">
           <div>
             <div class="relative aspect-[16/11] bg-obsidian overflow-hidden">
-              <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy"
+              ${item.image
+                ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy"
                 onerror="this.onerror=null;this.src='brand-logo.png'"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-              <div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-gold-gradient text-obsidian font-mono font-extrabold text-[11px] shadow-md">${escapeHtml(item.amount)}</div>
-              <div class="absolute bottom-3 right-3 px-2.5 py-0.5 rounded-md bg-black/75 text-[10px] font-mono text-zinc-300">${escapeHtml(item.category)}</div>
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />`
+                : `<div class="w-full h-full flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-zinc-900 via-obsidian to-zinc-900 px-6 text-center">
+                     <div class="font-cinzel text-gold-gradient text-3xl sm:text-4xl font-bold leading-tight">${escapeHtml(item.amount)}</div>
+                     <div class="h-px w-16 bg-gold/60"></div>
+                     <div class="font-mono text-[10px] uppercase tracking-[0.2em] text-zinc-400">${escapeHtml(item.category)}</div>
+                   </div>`}
+              ${item.image ? `<div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-gold-gradient text-obsidian font-mono font-extrabold text-[11px] shadow-md">${escapeHtml(item.amount)}</div>
+              <div class="absolute bottom-3 right-3 px-2.5 py-0.5 rounded-md bg-black/75 text-[10px] font-mono text-zinc-300">${escapeHtml(item.category)}</div>` : ''}
             </div>
             <div class="p-5">
               <h3 class="font-playfair font-bold text-lg text-white group-hover:text-gold-light transition-colors">${escapeHtml(item.title)}</h3>
@@ -2054,7 +1959,7 @@
           </div>
         </article>`).join('');
       const allBtn = document.querySelector('.proof-filter-btn[data-filter="All"]');
-      if (allBtn) allBtn.textContent = `All Results (${proofItems.length})`;
+      if (allBtn) allBtn.textContent = `All Programs (${proofItems.length})`;
     }
 
     function filterProof(category) {

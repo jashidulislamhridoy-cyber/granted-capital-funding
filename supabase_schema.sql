@@ -45,13 +45,19 @@ create table if not exists public.proof_gallery (
   sort_order int  not null default 0,
   title      text not null,
   amount     text not null default '',
-  category   text not null default 'Exotic Cars'
-             check (category in ('Exotic Cars','Real Estate & Homes','Bank Approvals')),
+  category   text not null default 'Business Funding'
+             check (category in ('Business Funding','Credit Restoration','Bank Stacking')),
   client     text not null default '',
   image_url  text not null default '',
   active     boolean not null default true,
   created_at timestamptz not null default now()
 );
+
+-- Program cards: category set updated (idempotent for existing projects)
+alter table public.proof_gallery drop constraint if exists proof_gallery_category_check;
+update public.proof_gallery set category = 'Business Funding' where category not in ('Business Funding','Credit Restoration','Bank Stacking');
+alter table public.proof_gallery add constraint proof_gallery_category_check
+  check (category in ('Business Funding','Credit Restoration','Bank Stacking'));
 
 create table if not exists public.client_reviews (
   id         bigint generated always as identity primary key,
@@ -247,22 +253,18 @@ insert into public.site_settings (key, value) values
   ('custom_head_scripts', '')
 on conflict (key) do nothing;
 
+-- Program cards (replaces the earlier car/mansion demo gallery; matched by title only)
+delete from public.proof_gallery where title in ('Bugatti Chiron Pur Sport','Chase Ink Business Premier','Mercedes-AMG G63 Wagon','Porsche Panamera Turbo S','Rolls-Royce Wraith Black Badge','Ferrari F8 Tributo Acquisition');
 insert into public.proof_gallery (sort_order, title, amount, category, client, image_url)
 select * from (values
-  (1, 'Bugatti Chiron Pur Sport', '$150,000 @ 0% APR', 'Exotic Cars', 'Miami Exotic Rentals LLC • Funded in 11 Days', 'proof-01.png'),
-  (2, 'Chase Ink Business Premier', '$85,000 Approved', 'Bank Approvals', 'Apex E-Commerce Group LLC • 0% Intro APR', 'proof-05.png'),
-  (3, 'Modern Poolside Luxury Villa', '724 FICO • Closed', 'Real Estate & Homes', 'Credit to Keys Program • Mortgage Ready', 'proof-03.png'),
-  (4, 'Mercedes-AMG G63 Wagon', '$150,000 @ 0% APR', 'Exotic Cars', 'Vanguard Executive Fleet LLC • 18 Mos 0%', 'proof-04.png'),
-  (5, 'Amex Business Gold & Platinum Stack', '$115,000 Combined', 'Bank Approvals', 'Titan Logistics Holdings LLC • Zero Tax Returns', 'proof-08.png'),
-  (6, 'Porsche Panamera Turbo S', '$130,000 @ 0% APR', 'Exotic Cars', 'Scottsdale Luxury Holdings LLC • 12 Days', 'proof-06.png'),
-  (7, 'Contemporary White Estate', '$120,000 Rehab Line', 'Real Estate & Homes', 'BRRRR Capital Partners LLC • 0% APR Stacking', 'proof-07.png'),
-  (8, 'U.S. Bank Triple Cash Corporate Line', '$95,000 Approved • Zero Tax Returns', 'Bank Approvals', 'Summit MedSpa Ventures LLC • 15 Mos 0% APR', 'proof-11.png'),
-  (9, 'Rolls-Royce Wraith Black Badge', '$150,000+ Stack', 'Exotic Cars', 'Crown Chauffeur Concierge LLC • Houston, TX', 'proof-09.png'),
-  (10, 'Palm-Lined Executive Residence', '718 FICO • Approved', 'Real Estate & Homes', 'Credit to Keys Underwriting • Closed in 30 Days', 'proof-10.png'),
-  (11, 'Truist & PNC Multi-Bank Stack', '$110,000 @ 0% APR', 'Bank Approvals', 'NextGen Solar Solutions LLC • Unsecured', 'proof-02.png'),
-  (12, 'Ferrari F8 Tributo Acquisition', '$140,000 @ 0% APR', 'Exotic Cars', 'Prestige Auto Group LLC • Zero Collateral', 'proof-12.png')
+  (1, 'E-Commerce & Amazon FBA Inventory', '$50K – $85K @ 0% APR', 'Business Funding', '12–18 Mos 0% Intro APR • No Tax Returns', ''),
+  (2, 'Trucking & Logistics Fleet Expansion', '$65K – $110K @ 0% APR', 'Business Funding', 'Multiple 0% Business Credit Lines Stacked', ''),
+  (3, 'Real Estate Rehab & Contracting Capital', '$75K – $125K Credit Line', 'Bank Stacking', 'Fast Unsecured Working Capital • 10–14 Days', ''),
+  (4, 'Credit-to-Keys Homebuyer Readiness', '540 → 715+ FICO Target', 'Credit Restoration', 'Negative Item Dispute & Utilization Optimization', ''),
+  (5, 'Chase Ink & Amex Business Card Stack', '$60K – $100K Combined', 'Bank Stacking', 'Tier-1 Corporate Credit • Reports Only to EIN', ''),
+  (6, 'Personal Credit Profile Rebuild', '30–90 Day Action Plan', 'Credit Restoration', 'Collections, Late Payments & Inquiry Cleanup', '')
 ) as v(sort_order, title, amount, category, client, image_url)
-where not exists (select 1 from public.proof_gallery);
+where not exists (select 1 from public.proof_gallery where title = v.title);
 
 -- Remove the original demo reviews (matched by name only, so admin-added reviews are never touched)
 delete from public.client_reviews

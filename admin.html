@@ -196,7 +196,7 @@
         </div>
 
         <div class="card p-5 space-y-4">
-          <div class="flex items-center justify-between gap-3"><h3 class="font-playfair text-xl font-bold">Proof &amp; Cars Gallery</h3><button class="btn-gold bg-gold-gradient" onclick="addRow('proof_gallery')">+ Add Card</button></div>
+          <div class="flex items-center justify-between gap-3"><h3 class="font-playfair text-xl font-bold">Programs &amp; Proof Cards</h3><button class="btn-gold bg-gold-gradient" onclick="addRow('proof_gallery')">+ Add Card</button></div>
           <div id="proofList" class="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-4"></div>
         </div>
 
@@ -265,7 +265,7 @@
     const CFG = window.GCF_CONFIG || {};
     const sb = (CFG.SUPABASE_URL && CFG.SUPABASE_ANON_KEY && window.supabase) ? window.supabase.createClient(CFG.SUPABASE_URL, CFG.SUPABASE_ANON_KEY) : null;
     const STATUSES = ['New Lead', 'Call Booked', 'In Review', 'Approved', 'Funded'];
-    const CATEGORIES = ['Exotic Cars', 'Real Estate & Homes', 'Bank Approvals'];
+    const CATEGORIES = ['Business Funding', 'Credit Restoration', 'Bank Stacking'];
     const $ = id => document.getElementById(id);
     const esc = v => (v === null || v === undefined) ? '' : String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
     let SETTINGS = {}, LEADS = [];
@@ -601,7 +601,7 @@
 
     // ---------------- LISTS: proof / reviews / faqs ----------------
     const LISTS = {
-      proof_gallery: { el: 'proofList', blank: { title: 'New Result', amount: '$100,000 @ 0% APR', category: 'Exotic Cars', client: 'Client LLC • Funded in 10 Days', image_url: '' } },
+      proof_gallery: { el: 'proofList', blank: { title: 'New Result', amount: '$100,000 @ 0% APR', category: 'Business Funding', client: 'Client LLC • Funded in 10 Days', image_url: '' } },
       client_reviews: { el: 'reviewList', blank: { name: 'New Client', tag: 'Business Funding', review_date: '', verified_badge: false, source: 'Facebook Verified', avatar_url: '', stars: 5, text: 'Write the testimonial here.' } },
       
       faqs: { el: 'faqList', blank: { question: 'New question?', answer_html: 'Answer goes here.' } }
