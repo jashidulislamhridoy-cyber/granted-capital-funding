@@ -353,3 +353,12 @@ insert into public.site_settings (key, value) values
   ('seo_title', 'Granted Capital Funding | $50K–$150K+ at 0% APR | By Aaron Lee Enterprises'),
   ('seo_description', 'Unlock $50,000 – $150,000+ in 0% APR Business Funding for 12–18 months with no collateral or tax returns. Founded by Aaron Lee (Aaron Lee Enterprises).')
 on conflict (key) do nothing;
+
+-- =====================================================================
+-- 6) apply.html — Meta Ads landing page leads  (idempotent)
+--    Allows leads.source = 'ad_landing_page'. Until this runs, apply.html
+--    saves its leads with source = 'prequal' (landing_page = /apply.html).
+-- =====================================================================
+alter table public.leads drop constraint if exists leads_source_check;
+alter table public.leads add constraint leads_source_check
+  check (source in ('prequal','checklist','vault','ad_landing_page'));

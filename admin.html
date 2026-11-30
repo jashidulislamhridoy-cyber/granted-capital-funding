@@ -148,7 +148,7 @@
         </div>
         <div class="card p-4 grid grid-cols-1 md:grid-cols-5 gap-3">
           <input id="fSearch" class="inp" placeholder="Search name, email, phone, business…" />
-          <select id="fSource" class="inp"><option value="">All forms</option><option value="prequal">Pre-Qualification</option><option value="checklist">Checklist opt-in</option><option value="vault">Document Vault</option></select>
+          <select id="fSource" class="inp"><option value="">All forms</option><option value="prequal">Pre-Qualification</option><option value="checklist">Checklist opt-in</option><option value="vault">Document Vault</option><option value="ad_landing_page">Meta Ad Landing (apply.html)</option></select>
           <select id="fStatus" class="inp"><option value="">All statuses</option></select>
           <select id="fProgram" class="inp"><option value="">All programs</option></select>
           <select id="fTier" class="inp"><option value="">All priority tracks</option><option>Tier-1 Priority</option><option>Credit Restoration / Keys Track</option><option>LLC Setup Needed</option><option>Checklist Opt-in</option></select>
@@ -466,7 +466,7 @@
       return LEADS.filter(l => (!src || l.source === src) && (!st || l.status === st) && (!pr || l.program === pr) && (!tr || l.lead_tier === tr) &&
         (!q || [l.name, l.email, l.phone, l.business].some(v => (v || '').toLowerCase().includes(q))));
     }
-    const FORM = { prequal: 'Pre-Qualification', checklist: 'Checklist', vault: 'Document Vault' };
+    const FORM = { prequal: 'Pre-Qualification', checklist: 'Checklist', vault: 'Document Vault', ad_landing_page: 'Meta Ad Landing' };
     function renderLeads() {
       const rows = filteredLeads();
       $('leadCount').textContent = `${rows.length} of ${LEADS.length} leads`;
