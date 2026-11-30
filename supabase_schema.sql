@@ -257,7 +257,7 @@ on conflict (key) do nothing;
 delete from public.proof_gallery where image_url like 'proof-%.png';
 insert into public.proof_gallery (sort_order, title, amount, category, client, image_url)
 select * from (values
-  (1, 'E-Commerce & Amazon FBA Inventory', '$50K – $85K @ 0% APR', 'Business Funding', '12–18 Mos 0% Intro APR • No Tax Returns', ''),
+  (1, 'Small Business Expansion & Working Capital', '$50K – $85K @ 0% APR', 'Business Funding', '0% Intro APR Credit Lines • No Tax Returns', ''),
   (2, 'Trucking & Logistics Fleet Expansion', '$65K – $110K @ 0% APR', 'Business Funding', 'Multiple 0% Business Credit Lines Stacked', ''),
   (3, 'Real Estate Rehab & Contracting Capital', '$75K – $125K Credit Line', 'Bank Stacking', 'Fast Unsecured Working Capital • 10–14 Days', ''),
   (4, 'Credit-to-Keys Homebuyer Readiness', '540 → 715+ FICO Target', 'Credit Restoration', 'Negative Item Dispute & Utilization Optimization', ''),
