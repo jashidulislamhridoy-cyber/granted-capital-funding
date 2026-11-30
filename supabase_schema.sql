@@ -253,8 +253,8 @@ insert into public.site_settings (key, value) values
   ('custom_head_scripts', '')
 on conflict (key) do nothing;
 
--- Program cards (replaces the earlier car/mansion demo gallery; matched by title only)
-delete from public.proof_gallery where title in ('Bugatti Chiron Pur Sport','Chase Ink Business Premier','Mercedes-AMG G63 Wagon','Porsche Panamera Turbo S','Rolls-Royce Wraith Black Badge','Ferrari F8 Tributo Acquisition');
+-- Program cards (replaces the earlier car/mansion demo gallery; removes demo rows by their proof-*.png image)
+delete from public.proof_gallery where image_url like 'proof-%.png';
 insert into public.proof_gallery (sort_order, title, amount, category, client, image_url)
 select * from (values
   (1, 'E-Commerce & Amazon FBA Inventory', '$50K – $85K @ 0% APR', 'Business Funding', '12–18 Mos 0% Intro APR • No Tax Returns', ''),
