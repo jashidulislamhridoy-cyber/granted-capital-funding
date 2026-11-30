@@ -228,9 +228,8 @@ create policy "vault admin delete"  on storage.objects for delete to authenticat
 insert into public.site_settings (key, value) values
   ('hero_badge', 'EXCLUSIVE FOR US LLCs & ENTREPRENEURS • 680+ CREDIT SCORE'),
   ('hero_headline_html', 'Unlock <span class="text-gold-gradient">$50,000 – $150,000+</span> in <span class="underline decoration-gold/60 underline-offset-8">0% APR</span> Business Funding'),
-  ('hero_subtitle_html', 'Scale your company, acquire luxury assets, or fuel cash flow with <strong class="text-white">12–18 months of 0% interest capital</strong>. Zero collateral, zero tax returns, and zero upfront equity required.'),
+  ('hero_subtitle_html', 'Scale your company, acquire luxury assets, or fuel cash flow with <strong class="text-white">representative 12–18 month 0% intro APR</strong>. Zero collateral, zero tax returns, and zero upfront equity required.'),
   ('founder_bio_html', 'Aaron Lee is the Founder &amp; Chief Capital Strategist of <strong class="text-white">Granted Capital Funding</strong> (<em class="text-gold-light">By Aaron Lee Enterprises</em>). He specializes in helping US entrepreneurs and active LLC owners secure <strong class="text-white">$50,000 – $150,000+ in 0% APR corporate funding</strong> without collateral or tax returns, alongside <strong class="text-white">Credit Restoration</strong> and <strong class="text-white">Credit to Keys</strong> mortgage readiness.'),
-  ('footer_disclosure_html', '<strong class="text-zinc-400">CROA &amp; Regulatory Disclosure:</strong> Granted Capital Funding (by Aaron Lee Enterprises, formerly Guaranteed Capital &amp; Credit) operates as a credit services organization subject to the Credit Repair Organizations Act (CROA). You have the right to dispute inaccurate information in your credit report directly with consumer reporting agencies at no charge. Granted Capital Funding is not a direct bank or financial lender; all 0% APR corporate funding ($50,000–$150,000+ for 12–18 months) is subject to third-party bank underwriting, personal credit profile (680+ FICO), and active US LLC standing. <strong class="text-zinc-400">Affiliate Disclosure:</strong> Granted Capital Funding may earn a commission when you sign up for MyScoreIQ through our links, at no additional cost to you.'),
   ('contact_phone', '+1 (210) 774-1154'),
   ('contact_email', 'aaronleeenterprises@gmail.com'),
   ('calendly_url', 'https://calendly.com/guaranteedcapitalandcredit'),
@@ -257,7 +256,7 @@ on conflict (key) do nothing;
 delete from public.proof_gallery where image_url like 'proof-%.png';
 insert into public.proof_gallery (sort_order, title, amount, category, client, image_url)
 select * from (values
-  (1, 'Small Business Expansion & Working Capital', '$50K – $85K @ 0% APR', 'Business Funding', '0% Intro APR Credit Lines • No Tax Returns', ''),
+  (1, 'Small Business Expansion & Working Capital', '$50K – $85K @ 0% APR', 'Business Funding', 'Representative 0% Intro APR Credit Lines', ''),
   (2, 'Trucking & Logistics Fleet Expansion', '$65K – $110K @ 0% APR', 'Business Funding', 'Multiple 0% Business Credit Lines Stacked', ''),
   (3, 'Real Estate Rehab & Contracting Capital', '$75K – $125K Credit Line', 'Bank Stacking', 'Fast Unsecured Working Capital • 10–14 Days', ''),
   (4, 'Credit-to-Keys Homebuyer Readiness', '540 → 715+ FICO Target', 'Credit Restoration', 'Negative Item Dispute & Utilization Optimization', ''),
