@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>60-Second Business Funding Eligibility Assessment | Granted Capital Funding</title>
-  <meta name="description" content="Take the 60-second eligibility assessment for representative $50K – $150K+ 0% intro APR business funding programs. No hard credit pull. Approval, limits and terms are set by lenders and vary." />
+  <title>Check Your 0% Intro APR Business Funding Options in 60 Seconds | Granted Capital Funding</title>
+  <meta name="description" content="Explore representative $50K – $150K+ 0% intro APR business capital programs, or a credit optimization roadmap if you're not fundable yet. Free 60-second check, no hard credit pull. Approval and terms vary by lender." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://gfundingcredit.com/apply.html" />
-  <meta property="og:title" content="60-Second Business Funding Eligibility Assessment | Granted Capital Funding" />
-  <meta property="og:description" content="Explore representative 0% intro APR business funding programs for US LLC owners. No hard credit pull to check eligibility. Approval and terms vary by lender." />
+  <meta property="og:title" content="Check Your 0% Intro APR Business Funding Options in 60 Seconds | Granted Capital Funding" />
+  <meta property="og:description" content="Representative 0% intro APR business capital programs and credit optimization roadmaps for US business owners and future homebuyers. No hard credit pull to check. Approval and terms vary by lender." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Granted Capital Funding" />
   <meta property="og:url" content="https://gfundingcredit.com/apply.html" />
@@ -25,13 +25,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
-    /* ===== Granted Capital Funding — black & gold design tokens (matches index.html) ===== */
+    /* ===== Granted Capital Funding design tokens (same palette & fonts as index.html) ===== */
     :root {
       --obsidian: #09090B; --slate-dark: #121216; --slate-card: #18181D;
       --gold: #D4AF37; --gold-light: #F5D061; --gold-dark: #AA821E;
-      --line: rgba(255,255,255,.10); --line-2: rgba(255,255,255,.15);
-      --zinc-300: #d4d4d8; --zinc-400: #a1a1aa; --zinc-500: #71717a;
-      --emerald: #34d399;
+      --line: rgba(255,255,255,.10); --line-2: rgba(255,255,255,.15); --gold-line: rgba(212,175,55,.35);
+      --zinc-200: #e4e4e7; --zinc-300: #d4d4d8; --zinc-400: #a1a1aa; --zinc-500: #71717a;
+      --emerald: #34d399; --red: #f87171;
       --grad: linear-gradient(135deg, #F5D061 0%, #D4AF37 55%, #B88E22 100%);
       --grad-hover: linear-gradient(135deg, #FFE07D 0%, #E0BC44 55%, #C99D2B 100%);
       --glow: 0 0 35px -5px rgba(212,175,55,.35); --glow-sm: 0 4px 20px -2px rgba(212,175,55,.25);
@@ -40,7 +40,7 @@
       --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
     }
     *, *::before, *::after { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
     body { margin: 0; background: var(--obsidian); color: #fff; font-family: var(--sans); line-height: 1.5; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
     ::selection { background: var(--gold); color: var(--obsidian); }
     img { max-width: 100%; display: block; }
@@ -48,170 +48,235 @@
     button { cursor: pointer; }
     a { color: var(--gold); }
     :focus-visible { outline: 2px solid var(--gold-light); outline-offset: 2px; }
-    .wrap { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 16px; }
+    [hidden] { display: none !important; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    .wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+    @media (min-width: 640px) { .wrap { padding: 0 24px; } }
     .gold-text { background: linear-gradient(135deg, #F5D061 0%, #D4AF37 50%, #AA821E 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+    .eyebrow { display: inline-block; padding: 5px 12px; border-radius: 999px; background: rgba(212,175,55,.12); border: 1px solid var(--gold-line); color: var(--gold-light); font-family: var(--mono); font-size: 10.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .sec { padding: 56px 0; border-bottom: 1px solid var(--line); }
+    @media (min-width: 960px) { .sec { padding: 80px 0; } }
+    .sec.alt { background: var(--slate-dark); }
+    .sec-head { text-align: center; max-width: 720px; margin: 0 auto 28px; }
+    h1, h2, h3 { text-wrap: balance; }
+    .sec-head h2 { font-family: var(--serif); font-size: clamp(24px, 5.6vw, 38px); line-height: 1.18; margin: 12px 0 8px; }
+    .sec-head p { color: var(--zinc-400); font-size: 14.5px; margin: 0; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 14px 24px; border-radius: 16px; border: 0; background: var(--grad); color: var(--obsidian); font-weight: 700; font-size: 15px; text-decoration: none; box-shadow: var(--glow-sm); transition: transform .12s, background .15s; text-align: center; }
+    .btn:hover { background: var(--grad-hover); transform: translateY(-1px); }
+    .btn:disabled { opacity: .55; cursor: wait; transform: none; }
+    .btn.block { width: 100%; }
+    .btn.ghost { background: rgba(255,255,255,.05); border: 1px solid var(--line-2); color: var(--zinc-300); box-shadow: none; font-size: 13px; font-weight: 600; }
+    .btn.ghost:hover { background: rgba(255,255,255,.1); color: #fff; }
+    .small-print { font-size: 11.5px; color: var(--zinc-500); line-height: 1.6; }
 
-    /* ===== Header: logo + trust badge only, no navigation ===== */
+    /* ===== 1. Zero-navigation trust header ===== */
     .hdr { position: sticky; top: 0; z-index: 40; background: rgba(9,9,11,.92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
-    .hdr .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 64px; }
+    .hdr .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 66px; }
     .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
     .brand-logo { width: 42px; height: 42px; border-radius: 12px; background: #000; border: 1px solid rgba(212,175,55,.5); box-shadow: var(--glow-sm); overflow: hidden; flex-shrink: 0; }
     .brand-logo img { width: 100%; height: 100%; object-fit: contain; }
     .brand-name { font-family: var(--display); font-weight: 700; font-size: 13px; letter-spacing: .12em; line-height: 1.2; white-space: nowrap; }
     .brand-sub { font-size: 10px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: rgba(212,175,55,.9); }
-    .trust { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: rgba(52,211,153,.08); border: 1px solid rgba(52,211,153,.3); color: #a7f3d0; font-family: var(--mono); font-size: 11px; font-weight: 500; white-space: nowrap; }
-    .trust b { color: var(--emerald); font-weight: 700; }
-    .trust-mobile { display: none; }
-    @media (max-width: 720px) {
+    .hdr-right { display: flex; align-items: center; gap: 14px; }
+    .pill { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--gold); background: rgba(212,175,55,.08); color: var(--gold-light); font-family: var(--mono); font-size: 11px; font-weight: 700; white-space: nowrap; }
+    .hdr-phone { color: var(--zinc-300); font-family: var(--mono); font-size: 13px; font-weight: 500; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 6px; }
+    .hdr-phone:hover { color: var(--gold-light); }
+    .pill-mobile { display: none; }
+    @media (max-width: 899px) { .hdr-phone { display: none; } }
+    @media (max-width: 680px) {
       .hdr { position: static; }
       .hdr .wrap { min-height: 58px; }
-      .hdr .trust { display: none; }
-      .trust-mobile { display: flex; justify-content: center; align-items: center; padding: 7px 8px; border-top: 1px solid var(--line); background: rgba(52,211,153,.05); font-family: var(--mono); font-size: 10px; color: #a7f3d0; text-align: center; gap: 5px; white-space: nowrap; }
-      .trust-mobile b { color: var(--emerald); }
+      .hdr-right { display: none; }
+      .pill-mobile { display: flex; justify-content: center; padding: 7px 8px; border-top: 1px solid rgba(212,175,55,.25); background: rgba(212,175,55,.06); color: var(--gold-light); font-family: var(--mono); font-size: 10.5px; font-weight: 700; white-space: nowrap; }
     }
 
-    /* ===== Hero + quiz ===== */
-    .hero { position: relative; padding: 20px 0 40px; border-bottom: 1px solid var(--line); overflow: hidden; }
-    .hero::before { content: ''; position: absolute; inset: -200px -100px auto auto; width: 620px; height: 620px; background: radial-gradient(circle, rgba(212,175,55,.13), transparent 65%); pointer-events: none; }
-    .hero-grid { position: relative; display: grid; grid-template-columns: 1fr; gap: 20px; grid-template-areas: "copy" "quiz" "points"; }
-    @media (min-width: 960px) {
-      .hero { padding: 56px 0 64px; }
-      .hero-grid { grid-template-columns: 1.02fr .98fr; gap: 28px 52px; grid-template-areas: "copy quiz" "points quiz"; align-items: start; }
+    /* ===== 2. Hero + quiz ===== */
+    .hero { position: relative; padding: 18px 0 44px; border-bottom: 1px solid var(--line); overflow: hidden; }
+    .hero::before { content: ''; position: absolute; inset: -220px -120px auto auto; width: 660px; height: 660px; background: radial-gradient(circle, rgba(212,175,55,.14), transparent 65%); pointer-events: none; }
+    .hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; grid-template-areas: "head" "quiz" "rest"; }
+    @media (min-width: 980px) {
+      .hero { padding: 52px 0 72px; }
+      .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 22px 52px; grid-template-areas: "head quiz" "rest quiz"; align-items: start; }
     }
-    .copy { grid-area: copy; } .quiz-col { grid-area: quiz; } .points { grid-area: points; }
-    .eyebrow { display: inline-block; padding: 5px 12px; border-radius: 999px; background: rgba(212,175,55,.12); border: 1px solid rgba(212,175,55,.35); color: var(--gold-light); font-family: var(--mono); font-size: 10.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
-    h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(27px, 7.4vw, 50px); line-height: 1.12; margin: 12px 0 10px; letter-spacing: -.01em; }
-    .sub { color: var(--zinc-300); font-size: 15px; margin: 0; max-width: 560px; }
-    .sub strong { color: #fff; }
-    @media (min-width: 960px) { .sub { font-size: 17px; } }
-    .points ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-    .points li { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border-radius: 14px; background: rgba(24,24,29,.7); border: 1px solid var(--line); font-size: 14px; color: var(--zinc-300); }
-    .points li strong { color: #fff; display: block; font-size: 14.5px; }
-    .tick { flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: rgba(212,175,55,.15); border: 1px solid rgba(212,175,55,.45); color: var(--gold-light); font-size: 13px; font-weight: 700; }
-    .fine { font-size: 11.5px; color: var(--zinc-500); margin: 12px 0 0; line-height: 1.55; }
+    .h-head { grid-area: head; } .h-quiz { grid-area: quiz; } .h-rest { grid-area: rest; }
+    h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(24px, 6.6vw, 43px); line-height: 1.14; margin: 12px 0 0; letter-spacing: -.01em; }
+    h1 .dash { color: var(--zinc-300); font-weight: 600; }
+    .sub { color: var(--zinc-300); font-size: 15px; margin: 0 0 18px; max-width: 580px; }
+    @media (min-width: 980px) { .sub { font-size: 17px; } }
+    .checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+    .checks li { display: flex; gap: 12px; align-items: center; font-size: 15px; font-weight: 600; color: var(--zinc-200); }
+    .tick { flex-shrink: 0; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: rgba(212,175,55,.15); border: 1px solid rgba(212,175,55,.5); color: var(--gold-light); font-size: 13px; font-weight: 700; }
 
-    /* Quiz card */
-    .card { background: var(--slate-dark); border: 1px solid rgba(212,175,55,.35); border-radius: 22px; padding: 18px; box-shadow: 0 30px 80px -30px rgba(0,0,0,.8), var(--glow); }
+    .card { background: var(--slate-dark); border: 1px solid var(--gold-line); border-radius: 22px; padding: 18px; box-shadow: 0 30px 80px -30px rgba(0,0,0,.8), var(--glow); }
     @media (min-width: 480px) { .card { padding: 24px; } }
     .prog-head { display: flex; justify-content: space-between; align-items: center; font-family: var(--mono); font-size: 11px; margin-bottom: 8px; }
-    .prog-head .lbl { color: var(--gold); font-weight: 700; letter-spacing: .06em; }
+    .prog-head .lbl { color: var(--gold); font-weight: 700; letter-spacing: .05em; }
     .prog-head .pct { color: var(--zinc-400); }
-    .bar { height: 6px; border-radius: 999px; background: var(--slate-card); overflow: hidden; margin-bottom: 18px; }
-    .bar > div { height: 100%; width: 25%; background: var(--grad); transition: width .3s ease; }
-    .step { animation: fade .3s ease; }
-    .step[hidden] { display: none; }
+    .bar { height: 6px; border-radius: 999px; background: var(--slate-card); overflow: hidden; margin-bottom: 16px; }
+    .bar > div { height: 100%; width: 20%; background: var(--grad); transition: width .3s ease; }
+    .step { animation: fade .28s ease; }
     @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-    .q { font-family: var(--serif); font-size: 21px; font-weight: 700; line-height: 1.25; margin: 0 0 4px; }
-    .q-help { color: var(--zinc-400); font-size: 13px; margin: 0 0 14px; }
-    .group-label { font-family: var(--mono); font-size: 10.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); margin: 14px 0 8px; }
-    .opts { display: grid; gap: 10px; grid-template-columns: 1fr; }
-    .opts.two { grid-template-columns: 1fr 1fr; }
-    .opt { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 56px; padding: 12px 14px; border-radius: 14px; background: var(--slate-card); border: 1px solid var(--line); text-align: left; transition: border-color .15s, background .15s, transform .1s; }
-    .opt:hover { border-color: rgba(212,175,55,.7); }
+    .q { font-family: var(--serif); font-size: 21px; font-weight: 700; line-height: 1.25; margin: 0 0 14px; outline: none; }
+    @media (min-width: 480px) { .q { font-size: 23px; } }
+    .opts { display: grid; gap: 10px; }
+    .opt { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 58px; padding: 12px 16px; border-radius: 14px; background: var(--slate-card); border: 1px solid var(--line); text-align: left; transition: border-color .15s, background .15s, transform .1s; }
+    .opt:hover { border-color: rgba(212,175,55,.75); background: #1c1c22; }
     .opt:active { transform: scale(.99); }
     .opt[aria-pressed="true"] { border-color: var(--gold); background: rgba(212,175,55,.1); box-shadow: inset 0 0 0 1px var(--gold); }
-    .opt .t { font-weight: 700; font-size: 15px; color: #fff; display: block; }
-    .opt .d { font-size: 12px; color: var(--zinc-400); display: block; margin-top: 2px; }
-    .opt .ic { font-size: 20px; flex-shrink: 0; width: 28px; text-align: center; }
+    .opt .t { font-weight: 700; font-size: 15.5px; color: #fff; }
+    .opt .d { font-size: 12px; color: var(--zinc-400); font-weight: 500; margin-left: 4px; }
     .opt .arr { color: var(--gold); font-family: var(--mono); font-weight: 700; flex-shrink: 0; }
-    .opt .main { display: flex; align-items: center; gap: 12px; min-width: 0; }
-    .opts.two .opt { justify-content: center; text-align: center; min-height: 64px; flex-direction: column; gap: 2px; padding: 10px 8px; }
-    .opts.two .opt .t { font-family: var(--mono); font-size: 15px; }
-    .nav-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; }
-    .back { background: none; border: 0; color: var(--zinc-400); font-family: var(--mono); font-size: 12px; min-height: 44px; padding: 0 4px; }
+    .opt .badge { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px; background: var(--grad); color: var(--obsidian); font-family: var(--mono); font-size: 9.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; vertical-align: 2px; white-space: nowrap; }
+    .opt.popular { border-color: rgba(212,175,55,.55); }
+    .back { background: none; border: 0; color: var(--zinc-400); font-family: var(--mono); font-size: 12px; min-height: 44px; padding: 0 4px; margin-top: 8px; }
     .back:hover { color: #fff; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 14px 22px; border-radius: 16px; border: 0; background: var(--grad); color: var(--obsidian); font-weight: 700; font-size: 15px; text-decoration: none; box-shadow: var(--glow-sm); transition: transform .12s, opacity .15s; }
-    .btn:hover { background: var(--grad-hover); transform: translateY(-1px); }
-    .btn:disabled { opacity: .45; cursor: not-allowed; transform: none; }
-    .btn.block { width: 100%; }
-    .btn.ghost { background: rgba(255,255,255,.05); border: 1px solid var(--line-2); color: var(--zinc-300); box-shadow: none; font-size: 13px; font-weight: 600; }
-    .btn.ghost:hover { background: rgba(255,255,255,.1); color: #fff; }
-
-    /* Form */
+    .card-trust { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; margin-top: 12px; font-family: var(--mono); font-size: 10.5px; color: var(--zinc-400); }
+    .card-trust span { color: var(--emerald); }
     .fields { display: grid; gap: 12px; }
     .field label { display: block; font-size: 12px; font-weight: 600; color: var(--zinc-400); margin-bottom: 5px; }
-    .field input { width: 100%; min-height: 50px; padding: 12px 14px; border-radius: 12px; background: var(--slate-card); border: 1px solid var(--line-2); color: #fff; font-size: 16px; outline: none; transition: border-color .15s; }
-    .field input:focus { border-color: var(--gold); }
-    .field input[aria-invalid="true"] { border-color: #f87171; }
-    .err { color: #fca5a5; font-size: 12px; margin-top: 4px; min-height: 0; }
-    @media (min-width: 560px) { .fields.split { grid-template-columns: 1fr 1fr; } .fields.split .full { grid-column: 1 / -1; } }
-    .consent { margin: 14px 0 0; padding: 12px; border-radius: 12px; background: rgba(255,255,255,.03); border: 1px solid var(--line); font-size: 11.5px; line-height: 1.55; color: var(--zinc-400); }
-    .consent button { background: none; border: 0; padding: 0; color: var(--gold-light); text-decoration: underline; font-size: inherit; cursor: pointer; }
-    .form-msg { margin-top: 10px; font-size: 13px; color: #fca5a5; }
-    .secure-line { display: flex; justify-content: center; gap: 6px; margin-top: 10px; font-family: var(--mono); font-size: 10.5px; color: var(--zinc-500); text-align: center; }
+    .field input { width: 100%; min-height: 50px; padding: 12px 14px; border-radius: 12px; background: var(--slate-card); border: 1px solid var(--line-2); color: #fff; font-size: 16px; outline: none; transition: border-color .15s, box-shadow .15s; }
+    .field input:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(212,175,55,.18); }
+    .field input[aria-invalid="true"] { border-color: var(--red); }
+    .err { color: #fca5a5; font-size: 12px; margin-top: 4px; }
+    .err:empty { display: none; }
+    .consent { margin: 10px 0 0; font-size: 11px; line-height: 1.55; color: var(--zinc-500); }
+    .consent a { color: var(--gold); }
 
     /* Result */
-    .result { text-align: center; }
-    .result[hidden] { display: none; }
-    .ok-dot { width: 56px; height: 56px; margin: 4px auto 10px; border-radius: 50%; display: grid; place-items: center; background: rgba(52,211,153,.12); border: 1px solid rgba(52,211,153,.4); color: var(--emerald); font-size: 26px; }
-    .result .tag { display: inline-block; padding: 4px 12px; border-radius: 999px; background: rgba(212,175,55,.15); color: var(--gold); font-family: var(--mono); font-size: 10.5px; font-weight: 700; letter-spacing: .08em; }
-    .result h2 { font-family: var(--serif); font-size: 22px; margin: 10px 0 2px; }
-    .range { font-family: var(--display); font-weight: 700; font-size: clamp(26px, 8vw, 38px); line-height: 1.15; margin: 4px 0 8px; }
-    .result .summary { color: var(--zinc-300); font-size: 14px; margin: 0 auto 6px; max-width: 460px; }
-    .result .disc { color: var(--zinc-500); font-size: 11px; font-style: italic; margin: 0 auto 12px; max-width: 460px; }
-    .facts { text-align: left; padding: 12px 14px; border-radius: 14px; background: var(--slate-card); border: 1px solid var(--line); font-family: var(--mono); font-size: 12px; color: var(--zinc-300); display: grid; gap: 5px; margin-bottom: 14px; }
-    .facts span.k { color: var(--zinc-500); }
-    .facts span.v { color: var(--gold-light); font-weight: 600; word-break: break-word; }
-    .cal-label { text-align: left; font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--gold); margin: 0 0 8px; }
+    .result { outline: none; }
+    .ready { border-radius: 18px; padding: 18px; background: linear-gradient(160deg, rgba(212,175,55,.14), rgba(24,24,29,.9) 55%); border: 1px solid var(--gold); box-shadow: var(--glow); text-align: center; }
+    .ready.b { background: linear-gradient(160deg, rgba(52,211,153,.10), rgba(24,24,29,.9) 55%); border-color: rgba(52,211,153,.55); box-shadow: 0 0 35px -8px rgba(52,211,153,.3); }
+    .ready .icon { width: 52px; height: 52px; margin: 0 auto 10px; border-radius: 50%; display: grid; place-items: center; background: rgba(212,175,55,.15); border: 1px solid var(--gold); color: var(--gold-light); font-size: 24px; }
+    .ready.b .icon { background: rgba(52,211,153,.12); border-color: rgba(52,211,153,.5); color: var(--emerald); }
+    .ready .kicker { font-family: var(--mono); font-size: 10.5px; font-weight: 700; letter-spacing: .1em; color: var(--gold); text-transform: uppercase; }
+    .ready.b .kicker { color: var(--emerald); }
+    .ready h2 { font-family: var(--serif); font-size: 20px; line-height: 1.3; margin: 6px 0 8px; }
+    .ready .range-lbl { font-family: var(--mono); font-size: 11px; color: var(--zinc-400); text-transform: uppercase; letter-spacing: .06em; }
+    .ready .range { font-family: var(--display); font-weight: 700; font-size: clamp(24px, 7vw, 34px); line-height: 1.15; margin: 2px 0 8px; }
+    .ready p { color: var(--zinc-300); font-size: 14px; margin: 0 0 8px; }
+    .ready .disc { color: var(--zinc-500); font-size: 11px; font-style: italic; margin: 0; }
+    .cal-h { font-family: var(--serif); font-size: 19px; line-height: 1.3; margin: 20px 0 10px; }
     .cal-box { border-radius: 16px; overflow: hidden; border: 1px solid rgba(212,175,55,.45); background: #fff; height: 1040px; }
     @media (min-width: 640px) { .cal-box { height: 720px; } }
     .cal-box iframe { width: 100%; height: 100%; border: 0; display: block; }
-    .booked { display: none; margin: 0 0 12px; padding: 12px; border-radius: 12px; background: rgba(52,211,153,.1); border: 1px solid rgba(52,211,153,.35); color: #a7f3d0; font-size: 14px; font-weight: 600; }
-    .after-cal { display: grid; gap: 10px; margin-top: 12px; }
+    .booked { margin: 0 0 12px; padding: 12px; border-radius: 12px; background: rgba(52,211,153,.1); border: 1px solid rgba(52,211,153,.35); color: #a7f3d0; font-size: 14px; font-weight: 600; text-align: center; }
+    .after-cal { margin-top: 10px; }
 
-    /* ===== Reviews strip ===== */
-    .reviews { padding: 40px 0; background: var(--slate-dark); border-bottom: 1px solid var(--line); }
-    .sec-head { text-align: center; margin-bottom: 20px; }
-    .sec-head h2 { font-family: var(--serif); font-size: 24px; margin: 8px 0 4px; }
-    .sec-head p { color: var(--zinc-400); font-size: 13px; margin: 0; }
-    .rv-grid { display: grid; gap: 12px; grid-template-columns: 1fr; }
-    @media (min-width: 820px) { .rv-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
-    .rv { padding: 18px; border-radius: 18px; background: var(--obsidian); border: 1px solid var(--line); display: flex; flex-direction: column; }
+    /* ===== 4. Comparison ===== */
+    .cmp-table { width: 100%; border-collapse: separate; border-spacing: 0; }
+    .cmp-table th, .cmp-table td { padding: 15px 16px; text-align: left; font-size: 14px; vertical-align: top; border-bottom: 1px solid var(--line); }
+    .cmp-table thead th { font-family: var(--serif); font-size: 17px; font-weight: 700; color: #fff; vertical-align: bottom; }
+    .cmp-table tbody th { font-family: var(--mono); font-size: 11px; font-weight: 700; color: var(--zinc-400); text-transform: uppercase; letter-spacing: .05em; width: 18%; }
+    .cmp-table td { color: var(--zinc-300); }
+    .cmp-table td.bad::before { content: '✕ '; color: var(--red); font-weight: 700; }
+    .cmp-table td.warn::before { content: '! '; color: #fbbf24; font-weight: 700; }
+    .cmp-table .us { background: rgba(212,175,55,.07); border-left: 1px solid var(--gold); border-right: 1px solid var(--gold); color: #fff; font-weight: 600; }
+    .cmp-table thead .us { border-top: 1px solid var(--gold); border-radius: 16px 16px 0 0; box-shadow: 0 -10px 30px -12px rgba(212,175,55,.45); }
+    .cmp-table tbody tr:last-child .us { border-bottom: 1px solid var(--gold); border-radius: 0 0 16px 16px; }
+    .cmp-table td.us::before { content: '✓ '; color: var(--gold-light); font-weight: 700; }
+    .cmp-table .us-tag { display: block; font-family: var(--mono); font-size: 9.5px; color: var(--gold); letter-spacing: .1em; margin-bottom: 4px; }
+    .cmp-cards { display: none; }
+    @media (max-width: 819px) {
+      .cmp-table { display: none; }
+      .cmp-cards { display: grid; gap: 12px; }
+      .cmp-card { border-radius: 18px; background: var(--obsidian); border: 1px solid var(--line); padding: 16px; }
+      .cmp-card.us { border-color: var(--gold); background: linear-gradient(160deg, rgba(212,175,55,.12), var(--obsidian) 60%); box-shadow: var(--glow); }
+      .cmp-card h3 { font-family: var(--serif); font-size: 18px; margin: 0 0 10px; }
+      .cmp-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+      .cmp-card li { display: grid; grid-template-columns: 22px 1fr; gap: 6px; font-size: 13.5px; color: var(--zinc-300); }
+      .cmp-card li b { display: block; font-family: var(--mono); font-size: 10px; color: var(--zinc-500); text-transform: uppercase; letter-spacing: .05em; font-weight: 700; }
+      .cmp-card .x { color: var(--red); font-weight: 700; } .cmp-card .w { color: #fbbf24; font-weight: 700; } .cmp-card .v { color: var(--gold-light); font-weight: 700; }
+      .cmp-card.us li { color: #fff; }
+    }
+    .cmp-note { text-align: center; margin: 14px auto 0; max-width: 720px; }
+
+    /* ===== 5. Blueprint ===== */
+    .grid3 { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+    @media (min-width: 860px) { .grid3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; } }
+    .stage { position: relative; padding: 22px; border-radius: 20px; background: var(--slate-card); border: 1px solid var(--line); overflow: hidden; }
+    .stage::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--grad); opacity: .7; }
+    .stage .num { font-family: var(--display); font-size: 40px; font-weight: 700; line-height: 1; }
+    .stage h3 { font-family: var(--serif); font-size: 19px; margin: 12px 0 6px; line-height: 1.3; }
+    .stage p { color: var(--zinc-400); font-size: 14px; margin: 0; }
+
+    /* ===== 6. Profiles + reviews ===== */
+    .profile { padding: 20px; border-radius: 20px; background: var(--obsidian); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 10px; }
+    .profile .ptitle { font-family: var(--serif); font-size: 18px; font-weight: 700; }
+    .profile .pdata { font-family: var(--mono); font-size: 12.5px; color: var(--zinc-300); padding: 8px 10px; border-radius: 10px; background: var(--slate-card); border: 1px solid var(--line); }
+    .profile .ptarget { margin-top: auto; font-weight: 700; font-size: 14.5px; color: var(--gold-light); border-top: 1px solid var(--line); padding-top: 10px; }
+    .profile .ptarget small { display: block; font-family: var(--mono); font-size: 10px; color: var(--zinc-500); text-transform: uppercase; letter-spacing: .06em; font-weight: 700; margin-bottom: 2px; }
+    .sub-h { font-family: var(--serif); font-size: 22px; text-align: center; margin: 44px 0 6px; }
+    .rv { padding: 20px; border-radius: 20px; background: var(--obsidian); border: 1px solid var(--line); display: flex; flex-direction: column; }
     .rv-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
-    .stars { color: var(--gold); letter-spacing: .12em; font-size: 14px; }
+    .stars { color: var(--gold); letter-spacing: .12em; font-size: 15px; }
     .chip { padding: 3px 10px; border-radius: 999px; background: rgba(212,175,55,.14); color: var(--gold-light); font-family: var(--mono); font-size: 10.5px; font-weight: 700; white-space: nowrap; }
-    .rv-text { color: var(--zinc-300); font-size: 13.5px; font-style: italic; margin: 0; flex: 1; }
-    .clamp { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
-    .more { align-self: flex-start; background: none; border: 0; color: var(--gold); font-size: 12px; font-weight: 600; min-height: 44px; padding: 0; }
-    .rv-who { display: flex; align-items: center; gap: 10px; margin-top: 8px; padding-top: 12px; border-top: 1px solid var(--line); }
-    .rv-who img, .rv-who .ini { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(212,175,55,.7); background: var(--obsidian); flex-shrink: 0; }
+    .rv-text { color: var(--zinc-300); font-size: 14px; font-style: italic; margin: 0; flex: 1; }
+    .clamp { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+    .more { align-self: flex-start; background: none; border: 0; color: var(--gold); font-size: 12.5px; font-weight: 600; min-height: 44px; padding: 0; }
+    .rv-who { display: flex; align-items: center; gap: 10px; margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--line); }
+    .rv-who img, .rv-who .ini { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(212,175,55,.7); background: var(--obsidian); flex-shrink: 0; }
     .rv-who .ini { display: grid; place-items: center; color: var(--gold); font-weight: 700; }
-    .rv-name { font-weight: 700; font-size: 13.5px; display: flex; align-items: center; gap: 6px; }
+    .rv-name { font-weight: 700; font-size: 14px; display: flex; align-items: center; gap: 6px; }
     .vcheck { display: inline-grid; place-items: center; width: 14px; height: 14px; border-radius: 50%; background: #0ea5e9; color: #fff; font-size: 9px; }
-    .rv-meta { font-size: 11px; color: var(--zinc-400); }
+    .rv-meta { font-size: 11.5px; color: var(--zinc-400); }
     .rv-meta .fb { color: #38bdf8; font-weight: 600; }
-    .rv-note { text-align: center; font-size: 11px; color: var(--zinc-500); margin: 14px 0 0; }
-    .rv-cta { display: flex; justify-content: center; margin-top: 18px; }
+    .center-note { text-align: center; margin: 14px auto 0; max-width: 760px; }
 
-    /* ===== Footer ===== */
-    footer { padding: 28px 0 36px; background: var(--obsidian); font-size: 12px; color: var(--zinc-500); text-align: center; }
-    .f-brand { font-family: var(--display); font-weight: 700; letter-spacing: .12em; color: #fff; font-size: 13px; }
-    .f-contact { margin: 8px 0 4px; color: var(--zinc-400); display: flex; flex-wrap: wrap; justify-content: center; gap: 0 14px; }
+    /* ===== 7. Founder ===== */
+    .founder { display: grid; gap: 24px; grid-template-columns: minmax(0, 1fr); align-items: center; padding: 22px; border-radius: 26px; background: var(--obsidian); border: 1px solid rgba(212,175,55,.3); box-shadow: var(--glow-sm); }
+    @media (min-width: 860px) { .founder { grid-template-columns: 320px minmax(0, 1fr); gap: 44px; padding: 40px; } }
+    .f-photo { width: 100%; max-width: 320px; margin: 0 auto; }
+    .f-photo .frame { aspect-ratio: 4 / 4.3; border-radius: 20px; overflow: hidden; border: 1px solid rgba(212,175,55,.45); background: linear-gradient(#1c1912, var(--obsidian)); }
+    .f-photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+    .f-loc { display: flex; justify-content: center; margin-top: 12px; }
+    .f-loc .pill { white-space: normal; text-align: center; }
+    .founder h2 { font-family: var(--serif); font-size: clamp(26px, 6vw, 38px); margin: 10px 0 4px; line-height: 1.15; }
+    .founder .role { color: var(--gold); font-family: var(--mono); font-size: 12px; font-weight: 700; letter-spacing: .05em; margin-bottom: 14px; }
+    .founder p { color: var(--zinc-300); font-size: 15px; margin: 0 0 12px; }
+    .founder p strong { color: #fff; }
+
+    /* ===== 8. FAQ ===== */
+    .faq { max-width: 820px; margin: 0 auto; display: grid; gap: 10px; }
+    .faq-item { border-radius: 16px; background: var(--slate-card); border: 1px solid var(--line); overflow: hidden; }
+    .faq-item.open { border-color: rgba(212,175,55,.5); }
+    .faq-q { width: 100%; min-height: 60px; display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 18px; background: none; border: 0; text-align: left; font-weight: 700; font-size: 15.5px; color: #fff; }
+    .faq-q:hover { color: var(--gold-light); }
+    .faq-q .pm { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--gold-line); color: var(--gold); font-family: var(--mono); font-size: 16px; transition: transform .2s; }
+    .faq-item.open .pm { transform: rotate(45deg); }
+    .faq-a { padding: 0 18px 16px; color: var(--zinc-300); font-size: 14.5px; }
+    .faq-a p { margin: 0; padding-top: 12px; border-top: 1px solid var(--line); }
+
+    /* ===== 9. Final CTA + footer ===== */
+    .final { padding: 56px 0; text-align: center; background: radial-gradient(ellipse at center, rgba(212,175,55,.16), transparent 70%), var(--slate-dark); border-bottom: 1px solid var(--line); }
+    .final h2 { font-family: var(--serif); font-size: clamp(26px, 6vw, 40px); line-height: 1.2; margin: 0 0 8px; }
+    .final p { color: var(--zinc-400); margin: 0 0 22px; font-size: 15px; }
+    footer { padding: 34px 0 40px; background: var(--obsidian); font-size: 12px; color: var(--zinc-500); text-align: center; }
+    .f-brand { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 10px; }
+    .f-contact { color: var(--zinc-400); font-size: 13px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 10px; }
     .f-contact a { color: var(--gold); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
-    .f-legal { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 18px; margin: 6px 0 10px; }
-    .f-legal button { background: none; border: 0; color: var(--zinc-400); font-size: 12px; min-height: 44px; padding: 0 2px; }
-    .f-legal button:hover { color: var(--gold); }
-    .f-disc { max-width: 760px; margin: 0 auto; line-height: 1.6; font-size: 11px; }
+    .f-contact .sep { color: var(--zinc-500); }
+    .f-legal { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 20px; margin: 8px 0 12px; }
+    .f-legal a, .f-legal button { background: none; border: 0; color: var(--zinc-400); font-size: 12.5px; min-height: 44px; padding: 0 2px; display: inline-flex; align-items: center; text-decoration: none; }
+    .f-legal a:hover, .f-legal button:hover { color: var(--gold); }
+    .f-disc { max-width: 820px; margin: 0 auto 8px; line-height: 1.65; font-size: 11px; }
 
     /* ===== Legal modal ===== */
     .modal { position: fixed; inset: 0; z-index: 100; display: none; align-items: center; justify-content: center; padding: 16px; background: rgba(0,0,0,.8); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
     .modal.open { display: flex; }
     .modal-panel { position: relative; width: 100%; max-width: 680px; max-height: 86vh; overflow-y: auto; background: var(--obsidian); border: 1px solid var(--line); border-radius: 18px; padding: 24px 20px; font-size: 14px; color: var(--zinc-300); line-height: 1.65; }
     @media (min-width: 640px) { .modal-panel { padding: 32px; } }
-    .modal-close { position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; border-radius: 12px; background: none; border: 0; color: var(--zinc-400); font-size: 24px; line-height: 1; }
+    .modal-close { position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; border-radius: 12px; background: none; border: 0; color: var(--zinc-400); font-size: 26px; line-height: 1; }
     .modal-close:hover { color: var(--gold); }
     .modal h2 { font-family: var(--display); color: var(--gold); font-size: 22px; margin: 0 40px 2px 0; }
     .modal h3 { font-family: var(--display); color: var(--gold); font-size: 15px; letter-spacing: .04em; margin: 20px 0 6px; }
     .modal p { margin: 0 0 10px; }
     .modal .upd { font-size: 12px; color: var(--zinc-500); margin-bottom: 14px; }
-    .legal-sec[hidden] { display: none; }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
   </style>
 </head>
 <body>
 
-  <!-- ============ ZERO-NAVIGATION HEADER ============ -->
+  <!-- ================= SECTION 1: ZERO-NAVIGATION TRUST HEADER ================= -->
   <header class="hdr">
     <div class="wrap">
       <div class="brand">
@@ -221,199 +286,305 @@
           <div class="brand-sub">By Aaron Lee Enterprises</div>
         </div>
       </div>
-      <div class="trust"><span>⏱</span><span>60-Second Eligibility Assessment</span><span>•</span><b>No Hard Credit Pull</b></div>
+      <div class="hdr-right">
+        <a class="hdr-phone js-phone" href="tel:+12107741154"><span aria-hidden="true">📞</span><span class="js-phone-text">+1 (210) 774-1154</span></a>
+        <span class="pill">🔒 Soft-Pull Check Only • No Impact on Credit</span>
+      </div>
     </div>
-    <div class="trust-mobile"><span>⏱ 60-Second Eligibility Assessment</span><span aria-hidden="true">•</span><b>No Hard Credit Pull</b></div>
+    <div class="pill-mobile">🔒 Soft-Pull Check Only • No Impact on Credit</div>
   </header>
 
   <main>
-    <!-- ============ HERO + MULTI-STEP QUIZ ============ -->
+    <!-- ================= SECTION 2 + 3: HERO + 5-STEP QUIZ ================= -->
     <section class="hero" aria-labelledby="heroTitle">
       <div class="wrap hero-grid">
-        <div class="copy">
-          <span class="eyebrow">For US Entrepreneurs &amp; LLC Owners</span>
-          <h1 id="heroTitle">Explore Representative <span class="gold-text">$50K – $150K+</span> 0% Intro APR Business Funding</h1>
-          <p class="sub">Answer 4 quick questions to see the program range your profile may align with, then book a free strategy call with <strong>Aaron Lee</strong>. Checking eligibility does <strong>not</strong> involve a hard credit pull.</p>
+        <div class="h-head">
+          <span class="eyebrow">For US Business Owners, Entrepreneurs &amp; Future Homebuyers</span>
+          <h1 id="heroTitle">Access Representative <span class="gold-text">$50K – $150K+</span> in 0% Intro APR Business Capital <span class="dash">— Without Collateral or High-Interest Loans.</span></h1>
         </div>
 
-        <div class="quiz-col" id="quiz">
+        <div class="h-quiz" id="quiz">
           <div class="card">
             <div id="quizSteps">
-              <div class="prog-head"><span class="lbl" id="stepLabel">STEP 1 OF 4</span><span class="pct" id="stepPct">25% complete</span></div>
-              <div class="bar" role="progressbar" aria-label="Assessment progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25" id="progress"><div id="progressFill"></div></div>
+              <div class="prog-head"><span class="lbl" id="stepLabel">Step 1 of 5 • 60 Seconds</span><span class="pct" id="stepPct">20%</span></div>
+              <div class="bar" role="progressbar" aria-label="Assessment progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20" id="progress"><div id="progressFill"></div></div>
 
-              <!-- STEP 1: primary goal -->
-              <div class="step" id="step1">
-                <h2 class="q" id="q1">What's your primary goal?</h2>
-                <p class="q-help">Choose the program you'd like to explore.</p>
+              <!-- STEP 1 — capital target -->
+              <div class="step" data-step="1">
+                <h2 class="q" id="q1" tabindex="-1">How much capital or funding are you looking to explore?</h2>
                 <div class="opts" role="group" aria-labelledby="q1">
-                  <button type="button" class="opt" data-key="goal" data-value="0% APR Business Funding" aria-pressed="false"><span class="main"><span class="ic">💼</span><span><span class="t">0% APR Business Funding</span><span class="d">Representative 12–18 month 0% intro APR credit lines</span></span></span><span class="arr">→</span></button>
-                  <button type="button" class="opt" data-key="goal" data-value="Credit Restoration" aria-pressed="false"><span class="main"><span class="ic">📈</span><span><span class="t">Credit Restoration</span><span class="d">Dispute inaccurate items &amp; optimize your profile</span></span></span><span class="arr">→</span></button>
-                  <button type="button" class="opt" data-key="goal" data-value="Credit to Keys (Mortgage)" aria-pressed="false"><span class="main"><span class="ic">🔑</span><span><span class="t">Credit-to-Keys</span><span class="d">Get your credit mortgage-ready to buy a home</span></span></span><span class="arr">→</span></button>
-                  <button type="button" class="opt" data-key="goal" data-value="LLC Setup" aria-pressed="false"><span class="main"><span class="ic">🏛</span><span><span class="t">LLC Setup</span><span class="d">Form a fundable US business entity first</span></span></span><span class="arr">→</span></button>
+                  <button type="button" class="opt" data-key="capital" data-value="$25,000 – $50,000"><span class="t">$25,000 – $50,000</span><span class="arr">→</span></button>
+                  <button type="button" class="opt popular" data-key="capital" data-value="$50,000 – $150,000"><span class="t">$50,000 – $150,000<span class="badge">Most Popular</span></span><span class="arr">→</span></button>
+                  <button type="button" class="opt" data-key="capital" data-value="$150,000+"><span class="t">$150,000+</span><span class="arr">→</span></button>
+                  <button type="button" class="opt" data-key="capital" data-value="Optimize / Fix Credit First"><span class="t">I Need to Optimize / Fix My Credit First</span><span class="arr">→</span></button>
                 </div>
               </div>
 
-              <!-- STEP 2: credit tier -->
-              <div class="step" id="step2" hidden>
-                <h2 class="q" id="q2">Approximate personal credit score?</h2>
-                <p class="q-help">A best guess is fine. This does not pull your credit.</p>
-                <div class="opts two" role="group" aria-labelledby="q2">
-                  <button type="button" class="opt" data-key="credit" data-value="700+" aria-pressed="false"><span class="t">700+</span><span class="d">Excellent</span></button>
-                  <button type="button" class="opt" data-key="credit" data-value="650–699" aria-pressed="false"><span class="t">650 – 699</span><span class="d">Good</span></button>
-                  <button type="button" class="opt" data-key="credit" data-value="580–649" aria-pressed="false"><span class="t">580 – 649</span><span class="d">Fair</span></button>
-                  <button type="button" class="opt" data-key="credit" data-value="Under 580" aria-pressed="false"><span class="t">Under 580</span><span class="d">Rebuilding</span></button>
+              <!-- STEP 2 — primary goal -->
+              <div class="step" data-step="2" hidden>
+                <h2 class="q" id="q2" tabindex="-1">What's your primary goal?</h2>
+                <div class="opts" role="group" aria-labelledby="q2">
+                  <button type="button" class="opt" data-key="goal" data-value="0% Intro APR Business Funding"><span class="t">0% Intro APR Business Funding</span><span class="arr">→</span></button>
+                  <button type="button" class="opt" data-key="goal" data-value="Credit Restoration & Optimization"><span class="t">Credit Restoration &amp; Optimization</span><span class="arr">→</span></button>
+                  <button type="button" class="opt" data-key="goal" data-value="Credit-to-Keys (Homebuyer Ready)"><span class="t">Credit-to-Keys (Homebuyer Ready)</span><span class="arr">→</span></button>
+                  <button type="button" class="opt" data-key="goal" data-value="LLC & Business Credit Setup"><span class="t">LLC &amp; Business Credit Setup</span><span class="arr">→</span></button>
                 </div>
-                <div class="nav-row"><button type="button" class="back" data-back="1">← Back</button></div>
+                <button type="button" class="back" data-back>← Back</button>
               </div>
 
-              <!-- STEP 3: LLC status + target range -->
-              <div class="step" id="step3" hidden>
-                <h2 class="q">Your business &amp; funding target</h2>
-                <p class="q-help">Representative 0% intro APR lines are issued to a registered US business entity.</p>
-                <div class="group-label" id="q3a">Active US LLC / Corporation?</div>
-                <div class="opts" role="group" aria-labelledby="q3a">
-                  <button type="button" class="opt" data-key="llc" data-value="Yes - Active US LLC" aria-pressed="false"><span class="main"><span><span class="t">Yes — active LLC / Corp</span><span class="d">Registered with an EIN</span></span></span></button>
-                  <button type="button" class="opt" data-key="llc" data-value="Forming Soon" aria-pressed="false"><span class="main"><span><span class="t">Forming one soon</span></span></span></button>
-                  <button type="button" class="opt" data-key="llc" data-value="No LLC Yet" aria-pressed="false"><span class="main"><span><span class="t">Not yet</span></span></span></button>
+              <!-- STEP 3 — credit score -->
+              <div class="step" data-step="3" hidden>
+                <h2 class="q" id="q3" tabindex="-1">Approximate personal credit score?</h2>
+                <div class="opts" role="group" aria-labelledby="q3">
+                  <button type="button" class="opt" data-key="credit" data-value="720+"><span><span class="t">720+</span><span class="d">(Strong)</span></span><span class="arr">→</span></button>
+                  <button type="button" class="opt" data-key="credit" data-value="680–719"><span><span class="t">680 – 719</span><span class="d">(Funding Ready)</span></span><span class="arr">→</span></button>
+                  <button type="button" class="opt" data-key="credit" data-value="600–679"><span><span class="t">600 – 679</span><span class="d">(Optimization Needed)</span></span><span class="arr">→</span></button>
+                  <button type="button" class="opt" data-key="credit" data-value="Under 600"><span><span class="t">Under 600</span><span class="d">(Rebuild Track)</span></span><span class="arr">→</span></button>
                 </div>
-                <div class="group-label" id="q3b">Target funding range</div>
-                <div class="opts two" role="group" aria-labelledby="q3b">
-                  <button type="button" class="opt" data-key="amount" data-value="$50K–$75K" aria-pressed="false"><span class="t">$50K–$75K</span></button>
-                  <button type="button" class="opt" data-key="amount" data-value="$75K–$100K" aria-pressed="false"><span class="t">$75K–$100K</span></button>
-                  <button type="button" class="opt" data-key="amount" data-value="$100K–$150K" aria-pressed="false"><span class="t">$100K–$150K</span></button>
-                  <button type="button" class="opt" data-key="amount" data-value="$150K+" aria-pressed="false"><span class="t">$150K+</span></button>
-                </div>
-                <div class="nav-row">
-                  <button type="button" class="back" data-back="2">← Back</button>
-                  <button type="button" class="btn" id="step3Next" disabled>Continue →</button>
-                </div>
+                <button type="button" class="back" data-back>← Back</button>
               </div>
 
-              <!-- STEP 4: contact + consent -->
-              <form class="step" id="step4" hidden novalidate>
-                <h2 class="q">Where should we send your results?</h2>
-                <p class="q-help">See your estimated program range instantly and pick a call time with Aaron Lee.</p>
-                <div class="fields split">
-                  <div class="field full">
+              <!-- STEP 4 — business status -->
+              <div class="step" data-step="4" hidden>
+                <h2 class="q" id="q4" tabindex="-1">US business / LLC status?</h2>
+                <div class="opts" role="group" aria-labelledby="q4">
+                  <button type="button" class="opt" data-key="llc" data-value="Active US LLC / Corp (6+ Months)"><span class="t">Active US LLC / Corp (6+ Months)</span><span class="arr">→</span></button>
+                  <button type="button" class="opt" data-key="llc" data-value="New LLC (Under 6 Months)"><span class="t">New LLC (Under 6 Months)</span><span class="arr">→</span></button>
+                  <button type="button" class="opt" data-key="llc" data-value="Planning to Launch Soon"><span class="t">Planning to Launch Soon</span><span class="arr">→</span></button>
+                  <button type="button" class="opt" data-key="llc" data-value="Personal / Homebuyer Only"><span class="t">Personal / Homebuyer Only</span><span class="arr">→</span></button>
+                </div>
+                <button type="button" class="back" data-back>← Back</button>
+              </div>
+
+              <!-- STEP 5 — contact details -->
+              <form class="step" data-step="5" id="leadForm" hidden novalidate>
+                <h2 class="q" id="q5" tabindex="-1">Where should we send your custom roadmap?</h2>
+                <div class="fields">
+                  <div class="field">
                     <label for="fName">Full name *</label>
                     <input id="fName" name="name" type="text" autocomplete="name" required maxlength="120" placeholder="Johnathan Vance" />
                     <div class="err" id="eName"></div>
                   </div>
                   <div class="field">
-                    <label for="fPhone">Mobile phone *</label>
+                    <label for="fPhone">Phone number *</label>
                     <input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="30" placeholder="(555) 234-5678" />
                     <div class="err" id="ePhone"></div>
                   </div>
                   <div class="field">
-                    <label for="fEmail">Email *</label>
+                    <label for="fEmail">Email address *</label>
                     <input id="fEmail" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="150" placeholder="john@company.com" />
                     <div class="err" id="eEmail"></div>
                   </div>
                 </div>
-                <p class="consent" id="consentNote">By tapping “See My Estimated Range”, you agree that Granted Capital Funding (Aaron Lee Enterprises) may contact you about your inquiry at the phone number and email you provided, including by call, text message and email, which may use automated technology. Consent is not a condition of any purchase. Message &amp; data rates may apply; reply STOP to opt out. Checking eligibility does not affect your credit score. See our <button type="button" data-legal="privacy">Privacy Policy</button>, <button type="button" data-legal="terms">Terms</button> and <button type="button" data-legal="disclosures">Disclosures</button>.</p>
-                <div class="nav-row">
-                  <button type="button" class="back" data-back="3">← Back</button>
-                  <button type="submit" class="btn" id="submitBtn">See My Estimated Range →</button>
-                </div>
-                <div class="form-msg" id="formMsg" role="alert" hidden></div>
-                <div class="secure-line">🔒 Your information is transmitted securely and never sold.</div>
+                <button type="submit" class="btn block" id="submitBtn" style="margin-top:14px">Reveal My Custom Funding Roadmap →</button>
+                <p class="consent">By submitting, you consent to receive calls, SMS/texts, and emails from Granted Capital Funding regarding your inquiry. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="privacy.html" target="_blank" rel="noopener">View our Privacy Policy.</a></p>
+                <button type="button" class="back" data-back>← Back</button>
               </form>
             </div>
 
-            <!-- RESULT + CALENDLY -->
+            <!-- DUAL-TRACK RESULT + CALENDLY -->
             <div class="result" id="result" hidden tabindex="-1">
-              <div class="ok-dot" aria-hidden="true">✓</div>
-              <span class="tag">ASSESSMENT COMPLETE</span>
-              <h2>Your Estimated Program Range</h2>
-              <div class="range gold-text" id="resRange">$50K – $150K+</div>
-              <p class="summary" id="resSummary"></p>
-              <p class="disc">Estimated range for informational purposes only. This is not a credit offer, approval or guarantee. Approval, limits, rates and promotional periods are set by third-party lenders after their own underwriting.</p>
-              <div class="booked" id="bookedMsg" role="status">✓ You're booked! Check your email for the calendar invite.</div>
-              <p class="cal-label">Next step: pick a time for your free strategy call</p>
-              <div class="cal-box"><iframe id="calIframe" title="Book your strategy call with Aaron Lee" loading="eager"></iframe></div>
-              <div class="after-cal">
-              <div class="facts" style="margin:0">
-                <div><span class="k">Program:</span> <span class="v" id="resProgram"></span></div>
-                <div><span class="k">Credit tier:</span> <span class="v" id="resCredit"></span></div>
-                <div><span class="k">Entity:</span> <span class="v" id="resLlc"></span></div>
-                <div><span class="k">Target:</span> <span class="v" id="resAmount"></span></div>
-                <div><span class="k">Priority track:</span> <span class="v" id="resTier"></span></div>
+              <div class="ready" id="readyCard">
+                <div class="icon" id="readyIcon" aria-hidden="true">★</div>
+                <div class="kicker" id="readyKicker">Your Readiness Snapshot</div>
+                <h2 id="readyStatus"></h2>
+                <div id="readyRangeWrap"><div class="range-lbl">Representative Program Range</div><div class="range gold-text" id="readyRange"></div></div>
+                <p id="readyText"></p>
+                <p class="disc" id="readyDisc"></p>
               </div>
-                <a class="btn ghost block" id="calLink" href="https://calendly.com/guaranteedcapitalandcredit" target="_blank" rel="noopener noreferrer">Calendar not loading? Open it in a new tab ↗</a>
-              </div>
+              <h3 class="cal-h" id="calHeading"></h3>
+              <div class="booked" id="bookedMsg" role="status" hidden>✓ You're booked! Check your email for the calendar invite.</div>
+              <div class="cal-box"><iframe id="calIframe" title="Book your free strategy call with Aaron Lee's team"></iframe></div>
+              <div class="after-cal"><a class="btn ghost block" id="calLink" href="https://calendly.com/guaranteedcapitalandcredit" target="_blank" rel="noopener noreferrer">Calendar not loading? Open it in a new tab ↗</a></div>
             </div>
           </div>
+          <div class="card-trust"><div><span>✓</span> 100% Free Assessment</div><div><span>✓</span> Won't Affect Credit Score</div><div><span>✓</span> 256-Bit Encrypted</div></div>
         </div>
 
-        <div class="points">
-          <ul>
-            <li><span class="tick">✓</span><span><strong>Representative 12–18 month 0% intro APR</strong>Business credit programs for active US LLCs, set by the issuing banks.</span></li>
-            <li><span class="tick">✓</span><span><strong>No hard pull to check eligibility</strong>The assessment uses only the answers you give; formal applications to lenders may involve a hard inquiry.</span></li>
-            <li><span class="tick">✓</span><span><strong>1-on-1 strategy call with Aaron Lee</strong>Get a clear plan, whether that's funding now, credit restoration first, or LLC setup.</span></li>
+        <div class="h-rest">
+          <p class="sub">Built through strategic credit sequencing—not scattered bank applications. Whether you have 680+ credit ready to scale or need a roadmap to get fundable first, check your options in 60 seconds.</p>
+          <ul class="checks">
+            <li><span class="tick">✓</span>No Hard Credit Pull to Check Eligibility</li>
+            <li><span class="tick">✓</span>Keep 100% Ownership — No Equity or Collateral Required</li>
+            <li><span class="tick">✓</span>Tailored Strategy for Both Startups &amp; Established LLCs</li>
           </ul>
-          <p class="fine">Granted Capital Funding is not a bank or direct lender. Approval, credit limits and terms are not guaranteed and vary by credit profile and lender underwriting.</p>
         </div>
       </div>
     </section>
 
-    <!-- ============ COMPACT SOCIAL PROOF ============ -->
-    <section class="reviews" aria-labelledby="rvTitle">
+    <!-- ================= SECTION 4: COMPARISON ================= -->
+    <section class="sec alt" aria-labelledby="cmpTitle">
       <div class="wrap">
         <div class="sec-head">
-          <span class="eyebrow">★★★★★ Facebook Reviews</span>
-          <h2 id="rvTitle">What Clients Say About Aaron Lee</h2>
-          <p>Real reviews from Aaron Lee's Facebook page.</p>
+          <span class="eyebrow">Compare Your Options</span>
+          <h2 id="cmpTitle">Why Smart Entrepreneurs Skip Traditional Banks</h2>
+          <p>Same goal—growth capital. Very different cost, risk and paperwork.</p>
         </div>
-        <div class="rv-grid" id="reviewsGrid"></div>
-        <p class="rv-note">Individual experiences; results vary and are not typical or guaranteed.</p>
-        <div class="rv-cta"><a href="#quiz" class="btn" id="backToQuiz">Start My 60-Second Assessment →</a></div>
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th scope="col"><span class="sr-only">Criteria</span></th>
+              <th scope="col">Traditional Bank Loans</th>
+              <th scope="col">High-Interest MCA / Home Equity</th>
+              <th scope="col" class="us"><span class="us-tag">OUR STRATEGY</span>Granted Capital Funding</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Cost</th><td class="warn">9% – 18% APR</td><td class="bad">25% – 60%+ rates, or your home at risk</td><td class="us">Representative 0% Intro APR for 12–18 Mos.</td></tr>
+            <tr><th scope="row">Collateral &amp; risk</th><td class="bad">Collateral often required</td><td class="bad">Daily cash-flow drain or home equity on the line</td><td class="us">Unsecured — no collateral or home risk</td></tr>
+            <tr><th scope="row">Speed &amp; paperwork</th><td class="bad">2–4 months &amp; heavy paperwork; usually 2+ years of tax returns</td><td class="warn">Fast, but high revenue required</td><td class="us">Strategic sequencing instead of scattered applications</td></tr>
+            <tr><th scope="row">Who it fits</th><td class="warn">Established, profitable businesses</td><td class="warn">High-revenue businesses only</td><td class="us">Options for both startups &amp; established LLCs</td></tr>
+            <tr><th scope="row">Credit under 680</th><td class="bad">Hard-pull rejection likely</td><td class="bad">Approval only at punishing rates</td><td class="us">Dedicated credit restoration track</td></tr>
+          </tbody>
+        </table>
+        <div class="cmp-cards">
+          <div class="cmp-card us">
+            <h3><span class="gold-text">Granted Capital Funding</span> <span style="font-family:var(--mono);font-size:10px;color:var(--gold)">OUR STRATEGY</span></h3>
+            <ul>
+              <li><span class="v">✓</span><span><b>Cost</b>Representative 0% Intro APR for 12–18 Mos.</span></li>
+              <li><span class="v">✓</span><span><b>Collateral &amp; risk</b>Unsecured — no collateral or home risk</span></li>
+              <li><span class="v">✓</span><span><b>Approach</b>Strategic sequencing instead of scattered applications</span></li>
+              <li><span class="v">✓</span><span><b>Who it fits</b>Options for both startups &amp; established LLCs</span></li>
+              <li><span class="v">✓</span><span><b>Credit under 680</b>Dedicated credit restoration track</span></li>
+            </ul>
+          </div>
+          <div class="cmp-card">
+            <h3>Traditional Bank Loans</h3>
+            <ul>
+              <li><span class="w">!</span><span><b>Cost</b>9% – 18% APR</span></li>
+              <li><span class="x">✕</span><span><b>Collateral &amp; risk</b>Collateral often required</span></li>
+              <li><span class="x">✕</span><span><b>Speed &amp; paperwork</b>2–4 months &amp; heavy paperwork; usually 2+ years of tax returns</span></li>
+              <li><span class="x">✕</span><span><b>Credit under 680</b>Hard-pull rejection likely</span></li>
+            </ul>
+          </div>
+          <div class="cmp-card">
+            <h3>High-Interest MCA / Home Equity</h3>
+            <ul>
+              <li><span class="x">✕</span><span><b>Cost</b>25% – 60%+ rates, or your home at risk</span></li>
+              <li><span class="x">✕</span><span><b>Collateral &amp; risk</b>Daily cash-flow drain or home equity on the line</span></li>
+              <li><span class="w">!</span><span><b>Requirements</b>High monthly revenue required</span></li>
+              <li><span class="x">✕</span><span><b>Credit under 680</b>Approval only at punishing rates</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="small-print cmp-note">Rates and terms shown are general, typical market ranges for comparison and vary by lender and borrower. Introductory 0% APR periods are set by card issuers, after which the standard APR applies.</p>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 5: BLUEPRINT ================= -->
+    <section class="sec" aria-labelledby="bpTitle">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">How It Works</span>
+          <h2 id="bpTitle">The 3-Stage Capital Sequencing Blueprint</h2>
+          <p>A disciplined process, built around your profile.</p>
+        </div>
+        <div class="grid3">
+          <article class="stage"><div class="num gold-text">01</div><h3>Stage 1 — Soft-Pull Profile &amp; Credit Audit</h3><p>Comprehensive review of credit utilization, inquiry positioning, and lender readiness with zero hard pull.</p></article>
+          <article class="stage"><div class="num gold-text">02</div><h3>Stage 2 — Strategic Bank Sequencing</h3><p>A disciplined, sequenced lender application plan instead of random applications that trigger denials and hurt scores.</p></article>
+          <article class="stage"><div class="num gold-text">03</div><h3>Stage 3 — Capital Deployment &amp; Credit Scaling</h3><p>Unlocking flexible capital to grow your business—or optimizing your profile for Credit-to-Keys homeownership and future funding rounds.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 6: PROFILES + REVIEWS ================= -->
+    <section class="sec alt" aria-labelledby="profTitle">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Where Do You Fit?</span>
+          <h2 id="profTitle">Representative Qualification Profiles</h2>
+        </div>
+        <div class="grid3">
+          <article class="profile"><div class="ptitle">Established LLC Profile</div><div class="pdata">740+ FICO • &lt;10% Util.</div><div class="ptarget"><small>Representative Target</small>$100K – $150K+ @ 0% Intro APR</div></article>
+          <article class="profile"><div class="ptitle">Growth / Startup LLC Profile</div><div class="pdata">690–739 FICO • Clean History</div><div class="ptarget"><small>Representative Target</small>$50K – $90K @ 0% Intro APR</div></article>
+          <article class="profile"><div class="ptitle">Credit-to-Keys / Rebuild Profile</div><div class="pdata">Under 680 FICO</div><div class="ptarget"><small>Priority Track</small>Credit Restoration → Funding / Homebuyer Ready</div></article>
+        </div>
+        <p class="small-print center-note">Representative profiles for educational illustration only. No guaranteed approvals; individual credit lines, APRs, and terms vary by lender underwriting.</p>
+
+        <h3 class="sub-h" id="rvTitle">Verified Real Client Reviews</h3>
+        <p class="small-print" style="text-align:center;margin:0 0 18px">From Aaron Lee's Facebook page</p>
+        <div class="grid3" id="reviewsGrid"></div>
+        <p class="small-print center-note">Individual experiences; results vary and are not typical or guaranteed.</p>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 7: FOUNDER ================= -->
+    <section class="sec" aria-labelledby="founderTitle">
+      <div class="wrap">
+        <div class="founder">
+          <div class="f-photo">
+            <div class="frame"><img id="founderPhoto" src="image_7487d3.jpg?v=2" alt="Aaron Lee, Founder of Granted Capital Funding" width="1000" height="1075" loading="lazy" onerror="this.onerror=null;this.src='brand-logo.png'" /></div>
+            <div class="f-loc"><span class="pill">📍 San Antonio, Texas • By Appointment Only</span></div>
+          </div>
+          <div>
+            <span class="eyebrow">Meet Your Advisor</span>
+            <h2 id="founderTitle">Meet Your Advisor: <span class="gold-text">Aaron Lee</span></h2>
+            <div class="role">FOUNDER &amp; CHIEF CAPITAL STRATEGIST • GRANTED CAPITAL FUNDING</div>
+            <p>Most entrepreneurs who get denied aren't “unfundable”—they applied in the wrong order. Scattered applications stack hard inquiries, push up utilization and trigger automatic declines, often within days.</p>
+            <p>At <strong>Granted Capital Funding</strong> (By Aaron Lee Enterprises), we start with a soft-pull review of your profile, then map out a transparent, step-by-step plan: a sequenced lender strategy when you're ready, or a credit optimization roadmap to get you fundable or mortgage-ready first.</p>
+            <p>No fake guarantees—lenders make the final call. What you get is a clear, honest strategy built around your real numbers.</p>
+            <a href="#quiz" class="btn js-to-quiz" style="margin-top:6px">Check Your Eligibility With Aaron's Team →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 8: FAQ ================= -->
+    <section class="sec alt" aria-labelledby="faqTitle">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Questions</span>
+          <h2 id="faqTitle">Before You Start</h2>
+        </div>
+        <div class="faq" id="faq">
+          <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa1" id="fq1"><span>Will checking my eligibility hurt my credit score?</span><span class="pm" aria-hidden="true">+</span></button><div class="faq-a" id="fa1" role="region" aria-labelledby="fq1" hidden><p>No. The 60-second assessment is 100% soft—there is zero hard credit pull, so it has no impact on your credit score. Formal applications to lenders, if you choose to move forward later, may involve a hard inquiry, and we'll walk you through that first.</p></div></div>
+          <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa2" id="fq2"><span>What if my credit score is currently under 680?</span><span class="pm" aria-hidden="true">+</span></button><div class="faq-a" id="fa2" role="region" aria-labelledby="fq2" hidden><p>No problem. Our Credit Restoration and Credit-to-Keys track builds a clear roadmap to help you become fundable or mortgage-ready, so you know exactly what to work on and in what order.</p></div></div>
+          <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa3" id="fq3"><span>Do I need years of business revenue or collateral?</span><span class="pm" aria-hidden="true">+</span></button><div class="faq-a" id="fa3" role="region" aria-labelledby="fq3" hidden><p>0% intro APR business funding programs don't require your home or other assets as collateral, and options exist for both newer and established US LLCs depending on your credit profile. Lenders set the final requirements.</p></div></div>
+          <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa4" id="fq4"><span>Are you a direct bank or lender?</span><span class="pm" aria-hidden="true">+</span></button><div class="faq-a" id="fa4" role="region" aria-labelledby="fq4" hidden><p>No. We are a strategic business funding and credit advisory firm—not a direct bank or lender. We guide you through preparation and lender sequencing; approvals, limits and terms are always decided by the lenders.</p></div></div>
+          <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa5" id="fq5"><span>Is there any obligation after I submit the quiz?</span><span class="pm" aria-hidden="true">+</span></button><div class="faq-a" id="fa5" role="region" aria-labelledby="fq5" hidden><p>None at all. Your assessment and initial strategy review are completely free and no-obligation.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 9: FINAL CTA ================= -->
+    <section class="final" aria-labelledby="finalTitle">
+      <div class="wrap">
+        <h2 id="finalTitle">Ready to See What Your Profile Qualifies For?</h2>
+        <p>Free, 60 seconds, and no impact on your credit score.</p>
+        <a href="#quiz" class="btn js-to-quiz" id="finalCta">Start 60-Second Free Check ↑</a>
       </div>
     </section>
   </main>
 
-  <!-- ============ FOOTER ============ -->
   <footer>
     <div class="wrap">
-      <div class="f-brand">GRANTED CAPITAL FUNDING</div>
-      <div class="f-contact">
-        <a href="mailto:aaronleeenterprises@gmail.com" id="fEmailLink">aaronleeenterprises@gmail.com</a>
-        <a href="tel:+12107741154" id="fPhoneLink">+1 (210) 774-1154</a>
+      <div class="f-brand">
+        <div class="brand-logo" style="width:36px;height:36px"><img src="brand-logo.png" alt="" width="36" height="36" class="brand-logo-img" loading="lazy" /></div>
+        <div class="brand-name">GRANTED CAPITAL FUNDING</div>
       </div>
-      <div class="f-legal">
-        <button type="button" data-legal="privacy">Privacy Policy</button>
+      <div class="f-contact">
+        <span>Granted Capital Funding</span><span class="sep">•</span><span>By Aaron Lee Enterprises</span><span class="sep">•</span>
+        <a href="tel:+12107741154" class="js-phone"><span class="js-phone-text">+1 (210) 774-1154</span></a><span class="sep">•</span>
+        <a href="mailto:aaronleeenterprises@gmail.com" class="js-email">aaronleeenterprises@gmail.com</a>
+      </div>
+      <nav class="f-legal" aria-label="Legal">
+        <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>
         <button type="button" data-legal="terms">Terms of Service</button>
         <button type="button" data-legal="disclosures">Financial &amp; Credit Disclosures</button>
-      </div>
-      <p class="f-disc">© <span id="yr">2026</span> Aaron Lee Enterprises. Granted Capital Funding is not a bank or direct lender and does not guarantee any credit line, card, loan or promotional 0% APR period. Introductory 0% APR periods are offered by issuers, typically for 12–18 months, after which the standard APR applies. Ranges shown are representative estimates, not offers. This site is not part of the Facebook or Meta website and is not endorsed by Meta in any way.</p>
+      </nav>
+      <p class="f-disc">Granted Capital Funding is a business funding and credit advisory firm, not a bank or direct lender, and does not guarantee any credit line, card, loan, or promotional 0% APR period. No guaranteed approvals: all figures, ranges and profiles are representative examples only, and approval, limits, rates and terms are determined by third-party lenders. Introductory 0% APR periods are offered by issuers, typically for 12–18 months, after which the standard APR applies.</p>
+      <p class="f-disc">This site is not a part of the Facebook™ website or Meta Platforms, Inc. Additionally, this site is NOT endorsed by Meta™ in any way.</p>
+      <p class="f-disc">© <span id="yr">2026</span> Aaron Lee Enterprises. All rights reserved.</p>
     </div>
   </footer>
 
-  <!-- ============ LEGAL MODAL ============ -->
-  <div id="legalModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
+  <!-- ================= LEGAL MODALS (copied from index.html) ================= -->
+  <div id="legalModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="legalTitle-terms">
     <div class="modal-panel">
       <button type="button" class="modal-close" id="legalClose" aria-label="Close">&times;</button>
 
-      <div id="legal-privacy" class="legal-sec" hidden>
-        <h2 id="legalTitle">Privacy Policy</h2>
-        <p class="upd">Last updated: November 30, 2026</p>
-        <p>Granted Capital Funding is operated by Aaron Lee Enterprises (“we”). Contact: aaronleeenterprises@gmail.com or +1 (210) 774-1154.</p>
-        <h3>Information we collect</h3>
-        <p>Information you submit, such as name, business name, email, phone number, your answers in the eligibility assessment, and any documents you choose to upload through the secure portal. We also collect site usage data, such as pages viewed, buttons clicked, referral source, and advertising identifiers from platforms such as Meta and Google.</p>
-        <h3>How we use it</h3>
-        <p>To respond to your inquiry, schedule strategy calls, prepare your program summary, review documents you submit for funding review, operate and improve the site, and measure advertising performance.</p>
-        <h3>Who we share it with</h3>
-        <p>Service providers that help us run the site, such as hosting, database, email and scheduling tools, analytics, and advertising platforms. We do not sell your personal information.</p>
-        <h3>Telephone, text (SMS) and email consent</h3>
-        <p>By submitting a form or booking a call, you agree that Granted Capital Funding and its representatives may contact you about your inquiry at the phone number and email address you provide, including by phone, text message, and email, which may use automated technology. Consent is not a condition of any purchase. Message and data rates may apply. Reply STOP to any text to opt out, or HELP for help. You can also ask us to stop contacting you by emailing us.</p>
-        <h3>Your choices</h3>
-        <p>You may request access to, correction of, or deletion of your personal information by emailing aaronleeenterprises@gmail.com. We keep records as long as needed for these purposes or as required by law.</p>
-        <h3>Security and children</h3>
-        <p>We use reasonable safeguards, but no online transmission is completely secure. This site is not directed to anyone under 18.</p>
-      </div>
-
       <div id="legal-terms" class="legal-sec" hidden>
-        <h2>Terms of Service</h2>
+        <h2 id="legalTitle-terms">Terms of Service</h2>
         <p class="upd">Last updated: November 30, 2026</p>
         <h3>Informational website</h3>
         <p>This website provides general information and a way to request a consultation. Nothing on this site is an offer, commitment, or approval of any loan, credit line, card, or funding.</p>
@@ -432,14 +603,14 @@
       </div>
 
       <div id="legal-disclosures" class="legal-sec" hidden>
-        <h2>Financial &amp; Credit Disclosures</h2>
+        <h2 id="legalTitle-disclosures">Financial &amp; Credit Disclosures</h2>
         <p class="upd">Please read carefully.</p>
         <h3>Not a bank or direct lender</h3>
         <p>Granted Capital Funding is not a bank or direct lender and does not guarantee any credit line, card, loan, or promotional 0% APR period. Introductory 0% APR periods are offered by issuers, typically for 12 to 18 months, after which the standard APR applies.</p>
         <h3>Eligibility and underwriting</h3>
-        <p>Criteria such as a 680+ personal credit score, an active US LLC, and sufficient business history are general factors that lenders may consider. They do not guarantee approval. The eligibility assessment on this page does not pull your credit; formal applications to lenders may result in a hard inquiry.</p>
+        <p>Criteria such as a 680+ personal credit score, an active US LLC, and sufficient business history are general factors that lenders may consider. They do not guarantee approval. Pre-qualification uses a soft credit inquiry; formal applications may result in a hard inquiry.</p>
         <h3>Representative examples</h3>
-        <p>Program scenarios, funding ranges, and estimated program ranges shown after the assessment are illustrative estimates, not quotes or offers.</p>
+        <p>Program scenarios, funding ranges, and the interest comparison calculator are illustrative estimates, not quotes or offers.</p>
         <h3>Credit Repair Organizations Act (CROA) notice</h3>
         <p>You have the right to dispute inaccurate information in your credit report directly with the consumer reporting agencies at no charge.</p>
         <h3>Affiliate disclosure</h3>
@@ -453,23 +624,23 @@
   (function () {
     'use strict';
     // =====================================================================
-    // GRANTED CAPITAL FUNDING — Meta Ads landing page (apply.html)
-    // Same Supabase project, pixel settings and CAPI relay as index.html,
-    // but talks to the REST API with fetch (no supabase-js) to load fast.
+    // GRANTED CAPITAL FUNDING — flagship Meta Ads landing page (apply.html)
+    // Same Supabase project, site_settings pixel loader and meta-capi relay as
+    // index.html; uses the REST API via fetch (no supabase-js) to load fast.
     // =====================================================================
     const GCF = window.GCF_CONFIG || {};
     const API = (GCF.SUPABASE_URL || '').replace(/\/$/, '');
     const KEY = GCF.SUPABASE_ANON_KEY || '';
     const HAS_DB = !!(API && KEY);
-    const CACHE_KEY = 'gcf_cms_cache_v1';          // shared with index.html
+    const CACHE_KEY = 'gcf_cms_cache_v1';                 // shared with index.html
     const TEST_MODE = new URLSearchParams(location.search).get('gcf_test') === '1';
     const LEAD_SOURCE = 'ad_landing_page';
+    const $ = id => document.getElementById(id);
 
     const DEFAULT_SETTINGS = {
-      contact_phone: '+1 (210) 774-1154',
-      contact_email: 'aaronleeenterprises@gmail.com',
-      calendly_url: 'https://calendly.com/guaranteedcapitalandcredit',
-      brand_logo_url: 'brand-logo.png',
+      contact_phone: '+1 (210) 774-1154', contact_email: 'aaronleeenterprises@gmail.com',
+      calendly_url: 'https://calendly.com/guaranteedcapitalandcredit', brand_logo_url: 'brand-logo.png',
+      founder_photo_url: 'image_7487d3.jpg?v=2',
       meta_pixel_id: '', gtm_id: '', ga4_id: '', gads_conversion_id: '', gads_conversion_label: '', tiktok_pixel_id: '', custom_head_scripts: ''
     };
     const DEFAULT_REVIEWS = [
@@ -479,8 +650,7 @@
     ];
 
     let settings = { ...DEFAULT_SETTINGS };
-    const answers = { goal: '', credit: '', llc: '', amount: '' };
-    const $ = id => document.getElementById(id);
+    const answers = { capital: '', goal: '', credit: '', llc: '' };
 
     // ---------- helpers ----------
     function esc(s) { return s == null ? '' : String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
@@ -499,16 +669,14 @@
       return fallback;
     }
     function rest(path, opts = {}) {
-      return fetch(API + '/rest/v1/' + path, {
-        ...opts,
-        headers: { apikey: KEY, 'Content-Type': 'application/json', ...(opts.headers || {}) }
-      });
+      return fetch(API + '/rest/v1/' + path, { ...opts, headers: { apikey: KEY, 'Content-Type': 'application/json', ...(opts.headers || {}) } });
     }
 
     // =====================================================================
-    // 1. ATTRIBUTION (UTM + click IDs) — same session keys as index.html
+    // 1. ATTRIBUTION — UTMs + Meta ad IDs + click IDs, kept in sessionStorage
     // =====================================================================
-    const ATTR_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'fbclid', 'gclid'];
+    const COLUMN_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'fbclid', 'gclid'];      // own leads columns
+    const AD_KEYS = ['campaign_id', 'medium_id', 'content_id', 'adset_id', 'ad_id', 'utm_term', 'utm_id'];  // stored in leads.ad_meta
     function getSessionId() {
       let id = SS && SS.getItem('gcf_sid');
       if (!id) { id = uuid(); try { SS && SS.setItem('gcf_sid', id); } catch (e) {} }
@@ -518,8 +686,7 @@
       const p = new URLSearchParams(location.search);
       const a = readJSON(SS, 'gcf_attr') || {};
       const first = !a.landing_page;
-      // A new ad click (fresh UTMs or click IDs) overrides older values in this session
-      ATTR_KEYS.forEach(k => { const v = p.get(k); if (v) a[k] = v.slice(0, 200); });
+      COLUMN_KEYS.concat(AD_KEYS).forEach(k => { const v = p.get(k); if (v) a[k] = v.slice(0, 200); });
       if (p.get('fbclid')) a.fbclid_ts = Date.now();
       if (!a.utm_source) {
         if (a.fbclid) a.utm_source = 'facebook';
@@ -540,14 +707,20 @@
       return a;
     }
     const attribution = captureAttribution();
+    if (attribution.fbclid && !attribution.fbclid_ts) { attribution.fbclid_ts = Date.now(); writeJSON(SS, 'gcf_attr', attribution); }
     function attrColumns() {
       const o = { session_id: getSessionId() };
-      ATTR_KEYS.forEach(k => { o[k] = attribution[k] || null; });
+      COLUMN_KEYS.forEach(k => { o[k] = attribution[k] || null; });
+      return o;
+    }
+    function adIds() {
+      const o = {};
+      AD_KEYS.forEach(k => { if (attribution[k]) o[k] = attribution[k]; });
       return o;
     }
 
     // =====================================================================
-    // 2. PIXELS — identical behaviour to index.html
+    // 2. PIXELS — same site_settings loader as index.html
     // =====================================================================
     const PIXELS = { meta: false, gtm: false, ga4: false, gads: false, tiktok: false };
     const RX = { meta: /^\d{8,20}$/, gtm: /^GTM-[A-Z0-9]{4,12}$/i, ga4: /^G-[A-Z0-9]{4,15}$/i, gads: /^AW-\d{6,15}$/i, tiktok: /^[A-Z0-9]{10,30}$/i };
@@ -587,7 +760,7 @@
       Contact:   { meta: ['track', 'Contact'],             ga: 'contact',        tt: 'Contact',     ads: false },
       TestEvent: { meta: ['trackCustom', 'GCF_TestEvent'], ga: 'gcf_test_event', tt: 'ClickButton', ads: false }
     };
-    const CAPI_EVENTS = new Set(['Lead', 'Schedule']);   // shared event_id → Meta de-duplicates pixel + server
+    const CAPI_EVENTS = new Set(['Lead', 'Schedule']);   // shared event_id → Meta de-duplicates pixel + server copies
 
     function getCookie(n) {
       const m = document.cookie.match(new RegExp('(?:^|; )' + n.replace(/[.$?*|{}()\[\]\\\/+^]/g, '\\$&') + '=([^;]*)'));
@@ -598,8 +771,6 @@
       if (c) return c;
       return attribution.fbclid ? `fb.1.${attribution.fbclid_ts || Date.now()}.${attribution.fbclid}` : '';
     }
-    if (attribution.fbclid && !attribution.fbclid_ts) { attribution.fbclid_ts = Date.now(); writeJSON(SS, 'gcf_attr', attribution); }
-
     function getPrefill() { return readJSON(SS, 'gcf_prefill') || {}; }
     function setPrefill(p) { writeJSON(SS, 'gcf_prefill', { ...getPrefill(), ...p }); }
 
@@ -613,9 +784,7 @@
       };
       try {
         fetch(API + '/functions/v1/meta-capi', {
-          method: 'POST', keepalive: true,
-          headers: { 'Content-Type': 'application/json', apikey: KEY },
-          body: JSON.stringify(body)
+          method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', apikey: KEY }, body: JSON.stringify(body)
         }).catch(() => {});
       } catch (e) {}
     }
@@ -643,46 +812,49 @@
 
     function logEvent(name, meta) {
       if (!HAS_DB) return;
-      const row = { event_name: name, page: (location.pathname + location.hash).slice(0, 400), metadata: meta || {}, ...attrColumns() };
+      const row = { event_name: name, page: (location.pathname + location.hash).slice(0, 400), metadata: { ...(meta || {}), ...adIds() }, ...attrColumns() };
       rest('analytics_events', { method: 'POST', keepalive: true, headers: { Prefer: 'return=minimal' }, body: JSON.stringify(row) })
         .then(r => { if (!r.ok) r.text().then(t => console.warn('analytics:', t)); }).catch(() => {});
     }
 
-    // Save to public.leads. If the database has not yet been migrated to allow
-    // source = 'ad_landing_page', retry as 'prequal' so the lead is never lost
-    // (landing_page still shows /apply.html and notes stay null per RLS).
+    // ---------- Safe public.leads insert ----------
+    // Only existing columns are sent (+ ad_meta from migration §7). If the apply.html
+    // migrations (supabase_schema.sql §6–7) have not run yet, it retries without ad_meta
+    // and/or with source 'prequal', so a lead is never lost. notes stays null (RLS rule).
     async function saveLead(row) {
       if (!HAS_DB) return { ok: false, offline: true };
-      const base = { ...row, ...attrColumns(), landing_page: attribution.landing_page || null, referrer: attribution.referrer || null };
-      const post = body => rest('leads', { method: 'POST', headers: { Prefer: 'return=minimal' }, body: JSON.stringify(body) });
-      try {
-        let res = await post(base);
-        if (res.ok) return { ok: true, source: base.source };
-        const err = await res.json().catch(() => ({}));
-        if (err.code === '23514' && /source/i.test(err.message || '')) {
-          res = await post({ ...base, source: 'prequal' });
-          if (res.ok) { console.warn('lead: saved with source=prequal — run the apply.html migration in supabase_schema.sql'); return { ok: true, source: 'prequal' }; }
+      let body = { ...row, ...attrColumns(), landing_page: attribution.landing_page || null, referrer: attribution.referrer || null };
+      for (let attempt = 0; attempt < 4; attempt++) {
+        try {
+          const res = await rest('leads', { method: 'POST', headers: { Prefer: 'return=minimal' }, body: JSON.stringify(body) });
+          if (res.ok) return { ok: true, source: body.source, ad_meta: 'ad_meta' in body };
+          const err = await res.json().catch(() => ({}));
+          const msg = String(err.message || '');
+          if ('ad_meta' in body && (err.code === 'PGRST204' || err.code === '42703' || /ad_meta/.test(msg))) {
+            const { ad_meta, ...without } = body; body = without; continue;
+          }
+          if (err.code === '23514' && /source/.test(msg) && body.source !== 'prequal') { body = { ...body, source: 'prequal' }; continue; }
+          console.warn('lead:', msg || res.status);
+          return { ok: false, error: err };
+        } catch (e) {
+          console.warn('lead:', e.message || e);
+          return { ok: false, error: e };
         }
-        console.warn('lead:', err.message || res.status);
-        return { ok: false, error: err };
-      } catch (e) {
-        console.warn('lead:', e.message || e);
-        return { ok: false, error: e };
       }
+      return { ok: false };
     }
 
-    // Calendly confirms a completed booking through postMessage → fire Schedule once
-    let scheduledFired = false;
+    // Calendly booking → Schedule (pixel + CAPI, shared event_id), once per booking
+    let scheduled = false;
     window.addEventListener('message', e => {
       const host = (() => { try { return new URL(e.origin).hostname; } catch (x) { return ''; } })();
       if (!/(^|\.)calendly\.com$/i.test(host)) return;
-      if (e.data && e.data.event === 'calendly.event_scheduled' && !scheduledFired) {
-        scheduledFired = true;
-        trackEvent('Schedule', { booked: true, form: LEAD_SOURCE, lead_tier: answers.tier || '' });
-        $('bookedMsg').style.display = 'block';
+      if (e.data && e.data.event === 'calendly.event_scheduled' && !scheduled) {
+        scheduled = true;
+        trackEvent('Schedule', { booked: true, form: LEAD_SOURCE, funding_track: answers.track || '', lead_tier: answers.tier || '' });
+        $('bookedMsg').hidden = false;
       }
     });
-    // Phone / email taps in the footer
     document.addEventListener('click', e => {
       const a = e.target.closest('a');
       if (!a) return;
@@ -692,24 +864,29 @@
     }, true);
 
     // =====================================================================
-    // 3. CONTENT — settings + reviews (cached copy first, then live)
+    // 3. CONTENT — site_settings + client_reviews (cached copy first, then live)
     // =====================================================================
     let reviews = DEFAULT_REVIEWS.slice();
     function applySettings() {
       const s = settings;
       const phone = (s.contact_phone || '').trim();
-      if (phone) { const a = $('fPhoneLink'); a.href = 'tel:+' + phone.replace(/\D/g, ''); a.textContent = phone; }
+      if (phone) {
+        document.querySelectorAll('.js-phone').forEach(a => a.setAttribute('href', 'tel:+' + phone.replace(/\D/g, '')));
+        document.querySelectorAll('.js-phone-text').forEach(el => { el.textContent = phone; });
+      }
       const email = (s.contact_email || '').trim();
-      if (email) { const a = $('fEmailLink'); a.href = 'mailto:' + email; a.textContent = email; }
+      if (email) document.querySelectorAll('.js-email').forEach(a => { a.href = 'mailto:' + email; a.textContent = email; });
       const logo = safeUrl(s.brand_logo_url, DEFAULT_SETTINGS.brand_logo_url);
       document.querySelectorAll('.brand-logo-img').forEach(i => { if (i.getAttribute('src') !== logo) i.setAttribute('src', logo); });
+      const photo = safeUrl(s.founder_photo_url, DEFAULT_SETTINGS.founder_photo_url);
+      if ($('founderPhoto').getAttribute('src') !== photo) $('founderPhoto').setAttribute('src', photo);
       $('calLink').href = calendlyLink(false);
     }
     function useReviews(list) {
       if (!Array.isArray(list)) return;
-      const fb = list.filter(r => r && r.active !== false && r.text);
-      const verified = fb.filter(r => r.source === 'Facebook Verified');
-      const pick = (verified.length ? verified : fb).slice(0, 3);
+      const ok = list.filter(r => r && r.active !== false && r.text);
+      const verified = ok.filter(r => r.source === 'Facebook Verified');
+      const pick = (verified.length ? verified : ok).slice(0, 3);
       const names = new Set(pick.map(r => (r.name || '').trim().toLowerCase()));
       for (const d of DEFAULT_REVIEWS) { if (pick.length >= 3) break; if (!names.has(d.name.toLowerCase())) pick.push(d); }
       reviews = pick;
@@ -719,16 +896,16 @@
       $('reviewsGrid').innerHTML = reviews.map((r, i) => {
         const n = Math.max(1, Math.min(5, Number(r.stars) || 5));
         const text = String(r.text || '');
-        const long = text.length > 170;
+        const long = text.length > 200;
         const tag = r.tag || r.amount || '';
         const avatar = safeUrl(r.avatar_url, '');
         const src = r.source === 'Facebook Verified' ? 'Verified on Facebook' : (r.source || '');
         return `<article class="rv">
-          <div class="rv-top"><span class="stars" aria-label="${n} out of 5 stars">${'★'.repeat(n)}${'☆'.repeat(5 - n)}</span>${tag ? `<span class="chip">${esc(tag)}</span>` : ''}</div>
+          <div class="rv-top"><span class="stars" role="img" aria-label="${n} out of 5 stars">${'★'.repeat(n)}${'☆'.repeat(5 - n)}</span>${tag ? `<span class="chip">${esc(tag)}</span>` : ''}</div>
           <p class="rv-text ${long ? 'clamp' : ''}" id="rvt${i}">“${esc(text)}”</p>
           ${long ? `<button type="button" class="more" data-more="rvt${i}" aria-expanded="false" aria-controls="rvt${i}">Read full review</button>` : ''}
           <div class="rv-who">
-            ${avatar ? `<img src="${esc(avatar)}" alt="${esc(r.name)}" width="40" height="40" loading="lazy" />` : `<span class="ini" aria-hidden="true">${esc((r.name || '?').trim().charAt(0).toUpperCase())}</span>`}
+            ${avatar ? `<img src="${esc(avatar)}" alt="${esc(r.name)}" width="42" height="42" loading="lazy" />` : `<span class="ini" aria-hidden="true">${esc((r.name || '?').trim().charAt(0).toUpperCase())}</span>`}
             <div><div class="rv-name">${esc(r.name)}${r.verified_badge ? blue : ''}</div>
             <div class="rv-meta">${src ? `<span class="fb">${esc(src)}</span>` : ''}${src && r.review_date ? ' • ' : ''}${r.review_date ? esc(r.review_date) : ''}</div></div>
           </div>
@@ -748,10 +925,7 @@
           rest('site_settings?select=key,value'),
           rest('client_reviews?select=name,tag,amount,stars,review_date,verified_badge,source,avatar_url,text,active&active=eq.true&order=sort_order.asc,id.asc&limit=12')
         ]);
-        if (st.ok) {
-          const rows = await st.json();
-          settings = { ...DEFAULT_SETTINGS, ...Object.fromEntries((rows || []).map(r => [r.key, r.value])) };
-        }
+        if (st.ok) settings = { ...DEFAULT_SETTINGS, ...Object.fromEntries(((await st.json()) || []).map(r => [r.key, r.value])) };
         if (rv.ok) useReviews(await rv.json());
         applySettings(); renderReviews();
       } catch (e) { console.warn('Live content unavailable, using defaults:', e.message || e); }
@@ -760,114 +934,87 @@
     // =====================================================================
     // 4. QUIZ
     // =====================================================================
+    const steps = [...document.querySelectorAll('#quizSteps .step')];
     let current = 1;
-    function goToStep(n, focus) {
+    function hdrOffset() { const h = document.querySelector('.hdr'); return getComputedStyle(h).position === 'sticky' ? h.offsetHeight : 0; }
+    function scrollToEl(el) {
+      const top = el.getBoundingClientRect().top;
+      window.scrollTo({ top: window.scrollY + top - hdrOffset() - 12, behavior: 'smooth' });
+    }
+    function goToStep(n) {
       current = n;
-      for (let i = 1; i <= 4; i++) $('step' + i).hidden = i !== n;
-      const pct = n * 25;
-      $('stepLabel').textContent = `STEP ${n} OF 4`;
-      $('stepPct').textContent = `${pct}% complete`;
+      steps.forEach(s => { s.hidden = Number(s.dataset.step) !== n; });
+      const pct = n * 20;
+      $('stepLabel').textContent = `Step ${n} of 5 • ${n === 1 ? '60 Seconds' : n === 5 ? 'Last Step' : 'Almost There'}`;
+      $('stepPct').textContent = pct + '%';
       $('progressFill').style.width = pct + '%';
       $('progress').setAttribute('aria-valuenow', String(pct));
-      if (focus !== false) {
-        const first = $('step' + n).querySelector(n === 4 ? 'input' : '.q');
-        if (n === 4) { if (window.matchMedia('(min-width: 960px)').matches) first.focus({ preventScroll: true }); }
-        else if (first) { first.setAttribute('tabindex', '-1'); first.focus({ preventScroll: true }); }
-        keepQuizInView();
-      }
+      const card = $('quiz').getBoundingClientRect();
+      if (card.top < hdrOffset() || card.top > window.innerHeight * 0.55) scrollToEl($('quiz'));
+      const q = document.querySelector(`#quizSteps .step[data-step="${n}"] .q`);
+      if (q) q.focus({ preventScroll: true });
     }
-    function hdrOffset() { const h = document.querySelector('.hdr'); return getComputedStyle(h).position === 'sticky' ? h.offsetHeight : 0; }
-    function keepQuizInView() {
-      const card = $('quiz');
-      const top = card.getBoundingClientRect().top;
-      const hdr = hdrOffset();
-      if (top < hdr || top > window.innerHeight * 0.6) window.scrollTo({ top: window.scrollY + top - hdr - 12, behavior: 'smooth' });
-    }
-    function mark(key, value) {
-      document.querySelectorAll(`.opt[data-key="${key}"]`).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.value === value)));
-    }
-    document.querySelectorAll('.opt').forEach(btn => btn.addEventListener('click', () => {
+    document.querySelectorAll('#quizSteps .opt').forEach(btn => btn.addEventListener('click', () => {
       const { key, value } = btn.dataset;
       answers[key] = value;
-      mark(key, value);
-      if (key === 'goal') setTimeout(() => goToStep(2), 140);
-      else if (key === 'credit') setTimeout(() => goToStep(3), 140);
-      else $('step3Next').disabled = !(answers.llc && answers.amount);
+      btn.closest('.opts').querySelectorAll('.opt').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+      setTimeout(() => goToStep(current + 1), 130);
     }));
-    $('step3Next').addEventListener('click', () => { if (answers.llc && answers.amount) goToStep(4); });
-    document.querySelectorAll('[data-back]').forEach(b => b.addEventListener('click', () => goToStep(Number(b.dataset.back))));
+    document.querySelectorAll('[data-back]').forEach(b => b.addEventListener('click', () => goToStep(Math.max(1, current - 1))));
 
-    // Lead tier (same labels as index.html / admin CRM)
-    function leadTier() {
-      const restoreGoal = answers.goal === 'Credit Restoration' || answers.goal === 'Credit to Keys (Mortgage)';
-      const lowCredit = answers.credit === '580–649' || answers.credit === 'Under 580';
-      if (restoreGoal || lowCredit) return 'Credit Restoration / Keys Track';
-      if (answers.goal === 'LLC Setup' || answers.llc !== 'Yes - Active US LLC') return 'LLC Setup Needed';
-      return 'Tier-1 Priority';
+    // ---------- dual-track logic (never rejects a lead) ----------
+    function funding() {
+      const strongCredit = answers.credit === '720+' || answers.credit === '680–719';
+      const optimizeIntent = answers.capital === 'Optimize / Fix Credit First' ||
+        answers.goal === 'Credit Restoration & Optimization' || answers.goal === 'Credit-to-Keys (Homebuyer Ready)';
+      const trackA = strongCredit && !optimizeIntent;
+      const track = trackA ? '0% Funding Track' : 'Credit Optimization Track';
+      // lead_tier keeps the existing CRM labels (DB check constraint + admin filters)
+      let tier;
+      if (!trackA) tier = 'Credit Restoration / Keys Track';
+      else if (answers.llc === 'Planning to Launch Soon' || answers.llc === 'Personal / Homebuyer Only' || answers.goal === 'LLC & Business Credit Setup') tier = 'LLC Setup Needed';
+      else tier = 'Tier-1 Priority';
+      return { trackA, track, tier };
     }
-    // Representative range shown on the result screen (never an offer)
-    const RANGE_BY_TARGET = { '$50K–$75K': '$50,000 – $75,000', '$75K–$100K': '$75,000 – $100,000', '$100K–$150K': '$100,000 – $150,000', '$150K+': '$150,000+' };
-    function estimate(tier) {
-      if (tier === 'Tier-1 Priority') {
-        if (answers.credit === '700+') return {
-          range: RANGE_BY_TARGET[answers.amount] || '$50,000 – $150,000+',
-          summary: 'Your 700+ credit tier and active US LLC may align with our representative 12–18 month 0% intro APR business funding programs. Book your strategy call below so Aaron Lee can review your full profile.'
-        };
-        return {
-          range: answers.amount === '$50K–$75K' ? '$25,000 – $75,000' : '$50,000 – $100,000',
-          summary: 'Your 650–699 credit tier and active US LLC may align with entry-level 0% intro APR programs. On your call, Aaron Lee will show you what could move you into a higher representative range.'
-        };
+    function representativeRange() {
+      const top = answers.credit === '720+';
+      switch (answers.capital) {
+        case '$25,000 – $50,000': return '$25K – $50K';
+        case '$150,000+': return top ? '$100K – $150K+' : '$50K – $100K+';
+        default: return top ? '$50K – $150K+' : '$50K – $90K';
       }
-      if (tier === 'LLC Setup Needed') return {
-        range: 'LLC Setup → $50,000+ Program Review',
-        summary: 'Representative 0% intro APR business lines are issued to registered US entities. Your first step is a fundable LLC set up the right way; book your call below to map it out with Aaron Lee.'
-      };
-      const keys = answers.goal === 'Credit to Keys (Mortgage)';
-      return {
-        range: keys ? 'Credit-to-Keys 30–90 Day Plan' : 'Credit Restoration 30–90 Day Plan',
-        summary: keys
-          ? 'Your best path starts with getting your credit profile mortgage-ready. Book your call below and Aaron Lee will walk you through a Credit-to-Keys plan for your situation.'
-          : 'Your best path starts with strengthening your credit profile toward the 680+ range many lenders look for. Book your call below to get a personalized restoration plan from Aaron Lee.'
-      };
     }
-
-    // ---------- validation ----------
-    function setErr(input, errId, msg) { input.setAttribute('aria-invalid', msg ? 'true' : 'false'); $(errId).textContent = msg || ''; return !msg; }
-    function validate() {
-      const name = $('fName').value.trim(), phone = $('fPhone').value.trim(), email = $('fEmail').value.trim();
-      const digits = phone.replace(/\D/g, '');
-      const ok = [
-        setErr($('fName'), 'eName', name.length < 2 ? 'Please enter your full name.' : ''),
-        setErr($('fPhone'), 'ePhone', digits.length < 10 || digits.length > 15 ? 'Please enter a valid mobile number.' : ''),
-        setErr($('fEmail'), 'eEmail', /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? '' : 'Please enter a valid email address.')
-      ];
-      if (ok.includes(false)) { const bad = document.querySelector('#step4 [aria-invalid="true"]'); if (bad) bad.focus(); return null; }
-      return { name, phone, email };
+    function showResult(f) {
+      $('readyCard').classList.toggle('b', !f.trackA);
+      if (f.trackA) {
+        $('readyIcon').textContent = '★';
+        $('readyStatus').textContent = 'Status: Strong Match for 0% Intro APR Business Funding Strategy';
+        $('readyRangeWrap').hidden = false;
+        $('readyRange').textContent = representativeRange();
+        $('readyText').textContent = f.tier === 'LLC Setup Needed'
+          ? `Your ${answers.credit} credit profile is a strong starting point. Because 0% intro APR business lines are issued to registered US entities, your roadmap starts with setting up a fundable LLC, followed by a sequenced lender plan.`
+          : `Your ${answers.credit} credit profile and business status line up well with our sequenced 0% intro APR business funding strategy.`;
+        $('readyDisc').textContent = 'Representative range only, not an offer or approval. Actual credit lines, APRs, promotional periods and terms depend on lender underwriting.';
+        $('calHeading').textContent = "Step 2: Book Your Free 15-Min Capital Strategy Call With Aaron's Team";
+      } else {
+        const keys = answers.goal === 'Credit-to-Keys (Homebuyer Ready)' || answers.llc === 'Personal / Homebuyer Only';
+        $('readyIcon').textContent = '✓';
+        $('readyStatus').textContent = 'Status: Qualified for Our Credit-to-Capital / Credit-to-Keys Optimization Track';
+        $('readyRangeWrap').hidden = true;
+        $('readyText').textContent = keys
+          ? "There's a clear path forward. We'll map out a step-by-step credit optimization and restoration plan to get your profile mortgage-ready, so you can move toward homeownership with confidence and become fundable for future business capital."
+          : "There's a clear path forward. We'll map out a step-by-step credit optimization and restoration plan, covering utilization, inquiries and negative items, to get your profile into the range lenders look for and fundable for 0% intro APR business capital.";
+        $('readyDisc').textContent = 'Results vary by individual credit history; no specific score increase or approval is guaranteed.';
+        $('calHeading').textContent = 'Book Your Free 15-Min Credit & Funding Roadmap Review';
+      }
+      $('calIframe').src = calendlyLink(true);
+      $('calLink').href = calendlyLink(false);
+      $('quizSteps').hidden = true;
+      $('result').hidden = false;
+      $('finalCta').textContent = 'Book My Free Strategy Call ↑';
+      scrollToEl($('quiz'));
+      $('result').focus({ preventScroll: true });
     }
-
-    let submitting = false;
-    $('step4').addEventListener('submit', async e => {
-      e.preventDefault();
-      if (submitting) return;
-      const contact = validate();
-      if (!contact) return;
-      submitting = true;
-      const btn = $('submitBtn');
-      btn.disabled = true; btn.textContent = 'Saving…';
-      $('formMsg').hidden = true;
-
-      const tier = leadTier();
-      answers.tier = tier;
-      const res = await saveLead({
-        source: LEAD_SOURCE, name: contact.name.slice(0, 200), email: contact.email.slice(0, 200), phone: contact.phone.slice(0, 60),
-        program: answers.goal, credit_tier: answers.credit, llc_status: answers.llc, target_amount: answers.amount, lead_tier: tier
-      });
-
-      setPrefill({ name: contact.name, email: contact.email, phone: contact.phone,
-        a1: `${tier} | ${answers.goal} | FICO ${answers.credit} | ${answers.llc} | Target ${answers.amount} | via Meta ad landing`.slice(0, 480) });
-      trackEvent('Lead', { form: LEAD_SOURCE, program: answers.goal, credit_tier: answers.credit, value_tier: answers.amount, lead_tier: tier, saved: res.ok }, contact);
-      showResult(tier);
-    });
 
     function calendlyLink(embed) {
       let u;
@@ -881,32 +1028,54 @@
         u.searchParams.set('hide_gdpr_banner', '1');
         u.searchParams.set('embed_type', 'Inline');
         u.searchParams.set('embed_domain', location.hostname || 'localhost');
-        u.searchParams.set('background_color', 'ffffff');
         u.searchParams.set('primary_color', 'b88e22');
       }
       return u.toString();
     }
 
-    function showResult(tier) {
-      const est = estimate(tier);
-      $('resRange').textContent = est.range;
-      $('resSummary').textContent = est.summary;
-      $('resProgram').textContent = answers.goal;
-      $('resCredit').textContent = answers.credit;
-      $('resLlc').textContent = answers.llc === 'Yes - Active US LLC' ? 'Active US LLC / Corp' : answers.llc;
-      $('resAmount').textContent = answers.amount;
-      $('resTier').textContent = tier;
-      $('calIframe').src = calendlyLink(true);
-      $('calLink').href = calendlyLink(false);
-      $('backToQuiz').textContent = 'Book My Strategy Call →';
-      $('quizSteps').hidden = true;
-      $('result').hidden = false;
-      const hdr = hdrOffset();
-      window.scrollTo({ top: window.scrollY + $('quiz').getBoundingClientRect().top - hdr - 12, behavior: 'smooth' });
-      $('result').focus({ preventScroll: true });
+    // ---------- validation + submit ----------
+    function setErr(input, errId, msg) { input.setAttribute('aria-invalid', msg ? 'true' : 'false'); $(errId).textContent = msg || ''; return !msg; }
+    function validate() {
+      const name = $('fName').value.trim(), phone = $('fPhone').value.trim(), email = $('fEmail').value.trim();
+      const digits = phone.replace(/\D/g, '');
+      const ok = [
+        setErr($('fName'), 'eName', name.length < 2 ? 'Please enter your full name.' : ''),
+        setErr($('fPhone'), 'ePhone', digits.length < 10 || digits.length > 15 ? 'Please enter a valid phone number.' : ''),
+        setErr($('fEmail'), 'eEmail', /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? '' : 'Please enter a valid email address.')
+      ];
+      if (ok.includes(false)) { const bad = document.querySelector('#leadForm [aria-invalid="true"]'); if (bad) bad.focus(); return null; }
+      return { name, phone, email };
     }
+    ['fName', 'fPhone', 'fEmail'].forEach(id => $(id).addEventListener('input', () => { if ($(id).getAttribute('aria-invalid') === 'true') validate(); }));
 
-    // Reviews "read more" + back-to-quiz CTA
+    let submitting = false;
+    $('leadForm').addEventListener('submit', async e => {
+      e.preventDefault();
+      if (submitting) return;
+      const c = validate();
+      if (!c) return;
+      submitting = true;
+      const btn = $('submitBtn');
+      btn.disabled = true; btn.textContent = 'Building your roadmap…';
+      const f = funding();
+      answers.track = f.track; answers.tier = f.tier;
+
+      const res = await saveLead({
+        source: LEAD_SOURCE,
+        name: c.name.slice(0, 200), email: c.email.slice(0, 200), phone: c.phone.slice(0, 60),
+        program: answers.goal, credit_tier: answers.credit, llc_status: answers.llc, target_amount: answers.capital,
+        lead_tier: f.tier,
+        ad_meta: { funding_track: f.track, capital_target: answers.capital, goal: answers.goal, credit: answers.credit, llc_status: answers.llc, ...adIds() }
+      });
+      setPrefill({ name: c.name, email: c.email, phone: c.phone,
+        a1: `${f.track} | ${f.tier} | ${answers.goal} | FICO ${answers.credit} | ${answers.llc} | Target ${answers.capital} | via Meta ad landing`.slice(0, 480) });
+      trackEvent('Lead', { form: LEAD_SOURCE, funding_track: f.track, lead_tier: f.tier, program: answers.goal, credit_tier: answers.credit, value_tier: answers.capital, saved: !!res.ok }, c);
+      showResult(f);
+    });
+
+    // =====================================================================
+    // 5. REVIEWS, FAQ, SCROLL-TO-QUIZ, LEGAL MODALS
+    // =====================================================================
     $('reviewsGrid').addEventListener('click', e => {
       const b = e.target.closest('[data-more]');
       if (!b) return;
@@ -914,21 +1083,27 @@
       b.textContent = open ? 'Show less' : 'Read full review';
       b.setAttribute('aria-expanded', String(open));
     });
-    $('backToQuiz').addEventListener('click', e => {
+    document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => {
+      const item = q.closest('.faq-item'), open = q.getAttribute('aria-expanded') !== 'true';
+      document.querySelectorAll('.faq-item').forEach(it => {
+        const on = it === item && open;
+        it.classList.toggle('open', on);
+        it.querySelector('.faq-q').setAttribute('aria-expanded', String(on));
+        it.querySelector('.faq-a').hidden = !on;
+      });
+    }));
+    document.querySelectorAll('.js-to-quiz').forEach(a => a.addEventListener('click', e => {
       e.preventDefault();
-      const hdr = hdrOffset();
-      window.scrollTo({ top: window.scrollY + $('quiz').getBoundingClientRect().top - hdr - 12, behavior: 'smooth' });
-    });
+      scrollToEl($('quiz'));
+      const target = !$('result').hidden ? $('result') : document.querySelector(`#quizSteps .step[data-step="${current}"] .q`);
+      if (target) setTimeout(() => target.focus({ preventScroll: true }), 450);
+    }));
 
-    // =====================================================================
-    // 5. LEGAL MODALS
-    // =====================================================================
     let lastFocus = null;
     function openLegal(key) {
       lastFocus = document.activeElement;
-      ['privacy', 'terms', 'disclosures'].forEach(k => { $('legal-' + k).hidden = k !== key; });
-      const titleEl = $('legal-' + key).querySelector('h2');
-      $('legalModal').setAttribute('aria-labelledby', titleEl.id || (titleEl.id = 'legalTitle-' + key));
+      document.querySelectorAll('.legal-sec').forEach(s => { s.hidden = s.id !== 'legal-' + key; });
+      $('legalModal').setAttribute('aria-labelledby', 'legalTitle-' + key);
       $('legalModal').classList.add('open');
       document.body.style.overflow = 'hidden';
       $('legalModal').querySelector('.modal-panel').scrollTop = 0;
@@ -956,7 +1131,7 @@
       trackEvent('PageView', {});
       if (TEST_MODE) trackEvent('TestEvent', { test: true, page: 'apply', at: new Date().toISOString() });
     });
-    window.GCF_APPLY = { answers, leadTier, estimate };   // handy for debugging in the console
+    window.GCF_APPLY = { answers, funding, representativeRange };   // debugging aid
   })();
   </script>
 </body>

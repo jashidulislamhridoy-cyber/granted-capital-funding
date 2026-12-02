@@ -362,3 +362,18 @@ on conflict (key) do nothing;
 alter table public.leads drop constraint if exists leads_source_check;
 alter table public.leads add constraint leads_source_check
   check (source in ('prequal','checklist','vault','ad_landing_page'));
+
+-- =====================================================================
+-- 7) apply.html v2 — quiz answers, funding track & Meta ad IDs  (idempotent)
+--    ad_meta = { funding_track, capital_target, goal, credit, llc_status,
+--                campaign_id, adset_id, ad_id, medium_id, content_id, utm_term, utm_id }
+--    Until this runs, apply.html saves leads without ad_meta (nothing is lost).
+-- =====================================================================
+alter table public.leads add column if not exists ad_meta jsonb;
+do $$ begin
+  if not exists (select 1 from pg_constraint where conname = 'leads_ad_meta_size_check') then
+    alter table public.leads add constraint leads_ad_meta_size_check
+      check (ad_meta is null or (jsonb_typeof(ad_meta) = 'object' and pg_column_size(ad_meta) <= 4000));
+  end if;
+end $$;
+notify pgrst, 'reload schema';
