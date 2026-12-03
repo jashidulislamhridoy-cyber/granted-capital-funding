@@ -201,7 +201,7 @@
         </button>
 
         <!-- Desktop Navigation Tabs -->
-        <nav class="hidden lg:flex items-center gap-1" aria-label="Primary Navigation">
+        <nav class="hidden xl:flex items-center gap-1" aria-label="Primary Navigation">
           <button data-tab="home" onclick="switchTab('home')" class="nav-tab px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
             Home
           </button>
@@ -226,7 +226,7 @@
         </nav>
 
         <!-- Mobile Menu Toggle -->
-        <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl border border-white/15 text-white hover:border-gold hover:text-gold transition-colors" aria-label="Toggle Menu">
+        <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="xl:hidden p-2.5 rounded-xl border border-white/15 text-white hover:border-gold hover:text-gold transition-colors" aria-label="Toggle Menu">
           <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
@@ -238,7 +238,7 @@
     </div>
 
     <!-- Mobile Navigation Drawer -->
-    <div id="mobileMenu" class="hidden lg:hidden bg-slateDark border-b border-white/10 px-4 pt-2 pb-5 space-y-1.5">
+    <div id="mobileMenu" class="hidden xl:hidden bg-slateDark border-b border-white/10 px-4 pt-2 pb-5 space-y-1.5">
       <button data-tab="home" onclick="switchTab('home'); toggleMobileMenu(false)" class="nav-tab-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Home</button>
       <button data-tab="about" onclick="switchTab('about'); toggleMobileMenu(false)" class="nav-tab-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">About</button>
       <button data-tab="proof" onclick="switchTab('proof'); toggleMobileMenu(false)" class="nav-tab-mobile w-full text-left px-4 py-3 rounded-xl text-sm font-semibold">Programs &amp; Proof</button>
