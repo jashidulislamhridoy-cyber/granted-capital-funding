@@ -1,4 +1,4 @@
-# Granted Capital Funding robots.txt
+# Guaranteed Capital and Funding robots.txt
 User-agent: Googlebot
 Allow: /
 Disallow: /admin.html

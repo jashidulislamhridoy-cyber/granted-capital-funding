@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Check Your 0% Intro APR Business Funding Options in 60 Seconds | Granted Capital Funding</title>
+  <title>Check Your 0% Intro APR Business Funding Options in 60 Seconds | Guaranteed Capital and Funding</title>
   <meta name="description" content="Explore representative $50K – $150K+ 0% intro APR business capital programs, or a credit optimization roadmap if you're not fundable yet. Free 60-second check, no hard credit pull. Approval and terms vary by lender." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://gfundingcredit.com/apply.html" />
-  <meta property="og:title" content="Check Your 0% Intro APR Business Funding Options in 60 Seconds | Granted Capital Funding" />
+  <meta property="og:title" content="Check Your 0% Intro APR Business Funding Options in 60 Seconds | Guaranteed Capital and Funding" />
   <meta property="og:description" content="Representative 0% intro APR business capital programs and credit optimization roadmaps for US business owners and future homebuyers. No hard credit pull to check. Approval and terms vary by lender." />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Granted Capital Funding" />
+  <meta property="og:site_name" content="Guaranteed Capital and Funding" />
   <meta property="og:url" content="https://gfundingcredit.com/apply.html" />
   <meta property="og:image" content="https://gfundingcredit.com/brand-logo.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -25,7 +25,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
-    /* ===== Granted Capital Funding design tokens (same palette & fonts as index.html) ===== */
+    /* ===== Guaranteed Capital and Funding design tokens (same palette & fonts as index.html) ===== */
     :root {
       --obsidian: #09090B; --slate-dark: #121216; --slate-card: #18181D;
       --gold: #D4AF37; --gold-light: #F5D061; --gold-dark: #AA821E;
@@ -82,13 +82,16 @@
     .hdr-phone { color: var(--zinc-300); font-family: var(--mono); font-size: 13px; font-weight: 500; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 6px; }
     .hdr-phone:hover { color: var(--gold-light); }
     .pill-mobile { display: none; }
-    @media (max-width: 899px) { .hdr-phone { display: none; } }
-    @media (max-width: 680px) {
+    @media (max-width: 1099px) { .hdr-phone { display: none; } }
+    @media (max-width: 819px) {
       .hdr { position: static; }
       .hdr .wrap { min-height: 58px; }
       .hdr-right { display: none; }
+      .hdr .brand-name { white-space: normal; }
       .pill-mobile { display: flex; justify-content: center; padding: 7px 8px; border-top: 1px solid rgba(212,175,55,.25); background: rgba(212,175,55,.06); color: var(--gold-light); font-family: var(--mono); font-size: 10.5px; font-weight: 700; white-space: nowrap; }
     }
+
+    @media (max-width: 420px) { .hdr .brand-name { font-size: 11.5px; letter-spacing: .06em; } .hdr .brand-sub { font-size: 9.5px; } }
 
     /* ===== 2. Hero + quiz ===== */
     .hero { position: relative; padding: 18px 0 44px; border-bottom: 1px solid var(--line); overflow: hidden; }
@@ -222,6 +225,23 @@
     .rv-meta .fb { color: #38bdf8; font-weight: 600; }
     .center-note { text-align: center; margin: 14px auto 0; max-width: 760px; }
 
+    /* Real client milestones (redacted approval snapshots) */
+    .grid2 { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); max-width: 900px; margin: 0 auto; }
+    @media (min-width: 720px) { .grid2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; } }
+    .snap { position: relative; padding: 22px; border-radius: 22px; background: linear-gradient(160deg, rgba(212,175,55,.13), var(--obsidian) 58%); border: 1px solid var(--gold); box-shadow: var(--glow); overflow: hidden; }
+    .snap-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 14px; }
+    .snap-where { font-family: var(--mono); font-size: 11px; font-weight: 700; color: var(--zinc-300); letter-spacing: .03em; }
+    .snap-badge { flex-shrink: 0; padding: 3px 9px; border-radius: 999px; background: rgba(52,211,153,.12); border: 1px solid rgba(52,211,153,.4); color: var(--emerald); font-family: var(--mono); font-size: 9.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+    .snap-amt { font-family: var(--display); font-weight: 700; font-size: clamp(30px, 8vw, 40px); line-height: 1.1; }
+    .snap-what { font-weight: 700; font-size: 16px; margin-top: 4px; }
+    .snap-when { font-family: var(--mono); font-size: 11px; color: var(--gold-light); margin-top: 4px; }
+    .snap-red { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); font-family: var(--mono); font-size: 10.5px; color: var(--zinc-500); }
+    .snap-red i { font-style: normal; display: inline-block; height: 10px; border-radius: 3px; background: #3f3f46; vertical-align: -1px; margin-left: 4px; }
+    .rv-note { font-size: 10.5px; color: var(--zinc-500); margin: 6px 0 0; font-style: normal; }
+    #reviewsGrid { display: flex; flex-wrap: wrap; justify-content: center; }
+    #reviewsGrid .rv { flex: 1 1 100%; }
+    @media (min-width: 860px) { #reviewsGrid .rv { flex: 0 1 calc((100% - 36px) / 3); } }
+
     /* ===== 7. Founder ===== */
     .founder { display: grid; gap: 24px; grid-template-columns: minmax(0, 1fr); align-items: center; padding: 22px; border-radius: 26px; background: var(--obsidian); border: 1px solid rgba(212,175,55,.3); box-shadow: var(--glow-sm); }
     @media (min-width: 860px) { .founder { grid-template-columns: 320px minmax(0, 1fr); gap: 44px; padding: 40px; } }
@@ -234,6 +254,12 @@
     .founder .role { color: var(--gold); font-family: var(--mono); font-size: 12px; font-weight: 700; letter-spacing: .05em; margin-bottom: 14px; }
     .founder p { color: var(--zinc-300); font-size: 15px; margin: 0 0 12px; }
     .founder p strong { color: #fff; }
+    .xp { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); margin: 4px 0 18px; }
+    @media (min-width: 560px) { .xp { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    .xp-card { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 16px; background: rgba(212,175,55,.06); border: 1px solid rgba(212,175,55,.5); box-shadow: var(--glow-sm); }
+    @media (min-width: 560px) { .xp-card { flex-direction: column; align-items: flex-start; gap: 2px; } }
+    .xp-num { font-family: var(--display); font-weight: 700; font-size: 22px; line-height: 1.15; white-space: nowrap; }
+    .xp-lbl { font-size: 12px; color: var(--zinc-300); line-height: 1.35; }
 
     /* ===== 8. FAQ ===== */
     .faq { max-width: 820px; margin: 0 auto; display: grid; gap: 10px; }
@@ -280,9 +306,9 @@
   <header class="hdr">
     <div class="wrap">
       <div class="brand">
-        <div class="brand-logo"><img src="brand-logo.png" alt="Granted Capital Funding logo" width="42" height="42" class="brand-logo-img" /></div>
+        <div class="brand-logo"><img src="brand-logo.png" alt="Guaranteed Capital and Funding logo" width="42" height="42" class="brand-logo-img" /></div>
         <div>
-          <div class="brand-name">GRANTED CAPITAL FUNDING</div>
+          <div class="brand-name">GUARANTEED CAPITAL AND FUNDING</div>
           <div class="brand-sub">By Aaron Lee Enterprises</div>
         </div>
       </div>
@@ -377,7 +403,7 @@
                   </div>
                 </div>
                 <button type="submit" class="btn block" id="submitBtn" style="margin-top:14px">Reveal My Custom Funding Roadmap →</button>
-                <p class="consent">By submitting, you consent to receive calls, SMS/texts, and emails from Granted Capital Funding regarding your inquiry. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="privacy.html" target="_blank" rel="noopener">View our Privacy Policy.</a></p>
+                <p class="consent">By submitting, you consent to receive calls, SMS/texts, and emails from Guaranteed Capital and Funding regarding your inquiry. Msg &amp; data rates may apply. Reply STOP to opt out. <a href="privacy.html" target="_blank" rel="noopener">View our Privacy Policy.</a></p>
                 <button type="button" class="back" data-back>← Back</button>
               </form>
             </div>
@@ -426,7 +452,7 @@
               <th scope="col"><span class="sr-only">Criteria</span></th>
               <th scope="col">Traditional Bank Loans</th>
               <th scope="col">High-Interest MCA / Home Equity</th>
-              <th scope="col" class="us"><span class="us-tag">OUR STRATEGY</span>Granted Capital Funding</th>
+              <th scope="col" class="us"><span class="us-tag">OUR STRATEGY</span>Guaranteed Capital and Funding</th>
             </tr>
           </thead>
           <tbody>
@@ -439,7 +465,7 @@
         </table>
         <div class="cmp-cards">
           <div class="cmp-card us">
-            <h3><span class="gold-text">Granted Capital Funding</span> <span style="font-family:var(--mono);font-size:10px;color:var(--gold)">OUR STRATEGY</span></h3>
+            <h3><span class="gold-text">Guaranteed Capital and Funding</span> <span style="font-family:var(--mono);font-size:10px;color:var(--gold)">OUR STRATEGY</span></h3>
             <ul>
               <li><span class="v">✓</span><span><b>Cost</b>Representative 0% Intro APR for 12–18 Mos.</span></li>
               <li><span class="v">✓</span><span><b>Collateral &amp; risk</b>Unsecured — no collateral or home risk</span></li>
@@ -488,12 +514,33 @@
     </section>
 
     <!-- ================= SECTION 6: PROFILES + REVIEWS ================= -->
-    <section class="sec alt" aria-labelledby="profTitle">
+    <section class="sec alt" aria-labelledby="snapTitle">
       <div class="wrap">
         <div class="sec-head">
-          <span class="eyebrow">Where Do You Fit?</span>
-          <h2 id="profTitle">Representative Qualification Profiles</h2>
+          <span class="eyebrow">Real Results</span>
+          <h2 id="snapTitle">Recent Client Milestones</h2>
+          <p>Real approvals from 2026, with private client and lender details redacted.</p>
         </div>
+        <div class="grid2">
+          <article class="snap">
+            <div class="snap-top"><span class="snap-where">📍 San Antonio, TX • Commercial Account</span><span class="snap-badge">Redacted</span></div>
+            <div class="snap-amt gold-text">$89,000</div>
+            <div class="snap-what">Net-30 Commercial Approval</div>
+            <div class="snap-when">Recent 2026 Approval</div>
+            <div class="snap-red" aria-label="Client name and lender redacted for confidentiality"><span>Client<i style="width:64px"></i></span><span>Lender<i style="width:52px"></i></span></div>
+          </article>
+          <article class="snap">
+            <div class="snap-top"><span class="snap-where">🇺🇸 US Business Capital Profile</span><span class="snap-badge">Redacted</span></div>
+            <div class="snap-amt gold-text">$40,000 – $50,000</div>
+            <div class="snap-what">Funding Pre-Approval</div>
+            <div class="snap-when">2026 Client Milestone</div>
+            <div class="snap-red" aria-label="Client name and lender redacted for confidentiality"><span>Client<i style="width:64px"></i></span><span>Lender<i style="width:52px"></i></span></div>
+          </article>
+        </div>
+        <p class="small-print center-note">Actual past client milestones shown with private details redacted for confidentiality. Individual approvals and results vary.</p>
+
+        <h3 class="sub-h" id="profTitle">Representative Qualification Profiles</h3>
+        <p class="small-print" style="text-align:center;margin:0 0 18px">Where do you fit?</p>
         <div class="grid3">
           <article class="profile"><div class="ptitle">Established LLC Profile</div><div class="pdata">740+ FICO • &lt;10% Util.</div><div class="ptarget"><small>Representative Target</small>$100K – $150K+ @ 0% Intro APR</div></article>
           <article class="profile"><div class="ptitle">Growth / Startup LLC Profile</div><div class="pdata">690–739 FICO • Clean History</div><div class="ptarget"><small>Representative Target</small>$50K – $90K @ 0% Intro APR</div></article>
@@ -513,15 +560,20 @@
       <div class="wrap">
         <div class="founder">
           <div class="f-photo">
-            <div class="frame"><img id="founderPhoto" src="image_7487d3.jpg?v=2" alt="Aaron Lee, Founder of Granted Capital Funding" width="1000" height="1075" loading="lazy" onerror="this.onerror=null;this.src='brand-logo.png'" /></div>
+            <div class="frame"><img id="founderPhoto" src="image_7487d3.jpg?v=2" alt="Aaron Lee, Founder of Guaranteed Capital and Funding" width="1000" height="1075" loading="lazy" onerror="this.onerror=null;this.src='brand-logo.png'" /></div>
             <div class="f-loc"><span class="pill">📍 San Antonio, Texas • By Appointment Only</span></div>
           </div>
           <div>
             <span class="eyebrow">Meet Your Advisor</span>
             <h2 id="founderTitle">Meet Your Advisor: <span class="gold-text">Aaron Lee</span></h2>
-            <div class="role">FOUNDER &amp; CHIEF CAPITAL STRATEGIST • GRANTED CAPITAL FUNDING</div>
+            <div class="role">FOUNDER &amp; CHIEF CAPITAL STRATEGIST • GUARANTEED CAPITAL AND FUNDING</div>
+            <div class="xp" aria-label="Aaron Lee's experience">
+              <div class="xp-card"><div class="xp-num gold-text">13+ Years</div><div class="xp-lbl">Credit Restoration &amp; Optimization Experience</div></div>
+              <div class="xp-card"><div class="xp-num gold-text">2+ Years</div><div class="xp-lbl">Strategic Business Funding Advisory</div></div>
+              <div class="xp-card"><div class="xp-num gold-text">500+ Families</div><div class="xp-lbl">Helped Become Homeowners via Credit-to-Keys</div></div>
+            </div>
             <p>Most entrepreneurs who get denied aren't “unfundable”—they applied in the wrong order. Scattered applications stack hard inquiries, push up utilization and trigger automatic declines, often within days.</p>
-            <p>At <strong>Granted Capital Funding</strong> (By Aaron Lee Enterprises), we start with a soft-pull review of your profile, then map out a transparent, step-by-step plan: a sequenced lender strategy when you're ready, or a credit optimization roadmap to get you fundable or mortgage-ready first.</p>
+            <p>At <strong>Guaranteed Capital and Funding</strong> (By Aaron Lee Enterprises), we start with a soft-pull review of your profile, then map out a transparent, step-by-step plan: a sequenced lender strategy when you're ready, or a credit optimization roadmap to get you fundable or mortgage-ready first.</p>
             <p>No fake guarantees—lenders make the final call. What you get is a clear, honest strategy built around your real numbers.</p>
             <a href="#quiz" class="btn js-to-quiz" style="margin-top:6px">Check Your Eligibility With Aaron's Team →</a>
           </div>
@@ -560,10 +612,10 @@
     <div class="wrap">
       <div class="f-brand">
         <div class="brand-logo" style="width:36px;height:36px"><img src="brand-logo.png" alt="" width="36" height="36" class="brand-logo-img" loading="lazy" /></div>
-        <div class="brand-name">GRANTED CAPITAL FUNDING</div>
+        <div class="brand-name">GUARANTEED CAPITAL AND FUNDING</div>
       </div>
       <div class="f-contact">
-        <span>Granted Capital Funding</span><span class="sep">•</span><span>By Aaron Lee Enterprises</span><span class="sep">•</span>
+        <span>Guaranteed Capital and Funding</span><span class="sep">•</span><span>By Aaron Lee Enterprises</span><span class="sep">•</span>
         <a href="tel:+12107741154" class="js-phone"><span class="js-phone-text">+1 (210) 774-1154</span></a><span class="sep">•</span>
         <a href="mailto:aaronleeenterprises@gmail.com" class="js-email">aaronleeenterprises@gmail.com</a>
       </div>
@@ -572,7 +624,8 @@
         <button type="button" data-legal="terms">Terms of Service</button>
         <button type="button" data-legal="disclosures">Financial &amp; Credit Disclosures</button>
       </nav>
-      <p class="f-disc">Granted Capital Funding is a business funding and credit advisory firm, not a bank or direct lender, and does not guarantee any credit line, card, loan, or promotional 0% APR period. No guaranteed approvals: all figures, ranges and profiles are representative examples only, and approval, limits, rates and terms are determined by third-party lenders. Introductory 0% APR periods are offered by issuers, typically for 12–18 months, after which the standard APR applies.</p>
+      <p class="f-disc">Guaranteed Capital and Funding is a business funding and credit advisory firm, not a bank or direct lender, and does not guarantee any credit line, card, loan, or promotional 0% APR period. No guaranteed approvals: all figures, ranges and profiles are representative examples only, and approval, limits, rates and terms are determined by third-party lenders. Introductory 0% APR periods are offered by issuers, typically for 12–18 months, after which the standard APR applies.</p>
+      <p class="f-disc">“Guaranteed Capital and Funding” is a business trade name only; it does not imply or constitute a guarantee of credit score improvement, loan approval, interest rate, or specific funding amount. All approvals and terms vary by individual credit profile and lender underwriting.</p>
       <p class="f-disc">This site is not a part of the Facebook™ website or Meta Platforms, Inc. Additionally, this site is NOT endorsed by Meta™ in any way.</p>
       <p class="f-disc">© <span id="yr">2026</span> Aaron Lee Enterprises. All rights reserved.</p>
     </div>
@@ -605,8 +658,10 @@
       <div id="legal-disclosures" class="legal-sec" hidden>
         <h2 id="legalTitle-disclosures">Financial &amp; Credit Disclosures</h2>
         <p class="upd">Please read carefully.</p>
+        <h3>Trade name notice</h3>
+        <p>“Guaranteed Capital and Funding” is a business trade name only; it does not imply or constitute a guarantee of credit score improvement, loan approval, interest rate, or specific funding amount. All approvals and terms vary by individual credit profile and lender underwriting.</p>
         <h3>Not a bank or direct lender</h3>
-        <p>Granted Capital Funding is not a bank or direct lender and does not guarantee any credit line, card, loan, or promotional 0% APR period. Introductory 0% APR periods are offered by issuers, typically for 12 to 18 months, after which the standard APR applies.</p>
+        <p>Guaranteed Capital and Funding is not a bank or direct lender and does not guarantee any credit line, card, loan, or promotional 0% APR period. Introductory 0% APR periods are offered by issuers, typically for 12 to 18 months, after which the standard APR applies.</p>
         <h3>Eligibility and underwriting</h3>
         <p>Criteria such as a 680+ personal credit score, an active US LLC, and sufficient business history are general factors that lenders may consider. They do not guarantee approval. Pre-qualification uses a soft credit inquiry; formal applications may result in a hard inquiry.</p>
         <h3>Representative examples</h3>
@@ -614,7 +669,7 @@
         <h3>Credit Repair Organizations Act (CROA) notice</h3>
         <p>You have the right to dispute inaccurate information in your credit report directly with the consumer reporting agencies at no charge.</p>
         <h3>Affiliate disclosure</h3>
-        <p>Granted Capital Funding may earn a commission when you sign up for MyScoreIQ through our links, at no additional cost to you.</p>
+        <p>Guaranteed Capital and Funding may earn a commission when you sign up for MyScoreIQ through our links, at no additional cost to you.</p>
       </div>
     </div>
   </div>
@@ -624,7 +679,7 @@
   (function () {
     'use strict';
     // =====================================================================
-    // GRANTED CAPITAL FUNDING — flagship Meta Ads landing page (apply.html)
+    // GUARANTEED CAPITAL AND FUNDING — flagship Meta Ads landing page (apply.html)
     // Same Supabase project, site_settings pixel loader and meta-capi relay as
     // index.html; uses the REST API via fetch (no supabase-js) to load fast.
     // =====================================================================
@@ -646,8 +701,11 @@
     const DEFAULT_REVIEWS = [
       { name: 'Shaye Erika', tag: 'Credit Restoration', stars: 5, review_date: '30 September', verified_badge: true, source: 'Facebook Verified', avatar_url: 'assets/reviews/review-shaye.png', text: 'Highly recommend! We are only 30 days into a 90-day plan, and my credit guy has already done wonders. He has already gotten two negative items completely removed, and my credit score has increased significantly! He is already saving me money, and I cannot wait to see the rest of the results over the next two months. Do not hesitate to work with him!' },
       { name: 'Anez Al Maidah', tag: 'Business Funding', stars: 5, review_date: '6 August', verified_badge: false, source: 'Facebook Verified', avatar_url: 'assets/reviews/review-anez.png', text: 'My wife and I want to really thank Aaron Lee! Thank you very much for helping us to get our business loan! By consulting us on how to move on this the process it was so easy and quick! We were surprised also on how quick the fund hit...with in the hour! I highly recommend!' },
-      { name: 'Michele Arredondo', tag: 'Credit to Keys', stars: 5, review_date: '29 July', verified_badge: false, source: 'Facebook Verified', avatar_url: 'assets/reviews/review-michele.png', text: "Aaron was there for my family and I every step of the way. He helped me build my credit from the bottom up, which would eventually lead to me being able to buy my house. From start to finish he answered any questions I had and when everything was set and done he still insured the after process was easy for me. Truly the best help I could've asked for and recommend for anyone who may be struggling with the home owning process." }
+      { name: 'Michele Arredondo', tag: 'Credit to Keys', stars: 5, review_date: '29 July', verified_badge: false, source: 'Facebook Verified', avatar_url: 'assets/reviews/review-michele.png', text: "Aaron was there for my family and I every step of the way. He helped me build my credit from the bottom up, which would eventually lead to me being able to buy my house. From start to finish he answered any questions I had and when everything was set and done he still insured the after process was easy for me. Truly the best help I could've asked for and recommend for anyone who may be struggling with the home owning process." },
+      { name: 'Fred Neal', tag: 'Credit to Keys', stars: 5, review_date: '', verified_badge: false, source: 'Facebook Verified', avatar_url: '', note: 'Individual credit results vary.', text: 'I started working on my credit to buy a house and already saw real results on my credit report—my score went up 115 points in just weeks. After trying several other credit companies with no results, I tried Aaron and everything changed.' },
+      { name: 'Rosalie Ann Valadez', tag: 'Credit Restoration', stars: 5, review_date: '', verified_badge: false, source: 'Facebook Verified', avatar_url: '', text: 'Aaron had a lot of patience with my husband and I. He explained everything along the way and was very knowledgeable. Highly recommended!!' }
     ];
+    const REVIEWS_SHOWN = 5;
 
     let settings = { ...DEFAULT_SETTINGS };
     const answers = { capital: '', goal: '', credit: '', llc: '' };
@@ -886,10 +944,14 @@
       if (!Array.isArray(list)) return;
       const ok = list.filter(r => r && r.active !== false && r.text);
       const verified = ok.filter(r => r.source === 'Facebook Verified');
-      const pick = (verified.length ? verified : ok).slice(0, 3);
+      const pick = (verified.length ? verified : ok).slice(0, REVIEWS_SHOWN);
       const names = new Set(pick.map(r => (r.name || '').trim().toLowerCase()));
-      for (const d of DEFAULT_REVIEWS) { if (pick.length >= 3) break; if (!names.has(d.name.toLowerCase())) pick.push(d); }
+      for (const d of DEFAULT_REVIEWS) { if (pick.length >= REVIEWS_SHOWN) break; if (!names.has(d.name.toLowerCase())) pick.push(d); }
       reviews = pick;
+    }
+    function reviewNote(r) {
+      if (r.note) return r.note;
+      return /\b\d+\s*points?\b|score went up|score (has )?(increased|improved)/i.test(String(r.text || '')) ? 'Individual credit results vary.' : '';
     }
     function renderReviews() {
       const blue = '<span class="vcheck" title="Verified Facebook profile">✓</span>';
@@ -904,6 +966,7 @@
           <div class="rv-top"><span class="stars" role="img" aria-label="${n} out of 5 stars">${'★'.repeat(n)}${'☆'.repeat(5 - n)}</span>${tag ? `<span class="chip">${esc(tag)}</span>` : ''}</div>
           <p class="rv-text ${long ? 'clamp' : ''}" id="rvt${i}">“${esc(text)}”</p>
           ${long ? `<button type="button" class="more" data-more="rvt${i}" aria-expanded="false" aria-controls="rvt${i}">Read full review</button>` : ''}
+          ${reviewNote(r) ? `<p class="rv-note">${esc(reviewNote(r))}</p>` : ''}
           <div class="rv-who">
             ${avatar ? `<img src="${esc(avatar)}" alt="${esc(r.name)}" width="42" height="42" loading="lazy" />` : `<span class="ini" aria-hidden="true">${esc((r.name || '?').trim().charAt(0).toUpperCase())}</span>`}
             <div><div class="rv-name">${esc(r.name)}${r.verified_badge ? blue : ''}</div>

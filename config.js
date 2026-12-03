@@ -1,4 +1,4 @@
-// Supabase connection for Granted Capital Funding (public, safe to commit:
+// Supabase connection for Guaranteed Capital and Funding (public, safe to commit:
 // the anon key only allows what the Row-Level Security rules permit).
 // Supabase Dashboard → Project Settings → API → copy the Project URL and the Publishable key (never the secret / service_role key).
 const SUPABASE_URL = 'https://rpvxgdxqosxlfxiuadwo.supabase.co';

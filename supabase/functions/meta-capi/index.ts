@@ -1,5 +1,5 @@
 // =====================================================================
-// meta-capi — Meta Conversions API relay for Granted Capital Funding
+// meta-capi — Meta Conversions API relay for Guaranteed Capital and Funding
 //
 // The website POSTs each conversion here with the SAME event_id it gave
 // the browser pixel, so Meta de-duplicates browser + server copies.
@@ -95,7 +95,7 @@ Deno.serve(async (req) => {
   }
 
   const user = isTest
-    ? { email: "capi-test@grantedcapital.example", name: "CAPI Test", external_id: "admin-test" }
+    ? { email: "capi-test@guaranteedcapital.example", name: "CAPI Test", external_id: "admin-test" }
     : (body.user || {});
   const custom = (body.custom_data && typeof body.custom_data === "object") ? body.custom_data : {};
   const customData: Record<string, string> = {};

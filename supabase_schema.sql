@@ -1,5 +1,5 @@
 -- =====================================================================
---  GRANTED CAPITAL FUNDING — Supabase setup (run once in SQL Editor)
+--  GUARANTEED CAPITAL AND FUNDING — Supabase setup (run once in SQL Editor)
 --  Safe to re-run: tables use IF NOT EXISTS, policies are recreated,
 --  and seed rows are only inserted into empty tables.
 -- =====================================================================
@@ -229,7 +229,7 @@ insert into public.site_settings (key, value) values
   ('hero_badge', 'EXCLUSIVE FOR US LLCs & ENTREPRENEURS • 680+ CREDIT SCORE'),
   ('hero_headline_html', 'Unlock <span class="text-gold-gradient">$50,000 – $150,000+</span> in <span class="underline decoration-gold/60 underline-offset-8">0% APR</span> Business Funding'),
   ('hero_subtitle_html', 'Scale your company, acquire luxury assets, or fuel cash flow with <strong class="text-white">representative 12–18 month 0% intro APR</strong>. Zero collateral, zero tax returns, and zero upfront equity required.'),
-  ('founder_bio_html', 'Aaron Lee is the Founder &amp; Chief Capital Strategist of <strong class="text-white">Granted Capital Funding</strong> (<em class="text-gold-light">By Aaron Lee Enterprises</em>). He specializes in helping US entrepreneurs and active LLC owners secure <strong class="text-white">$50,000 – $150,000+ in 0% APR corporate funding</strong> without collateral or tax returns, alongside <strong class="text-white">Credit Restoration</strong> and <strong class="text-white">Credit to Keys</strong> mortgage readiness.'),
+  ('founder_bio_html', 'Aaron Lee is the Founder &amp; Chief Capital Strategist of <strong class="text-white">Guaranteed Capital and Funding</strong> (<em class="text-gold-light">By Aaron Lee Enterprises</em>). He specializes in helping US entrepreneurs and active LLC owners secure <strong class="text-white">$50,000 – $150,000+ in 0% APR corporate funding</strong> without collateral or tax returns, alongside <strong class="text-white">Credit Restoration</strong> and <strong class="text-white">Credit to Keys</strong> mortgage readiness.'),
   ('contact_phone', '+1 (210) 774-1154'),
   ('contact_email', 'aaronleeenterprises@gmail.com'),
   ('calendly_url', 'https://calendly.com/guaranteedcapitalandcredit'),
@@ -350,7 +350,7 @@ create policy "public insert lead" on public.leads for insert to anon, authentic
 insert into public.site_settings (key, value) values
   ('canonical_domain', ''),
   ('og_image_url', ''),
-  ('seo_title', 'Granted Capital Funding | $50K–$150K+ at 0% APR | By Aaron Lee Enterprises'),
+  ('seo_title', 'Guaranteed Capital and Funding | $50K–$150K+ at 0% APR | By Aaron Lee Enterprises'),
   ('seo_description', 'Unlock $50,000 – $150,000+ in 0% APR Business Funding for 12–18 months with no collateral or tax returns. Founded by Aaron Lee (Aaron Lee Enterprises).')
 on conflict (key) do nothing;
 
@@ -377,3 +377,39 @@ do $$ begin
   end if;
 end $$;
 notify pgrst, 'reload schema';
+
+-- =====================================================================
+-- 8) Brand rename to "Guaranteed Capital and Funding" + 2 new reviews (idempotent)
+--    Updates CMS copies of the old brand name (matched by pattern) that
+--    override the HTML defaults, then adds the Fred Neal and Rosalie Ann
+--    Valadez Facebook reviews in positions 4–5 (apply.html shows the first 5).
+-- =====================================================================
+update public.site_settings
+   set value = regexp_replace(regexp_replace(regexp_replace(value,
+         'GR[A]NTED CAPITAL FUNDING', 'GUARANTEED CAPITAL AND FUNDING', 'g'),
+         'Gr[a]nted Capital Funding', 'Guaranteed Capital and Funding', 'g'),
+         'Gr[a]nted Capital', 'Guaranteed Capital', 'g'),
+       updated_at = now()
+ where value ~* 'gr[a]nted capital';
+update public.faqs
+   set question    = regexp_replace(regexp_replace(question,    'Gr[a]nted Capital Funding', 'Guaranteed Capital and Funding', 'g'), 'Gr[a]nted Capital', 'Guaranteed Capital', 'g'),
+       answer_html = regexp_replace(regexp_replace(answer_html, 'Gr[a]nted Capital Funding', 'Guaranteed Capital and Funding', 'g'), 'Gr[a]nted Capital', 'Guaranteed Capital', 'g')
+ where question ~* 'gr[a]nted capital' or answer_html ~* 'gr[a]nted capital';
+update public.proof_gallery
+   set title  = regexp_replace(title,  'Gr[a]nted Capital', 'Guaranteed Capital', 'g'),
+       client = regexp_replace(client, 'Gr[a]nted Capital', 'Guaranteed Capital', 'g')
+ where title ~* 'gr[a]nted capital' or client ~* 'gr[a]nted capital';
+
+do $$ begin
+  if not exists (select 1 from public.client_reviews where name = 'Fred Neal') then
+    update public.client_reviews set sort_order = sort_order + 2 where sort_order >= 4;
+    insert into public.client_reviews (sort_order, name, tag, stars, source, verified_badge, text) values
+      (4, 'Fred Neal', 'Credit to Keys', 5, 'Facebook Verified', false,
+       'I started working on my credit to buy a house and already saw real results on my credit report—my score went up 115 points in just weeks. After trying several other credit companies with no results, I tried Aaron and everything changed.');
+  end if;
+  if not exists (select 1 from public.client_reviews where name = 'Rosalie Ann Valadez') then
+    insert into public.client_reviews (sort_order, name, tag, stars, source, verified_badge, text) values
+      (5, 'Rosalie Ann Valadez', 'Credit Restoration', 5, 'Facebook Verified', false,
+       'Aaron had a lot of patience with my husband and I. He explained everything along the way and was very knowledgeable. Highly recommended!!');
+  end if;
+end $$;
