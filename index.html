@@ -1459,6 +1459,7 @@
 
     const CACHE_KEY = 'gcf_cms_cache_v1';
     const TEST_MODE = new URLSearchParams(location.search).get('gcf_test') === '1';
+    const AD_FORM = 'main_site';            // neutral form label sent to ad platforms
 
     let settings = { ...DEFAULT_SETTINGS };
     let proofItems = DEFAULT_PROOF_ITEMS.slice();
@@ -1636,24 +1637,38 @@
       } catch (e) {}
     }
 
+    // Ad platforms (Meta pixel + CAPI, Google, TikTok, GTM) only ever receive neutral
+    // fields. Credit, program, tier and amount details stay in our own Supabase
+    // tables (leads, analytics_events) and are never sent to third parties.
+    const AD_CONTENT = { Lead: 'Consultation Request', SubmitApplication: 'Document Submission', Schedule: 'Strategy Call Booked',
+                         Contact: 'Contact', AffiliateClick: 'Partner Link', TestEvent: 'Test Event' };
+    const AD_SAFE_KEYS = ['method', 'booked', 'test'];
+    function adPayload(name, meta) {
+      if (name === 'PageView') return {};
+      const o = { content_name: AD_CONTENT[name] || name, form: AD_FORM };
+      AD_SAFE_KEYS.forEach(k => { if (meta && meta[k] !== undefined) o[k] = meta[k]; });
+      return o;
+    }
+
     function trackEvent(name, meta = {}, user = null) {
       const m = EVENT_MAP[name];
       if (!m) return;
       const eventId = CAPI_EVENTS.has(name) ? `${name}-${uuid()}` : null;
+      let ext = adPayload(name, meta);          // what third parties see
       try {
         if (PIXELS.meta && window.fbq) {
-          if (eventId) fbq(m.meta[0], m.meta[1], meta, { eventID: eventId });
-          else fbq(m.meta[0], m.meta[1], meta);
+          if (eventId) fbq(m.meta[0], m.meta[1], ext, { eventID: eventId });
+          else fbq(m.meta[0], m.meta[1], ext);
         }
       } catch (e) {}
-      if (eventId) { sendCapi(name, eventId, meta, user); meta = { ...meta, event_id: eventId }; }
-      try { if (m.ga && window.gtag && (PIXELS.ga4 || PIXELS.gads)) gtag('event', m.ga, meta); } catch (e) {}
+      if (eventId) { sendCapi(name, eventId, ext, user); ext = { ...ext, event_id: eventId }; meta = { ...meta, event_id: eventId }; }
+      try { if (m.ga && window.gtag && (PIXELS.ga4 || PIXELS.gads)) gtag('event', m.ga, ext); } catch (e) {}
       try {
         const label = (settings.gads_conversion_label || '').trim();
         if (m.ads && PIXELS.gads && label && window.gtag) gtag('event', 'conversion', { send_to: settings.gads_conversion_id.trim() + '/' + label });
       } catch (e) {}
-      try { if (PIXELS.gtm) window.dataLayer.push({ event: name, ...meta }); } catch (e) {}
-      try { if (PIXELS.tiktok && window.ttq) { m.tt === 'page' ? ttq.page() : ttq.track(m.tt, meta); } } catch (e) {}
+      try { if (PIXELS.gtm) window.dataLayer.push({ event: name, ...ext }); } catch (e) {}
+      try { if (PIXELS.tiktok && window.ttq) { m.tt === 'page' ? ttq.page() : ttq.track(m.tt, ext); } } catch (e) {}
       logEvent(name, meta);
     }
 
@@ -1681,8 +1696,7 @@
       const a = e.target.closest('a');
       if (!a) return;
       const href = a.getAttribute('href') || '';
-      if (/calendly\.com/i.test(href)) trackEvent('Schedule', { method: 'link' });
-      else if (/myscoreiq\.com/i.test(href)) trackEvent('AffiliateClick', { partner: 'MyScoreIQ' });
+      if (/myscoreiq\.com/i.test(href)) trackEvent('AffiliateClick', { partner: 'MyScoreIQ' });
       else if (/^tel:/i.test(href)) trackEvent('Contact', { method: 'phone' });
       else if (/^mailto:/i.test(href) && a.id !== 'mailtoFallbackLink') trackEvent('Contact', { method: 'email' });
     }, true);
@@ -2277,7 +2291,6 @@
         if (!iframe.getAttribute('src')) iframe.setAttribute('src', iframe.getAttribute('data-src'));
         teaser.classList.add('hidden'); box.classList.remove('hidden');
         if (closeBtn) closeBtn.classList.remove('hidden');
-        trackEvent('Schedule', { method: 'inline_calendar_open' });
       } else {
         box.classList.add('hidden'); teaser.classList.remove('hidden');
         if (closeBtn) closeBtn.classList.add('hidden');

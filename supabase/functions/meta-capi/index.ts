@@ -98,9 +98,13 @@ Deno.serve(async (req) => {
     ? { email: "capi-test@guaranteedcapital.example", name: "CAPI Test", external_id: "admin-test" }
     : (body.user || {});
   const custom = (body.custom_data && typeof body.custom_data === "object") ? body.custom_data : {};
+  // Only neutral fields reach Meta. Credit, program, tier or amount details are
+  // dropped here even if an older page version still sends them.
+  const SAFE_CUSTOM_KEYS = new Set(["content_name", "form", "method", "booked", "test"]);
   const customData: Record<string, string> = {};
   for (const [k, v] of Object.entries(custom).slice(0, 10)) {
-    if (["string", "number", "boolean"].includes(typeof v)) customData[k.slice(0, 40)] = String(v).slice(0, 120);
+    if (!SAFE_CUSTOM_KEYS.has(k)) continue;
+    if (["string", "number", "boolean"].includes(typeof v)) customData[k] = String(v).slice(0, 120);
   }
 
   const event = {

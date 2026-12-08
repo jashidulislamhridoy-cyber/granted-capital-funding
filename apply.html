@@ -690,6 +690,7 @@
     const CACHE_KEY = 'gcf_cms_cache_v1';                 // shared with index.html
     const TEST_MODE = new URLSearchParams(location.search).get('gcf_test') === '1';
     const LEAD_SOURCE = 'ad_landing_page';
+    const AD_FORM = 'apply_page';           // neutral form label sent to ad platforms
     const $ = id => document.getElementById(id);
 
     const DEFAULT_SETTINGS = {
@@ -847,24 +848,38 @@
       } catch (e) {}
     }
 
+    // Ad platforms (Meta pixel + CAPI, Google, TikTok, GTM) only ever receive neutral
+    // fields. Credit, program, tier and amount details stay in our own Supabase
+    // tables (leads, analytics_events) and are never sent to third parties.
+    const AD_CONTENT = { Lead: 'Consultation Request', SubmitApplication: 'Document Submission', Schedule: 'Strategy Call Booked',
+                         Contact: 'Contact', AffiliateClick: 'Partner Link', TestEvent: 'Test Event' };
+    const AD_SAFE_KEYS = ['method', 'booked', 'test'];
+    function adPayload(name, meta) {
+      if (name === 'PageView') return {};
+      const o = { content_name: AD_CONTENT[name] || name, form: AD_FORM };
+      AD_SAFE_KEYS.forEach(k => { if (meta && meta[k] !== undefined) o[k] = meta[k]; });
+      return o;
+    }
+
     function trackEvent(name, meta = {}, user = null) {
       const m = EVENT_MAP[name];
       if (!m) return;
       const eventId = CAPI_EVENTS.has(name) ? `${name}-${uuid()}` : null;
+      let ext = adPayload(name, meta);          // what third parties see
       try {
         if (PIXELS.meta && window.fbq) {
-          if (eventId) fbq(m.meta[0], m.meta[1], meta, { eventID: eventId });
-          else fbq(m.meta[0], m.meta[1], meta);
+          if (eventId) fbq(m.meta[0], m.meta[1], ext, { eventID: eventId });
+          else fbq(m.meta[0], m.meta[1], ext);
         }
       } catch (e) {}
-      if (eventId) { sendCapi(name, eventId, meta, user); meta = { ...meta, event_id: eventId }; }
-      try { if (m.ga && window.gtag && (PIXELS.ga4 || PIXELS.gads)) gtag('event', m.ga, meta); } catch (e) {}
+      if (eventId) { sendCapi(name, eventId, ext, user); ext = { ...ext, event_id: eventId }; meta = { ...meta, event_id: eventId }; }
+      try { if (m.ga && window.gtag && (PIXELS.ga4 || PIXELS.gads)) gtag('event', m.ga, ext); } catch (e) {}
       try {
         const label = (settings.gads_conversion_label || '').trim();
         if (m.ads && PIXELS.gads && label && window.gtag) gtag('event', 'conversion', { send_to: settings.gads_conversion_id.trim() + '/' + label });
       } catch (e) {}
-      try { if (PIXELS.gtm) window.dataLayer.push({ event: name, ...meta }); } catch (e) {}
-      try { if (PIXELS.tiktok && window.ttq) { m.tt === 'page' ? ttq.page() : ttq.track(m.tt, meta); } } catch (e) {}
+      try { if (PIXELS.gtm) window.dataLayer.push({ event: name, ...ext }); } catch (e) {}
+      try { if (PIXELS.tiktok && window.ttq) { m.tt === 'page' ? ttq.page() : ttq.track(m.tt, ext); } } catch (e) {}
       logEvent(name, meta);
     }
 
@@ -1123,13 +1138,18 @@
       const f = funding();
       answers.track = f.track; answers.tier = f.tier;
 
-      const res = await saveLead({
+      // Never leave the visitor waiting: show the result after at most 5 s.
+      // A slower insert keeps running in the background and still completes.
+      const res = await Promise.race([
+        saveLead({
         source: LEAD_SOURCE,
         name: c.name.slice(0, 200), email: c.email.slice(0, 200), phone: c.phone.slice(0, 60),
         program: answers.goal, credit_tier: answers.credit, llc_status: answers.llc, target_amount: answers.capital,
         lead_tier: f.tier,
         ad_meta: { funding_track: f.track, capital_target: answers.capital, goal: answers.goal, credit: answers.credit, llc_status: answers.llc, ...adIds() }
-      });
+        }),
+        new Promise(resolve => setTimeout(() => resolve({ ok: false, timedOut: true }), 5000))
+      ]);
       setPrefill({ name: c.name, email: c.email, phone: c.phone,
         a1: `${f.track} | ${f.tier} | ${answers.goal} | FICO ${answers.credit} | ${answers.llc} | Target ${answers.capital} | via Meta ad landing`.slice(0, 480) });
       trackEvent('Lead', { form: LEAD_SOURCE, funding_track: f.track, lead_tier: f.tier, program: answers.goal, credit_tier: answers.credit, value_tier: answers.capital, saved: !!res.ok }, c);
