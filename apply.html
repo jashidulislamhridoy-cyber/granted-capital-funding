@@ -99,7 +99,8 @@
     .hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; grid-template-areas: "head" "quiz" "rest"; }
     @media (min-width: 980px) {
       .hero { padding: 52px 0 72px; }
-      .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 22px 52px; grid-template-areas: "head quiz" "rest quiz"; align-items: start; }
+      .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 22px 52px; grid-template-areas: "head quiz" "rest quiz"; grid-template-rows: auto 1fr; align-items: start; }
+      .h-head, .h-rest { align-self: start; }
     }
     .h-head { grid-area: head; } .h-quiz { grid-area: quiz; } .h-rest { grid-area: rest; }
     h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(24px, 6.6vw, 43px); line-height: 1.14; margin: 12px 0 0; letter-spacing: -.01em; }
@@ -108,6 +109,14 @@
     @media (min-width: 980px) { .sub { font-size: 17px; } }
     .checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
     .checks li { display: flex; gap: 12px; align-items: center; font-size: 15px; font-weight: 600; color: var(--zinc-200); }
+    .call-card { margin-top: 22px; padding: 18px 18px 16px; border-radius: 18px; background: linear-gradient(160deg, rgba(212,175,55,.10), rgba(212,175,55,.02) 60%), var(--slate-dark); border: 1px solid rgba(212,175,55,.45); max-width: 580px; }
+    .call-card .cc-kicker { font-family: var(--mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin: 0 0 6px; }
+    .call-card h2 { font-family: var(--serif); font-size: 19px; line-height: 1.3; margin: 0 0 12px; }
+    .call-card ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; counter-reset: cc; }
+    .call-card li { counter-increment: cc; display: flex; gap: 12px; align-items: flex-start; font-size: 14.5px; color: var(--zinc-200); line-height: 1.45; }
+    .call-card li::before { content: counter(cc); flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--grad); color: #0b0b0d; font-family: var(--mono); font-size: 12px; font-weight: 700; margin-top: 1px; }
+    .xp-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .xp-pill { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(212,175,55,.5); background: rgba(212,175,55,.08); color: var(--gold-light); font-family: var(--mono); font-size: 11.5px; font-weight: 600; letter-spacing: .02em; }
     .tick { flex-shrink: 0; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: rgba(212,175,55,.15); border: 1px solid rgba(212,175,55,.5); color: var(--gold-light); font-size: 13px; font-weight: 700; }
 
     .card { background: var(--slate-dark); border: 1px solid var(--gold-line); border-radius: 22px; padding: 18px; box-shadow: 0 30px 80px -30px rgba(0,0,0,.8), var(--glow); }
@@ -449,6 +458,16 @@
             <li><span class="tick">✓</span>Keep 100% Ownership — No Equity or Collateral Required</li>
             <li><span class="tick">✓</span>Tailored Strategy for Both Startups &amp; Established LLCs</li>
           </ul>
+          <div class="call-card">
+            <p class="cc-kicker">Your Free Strategy Call</p>
+            <h2>What We'll Cover on Your 15-Min Strategy Call</h2>
+            <ol>
+              <li>Review your credit &amp; LLC funding readiness</li>
+              <li>Map out your custom 0% APR bank sequence</li>
+              <li>Clear next steps with zero pressure</li>
+            </ol>
+            <div class="xp-pills"><span class="xp-pill">★ 13+ Years Credit Experience</span><span class="xp-pill">★ 500+ Families Helped</span></div>
+          </div>
         </div>
       </div>
     </section>
