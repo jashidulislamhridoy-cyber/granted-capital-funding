@@ -164,6 +164,11 @@
     .cal-box iframe { width: 100%; height: 100%; border: 0; display: block; }
     .booked { margin: 0 0 12px; padding: 12px; border-radius: 12px; background: rgba(52,211,153,.1); border: 1px solid rgba(52,211,153,.35); color: #a7f3d0; font-size: 14px; font-weight: 600; text-align: center; }
     .after-cal { margin-top: 10px; }
+    .welcome { max-width: 720px; margin: 22px auto 4px; text-align: center; }
+    .welcome .wv-badge { display: inline-block; font-family: var(--mono); font-size: 10.5px; letter-spacing: .14em; color: var(--gold); border: 1px solid rgba(212,175,55,.45); background: rgba(212,175,55,.08); padding: 6px 12px; border-radius: 999px; }
+    .welcome .wv-title { font-family: var(--serif); font-size: clamp(18px, 4.6vw, 22px); line-height: 1.3; margin: 10px 0 12px; }
+    .welcome .wv-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; border: 1px solid #D4AF37; background: #000; box-shadow: 0 18px 50px -20px rgba(212,175,55,.35); }
+    .welcome video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; display: block; }
 
     /* ===== 4. Comparison ===== */
     .cmp-table { width: 100%; border-collapse: separate; border-spacing: 0; }
@@ -417,6 +422,16 @@
                 <div id="readyRangeWrap"><div class="range-lbl">Representative Program Range</div><div class="range gold-text" id="readyRange"></div></div>
                 <p id="readyText"></p>
                 <p class="disc" id="readyDisc"></p>
+              </div>
+              <div class="welcome" id="welcomeVideo">
+                <span class="wv-badge">PERSONAL MESSAGE FROM AARON LEE</span>
+                <h3 class="wv-title">Watch This 38-Second Note Before Booking Your Call</h3>
+                <div class="wv-frame">
+                  <video controls playsinline preload="metadata" poster="assets/aaron-welcome-poster.jpg" width="1048" height="720" aria-label="38-second welcome message from Aaron Lee">
+                    <source src="assets/aaron-welcome.mp4" type="video/mp4" />
+                    Your browser can't play this video. <a href="assets/aaron-welcome.mp4">Download it here</a>.
+                  </video>
+                </div>
               </div>
               <h3 class="cal-h" id="calHeading"></h3>
               <div class="booked" id="bookedMsg" role="status" hidden>✓ You're booked! Check your email for the calendar invite.</div>
